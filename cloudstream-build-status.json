@@ -5,10 +5,10 @@
   "repositories_using_cache": 0,
   "repositories_failed_without_cache": 0,
   "repositories_excluded_as_meta": 1,
-  "raw_plugin_entries": 801,
-  "eligible_plugin_entries_before_dedupe": 211,
-  "unique_plugins": 190,
-  "duplicate_groups": 19,
+  "raw_plugin_entries": 803,
+  "eligible_plugin_entries_before_dedupe": 213,
+  "unique_plugins": 191,
+  "duplicate_groups": 20,
   "language_filtered_entries": 545,
   "unknown_language_metadata_entries": 29,
   "inactive_filtered_entries": 45,
@@ -77,7 +77,7 @@
       "name": "Phisher Repo",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
       "status": "ok",
-      "plugins": 88,
+      "plugins": 91,
       "verified": false
     },
     {
@@ -210,7 +210,7 @@
       "name": "AllForU",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
       "status": "ok",
-      "plugins": 44,
+      "plugins": 45,
       "verified": false
     },
     {
@@ -266,7 +266,7 @@
       "name": "BigBullApp",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
       "status": "ok",
-      "plugins": 142,
+      "plugins": 140,
       "verified": false
     },
     {

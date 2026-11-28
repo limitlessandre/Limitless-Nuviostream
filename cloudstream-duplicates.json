@@ -126,7 +126,7 @@
       {
         "internalName": "AniPm",
         "name": "AniPm",
-        "version": 1,
+        "version": 2,
         "language": "en",
         "source": "Phisher Repo",
         "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
@@ -383,6 +383,40 @@
       }
     ]
   },
+  "internal:moviesmod": {
+    "chosen": {
+      "internalName": "Moviesmod",
+      "name": "Moviesmod",
+      "version": 34,
+      "language": "en",
+      "source": "Phisher Repo",
+      "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+      "verifiedRepo": false,
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3"
+    },
+    "candidates": [
+      {
+        "internalName": "Moviesmod",
+        "name": "Moviesmod",
+        "version": 34,
+        "language": "en",
+        "source": "Phisher Repo",
+        "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+        "verifiedRepo": false,
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3"
+      },
+      {
+        "internalName": "MoviesMod",
+        "name": "MoviesMod",
+        "version": 1,
+        "language": "en",
+        "source": "PlavioHD",
+        "sourceRepo": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json",
+        "verifiedRepo": false,
+        "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/MoviesMod.cs3"
+      }
+    ]
+  },
   "internal:movy": {
     "chosen": {
       "internalName": "Movy",
@@ -622,7 +656,7 @@
       {
         "internalName": "Reanime",
         "name": "Reanime",
-        "version": 3,
+        "version": 4,
         "language": "en",
         "source": "Phisher Repo",
         "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",

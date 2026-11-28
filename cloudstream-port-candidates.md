@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **190**  
-No obvious native overlap: **185**  
+Filtered CloudStream providers: **191**  
+No obvious native overlap: **186**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **5**
 
@@ -15,6 +15,7 @@ Exact/alias overlap: **5**
 - **SuperStream** (`SuperStream`) — en; AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie — SuperStream (Retrieve the cookie using Login with Google to properly utilize SuperStream.
 - **XDMovies** (`XDMovies`) — en; AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie — Watch Latest Movies
 - **CineStream** (`CineStream`) — en; TvSeries, Movie, AsianDrama, Anime, Torrent — One stop solution for Movies, Series, Anime, AsianDrama and Torrents
+- **Moviesmod** (`Moviesmod`) — en; TvSeries, Movie, AsianDrama, Anime — Includes TopMovies
 - **ReelFren** (`ReelFren`) — en; Movie, TvSeries, Anime, AsianDrama — ReelFren Provide Shorts Videos From Various Providers
 - **ShowBox** (`ShowBox`) — en; AsianDrama, Anime, TvSeries, Movie — ShowBox (Retrieve the cookie using Login with Google to properly utilize ShowBox.
 - **TorraStream** (`TorraStream`) — en; Movie, Torrent, AsianDrama, TvSeries, Anime — #1 Best Extension – MultiAPI-Based with 4K Torrent Support (Debian) Use Extension Settings
@@ -53,6 +54,7 @@ Exact/alias overlap: **5**
 - **Animekhor** (`Animekhor`) — zh; AnimeMovie, Anime — Anime and Movies includes (Donghuaword)
 - **AnimePahe** (`AnimePahe`) — en; AnimeMovie, Anime, OVA — Animes (SUB/DUB)
 - **AnimeSuge** (`AnimeSuge`) — en; Anime, AnimeMovie, OVA
+- **Animetsu** (`Animetsu`) — en; Anime, AnimeMovie — Animetsu - AniList anime catalogue with the site's Home rails, infinite scroll, sub & dub HLS playback
 - **AnimeVillage** (`AnimeVillage`) — en; Anime, AnimeMovie — AnimeVillage - Anime series, movies & OVAs with English subs and dubs (multi-quality HLS)
 - **AniPM** (`AniPM`) — en; Anime, AnimeMovie, OVA — Anime with Sub & Dub and multi audio
 - **AniSnatch** (`AniSnatch`) — en; Anime, AnimeMovie, OVA — AniSnatch - Watch Anime Online Free
@@ -115,7 +117,6 @@ Exact/alias overlap: **5**
 - **MoviesBazar** (`MoviesBazar`) — en; Movie, TvSeries — The MoviesBazar source only, powered by the PlavioHD addon.
 - **MoviesDrive** (`MoviesDrive`) — en; Movie, TvSeries — The MoviesDrive source only, powered by the PlavioHD addon.
 - **MoviesHunt** (`MoviesHunt`) — en; Movie, TvSeries — The MoviesHunt source only, powered by the PlavioHD addon.
-- **MoviesMod** (`MoviesMod`) — en; Movie, TvSeries — The MoviesMod source only, powered by the PlavioHD addon.
 - **NoirX** (`NoirX`) — en; Movie, TvSeries — NoirX - Movies & TV shows in HD (multi-language, multi-quality, subtitles)
 - **Nxsha** (`Nxsha`) — en; Movie, TvSeries — The Nxsha source only, powered by the PlavioHD addon.
 - **Obejrzyj** (`Obejrzyj`) — en; Movie, TvSeries — The Obejrzyj source only, powered by the PlavioHD addon.

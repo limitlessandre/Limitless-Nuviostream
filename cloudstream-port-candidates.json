@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 190,
-  "no_obvious_native_overlap_count": 185,
+  "cloudstream_provider_count": 191,
+  "no_obvious_native_overlap_count": 186,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 5,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -51,7 +51,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 716,
+      "version": 717,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -81,7 +81,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 44,
+      "version": 45,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -111,7 +111,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 31,
+      "version": 32,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -146,6 +146,33 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.538,
+        "native_matches": []
+      },
+      "priority": "high-priority",
+      "priority_score": 12,
+      "reasons": [
+        "Asian drama / K-drama coverage",
+        "Anime coverage",
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "Moviesmod",
+      "name": "Moviesmod",
+      "description": "Includes TopMovies",
+      "language": "en",
+      "tvTypes": [
+        "TvSeries",
+        "Movie",
+        "AsianDrama",
+        "Anime"
+      ],
+      "version": 34,
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
+      "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.476,
         "native_matches": []
       },
       "priority": "high-priority",
@@ -194,7 +221,7 @@
         "TvSeries",
         "Movie"
       ],
-      "version": 16,
+      "version": 17,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -222,7 +249,7 @@
         "TvSeries",
         "Anime"
       ],
-      "version": 100,
+      "version": 101,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TorraStream.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -711,7 +738,7 @@
         "Anime",
         "Cartoon"
       ],
-      "version": 12,
+      "version": 13,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -808,7 +835,7 @@
         "Anime",
         "OVA"
       ],
-      "version": 29,
+      "version": 30,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -1029,6 +1056,29 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.625,
+        "native_matches": []
+      },
+      "priority": "medium-priority",
+      "priority_score": 4,
+      "reasons": [
+        "Anime coverage"
+      ]
+    },
+    {
+      "internalName": "Animetsu",
+      "name": "Animetsu",
+      "description": "Animetsu - AniList anime catalogue with the site's Home rails, infinite scroll, sub & dub HLS playback",
+      "language": "en",
+      "tvTypes": [
+        "Anime",
+        "AnimeMovie"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v1.cs3",
+      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.667,
         "native_matches": []
       },
       "priority": "medium-priority",
@@ -1280,7 +1330,7 @@
       "tvTypes": [
         "Anime"
       ],
-      "version": 22,
+      "version": 23,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Donghuastream.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -2023,7 +2073,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 41,
+      "version": 42,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -2397,29 +2447,6 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.435,
-        "native_matches": []
-      },
-      "priority": "low-priority",
-      "priority_score": 2,
-      "reasons": [
-        "Movies / Western TV coverage"
-      ]
-    },
-    {
-      "internalName": "MoviesMod",
-      "name": "MoviesMod",
-      "description": "The MoviesMod source only, powered by the PlavioHD addon.",
-      "language": "en",
-      "tvTypes": [
-        "Movie",
-        "TvSeries"
-      ],
-      "version": 1,
-      "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/MoviesMod.cs3",
-      "repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.476,
         "native_matches": []
       },
       "priority": "low-priority",
@@ -2829,7 +2856,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 45,
+      "version": 46,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -3058,7 +3085,7 @@
         "Movie",
         "Torrent"
       ],
-      "version": 11,
+      "version": 12,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/YTS.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -4336,7 +4363,7 @@
         "Anime",
         "Movie"
       ],
-      "version": 24,
+      "version": 25,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
