@@ -1,0 +1,110 @@
+[
+  {
+    "label": "Guardian Fitz",
+    "elapsedMs": 23028,
+    "streamCount": 4,
+    "evidence": [],
+    "nativePlaybackValidated": false,
+    "checks": [
+      {
+        "quality": "1080p",
+        "status": 206,
+        "measuredHeight": 1080
+      },
+      {
+        "quality": "720p",
+        "status": 206,
+        "measuredHeight": 720
+      },
+      {
+        "quality": "1080p",
+        "status": 206,
+        "measuredHeight": 1080
+      },
+      {
+        "quality": "720p",
+        "status": 206,
+        "measuredHeight": 720
+      }
+    ],
+    "statuses": [
+      200,
+      503,
+      204,
+      206
+    ]
+  },
+  {
+    "label": "Amphibia combined",
+    "elapsedMs": 28582,
+    "streamCount": 2,
+    "evidence": [],
+    "nativePlaybackValidated": false,
+    "checks": [
+      {
+        "quality": "1080p",
+        "status": 206,
+        "measuredHeight": 1080
+      },
+      {
+        "quality": "720p",
+        "status": 206,
+        "measuredHeight": 720
+      }
+    ],
+    "statuses": [
+      200,
+      204,
+      206,
+      503
+    ]
+  },
+  {
+    "label": "AOT ordinary",
+    "elapsedMs": 21694,
+    "streamCount": 4,
+    "evidence": [],
+    "nativePlaybackValidated": false,
+    "checks": [
+      {
+        "quality": "720p",
+        "status": 206,
+        "measuredHeight": 720
+      },
+      {
+        "quality": "480p",
+        "status": 206,
+        "measuredHeight": 480
+      },
+      {
+        "quality": "720p",
+        "status": 206,
+        "measuredHeight": 720
+      },
+      {
+        "quality": "480p",
+        "status": 206,
+        "measuredHeight": 480
+      }
+    ],
+    "statuses": [
+      200,
+      204,
+      206
+    ]
+  },
+  {
+    "label": "AOT S0E7",
+    "elapsedMs": 14810,
+    "streamCount": 0,
+    "evidence": [
+      "WCO • DIAG NO SPECIAL MATCH • S0E7 • No special with verified title identity was resolved"
+    ],
+    "nativePlaybackValidated": false,
+    "checks": [],
+    "statuses": [
+      200,
+      503
+    ]
+  }
+]

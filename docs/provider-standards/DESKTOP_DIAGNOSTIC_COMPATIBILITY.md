@@ -1,3 +1,5 @@
+> Historical source-contract investigation from the standards commit. The later [KissKH/WCO safety migration](../../diagnostic-safety/README.md) also investigates Mobile and cached-link reuse. It supersedes use of the WCO sentinel in active Nexus output: the new boundary returns no diagnostic stream rows. The conditional predicates described below do not protect cached launches. Native acceptance is pending.
+
 # Nuvio Desktop diagnostic compatibility
 
 ## Inspected source and scope

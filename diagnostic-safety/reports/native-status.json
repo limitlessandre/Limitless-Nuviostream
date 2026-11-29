@@ -1,0 +1,19 @@
+{
+  "mobile": {
+    "version": "1.1.0-beta.4",
+    "nativeValidated": false,
+    "reason": "No connected Android device/SDK/emulator or /dev/kvm"
+  },
+  "desktop": {
+    "version": "0.1.39-alpha Linux x86_64",
+    "nativeValidated": false,
+    "appImageSha256": "b31f3a130e714a1916b551dd5a4a7e9bb8b5b1cc814966a9fe0929e5792b56f9",
+    "startupAttempted": true,
+    "blockers": [
+      "Missing libmpv.so.2",
+      "Shell launch lacks X display authorization"
+    ]
+  },
+  "remainingProviders": "Not migrated; waiting for initial native acceptance",
+  "legacyCachedDiagnosticUrls": "Application-level vulnerability remains"
+}

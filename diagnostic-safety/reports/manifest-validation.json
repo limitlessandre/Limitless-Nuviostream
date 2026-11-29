@@ -1,0 +1,13 @@
+{
+  "mode": "strict",
+  "checked": 0,
+  "issues": [
+    {
+      "code": "SELECTION_COMPLETENESS_UNPROVED",
+      "severity": "review",
+      "message": "No candidate inventory supplied; omitted superior/unknown sources cannot be checked. Do not treat this as proof of full selection correctness."
+    }
+  ],
+  "nativePlaybackProved": false,
+  "errors": 0
+}

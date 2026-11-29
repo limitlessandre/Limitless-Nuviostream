@@ -1,0 +1,39 @@
+✔ KissKH removes final diagnostic targets for movie (3.559247ms)
+✔ KissKH removes final diagnostic targets for tv (0.199952ms)
+✔ KissKH preserves exact genuine rows when optional diagnostics coexist (0.343939ms)
+✔ KissKH concurrent failures have invocation-local coordinates and no secret leakage (0.36461ms)
+✔ WCO removes final diagnostic targets for movie (0.135444ms)
+✔ WCO removes final diagnostic targets for tv (0.164358ms)
+✔ WCO preserves exact genuine rows when optional diagnostics coexist (0.175224ms)
+✔ WCO concurrent failures have invocation-local coordinates and no secret leakage (0.160572ms)
+✔ unknown upstream text and forged stage never enter internal evidence (0.286582ms)
+✔ logging failure cannot break a valid result or an empty result (0.33804ms)
+✔ KissKH module HTTP 403 is truthful and returns no fake media (2.229551ms)
+✔ KissKH module HTTP 429 is truthful and returns no fake media (1.355754ms)
+✔ KissKH module HTTP 503 is truthful and returns no fake media (1.250024ms)
+✔ KissKH network is safe without inventing absence (1.33316ms)
+✔ KissKH malformed module is safe without inventing absence (1.313831ms)
+✔ KissKH empty module is safe without inventing absence (1.437958ms)
+✔ KissKH missing export is safe without inventing absence (1.309665ms)
+✔ KissKH resolver throws is safe without inventing absence (1.693913ms)
+✔ KissKH resolver empty is safe without inventing absence (1.585631ms)
+✔ KissKH upstream diagnostic is safe without inventing absence (1.55188ms)
+✔ KissKH successes are identical to 1.1.1 including actual naming, subtitles and headers (5.286751ms)
+✔ KissKH optional diagnostic cannot discard a playable row (1.961958ms)
+✔ actual frozen KissKH resolver preserves owned HLS tiers and decrypted subtitle route (10.438759ms)
+✔ browser-style exports also suppress WCO failure without a CommonJS module (15.151495ms)
+✔ canonical internal failure evidence passes strict API-limitation checks (1.932944ms)
+✔ WCO metadata failure preserves its actual stage internally and exports no diagnostic (10.643878ms)
+✔ Amphibia keeps identical production streams and combined Episode 1 ownership (66.733503ms)
+✔ AOT S0E7 retains safe identity rejection and truthful internal NO SPECIAL MATCH (34.912129ms)
+✔ Guardian Fitz candidate retains four identical verified DUB/HSUB streams (33.286527ms)
+✔ audited WCO extraction bytes are unchanged at the start of the repaired artifact (9.72321ms)
+✔ write actual candidate failure output for both pinned Kotlin clients (8.735962ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 355.02063

@@ -1,0 +1,38 @@
+{
+  "legacyKiss": [
+    {
+      "name": "KissKH • DIAG NO SOURCE FOUND",
+      "quality": "DIAG",
+      "url": "https://kisskh.ovh/favicon.ico",
+      "type": "mp4"
+    }
+  ],
+  "legacyWco": [
+    {
+      "name": "WCO • DIAG NO SPECIAL MATCH • S0E7",
+      "quality": "DIAG",
+      "url": "magnet:?dn=WCO%20Unified%20Diagnostic"
+    }
+  ],
+  "genuine": [
+    {
+      "name": "KissKH • HD 720p • [HSUB]",
+      "url": "https://media.invalid/episode.m3u8",
+      "quality": "720p",
+      "language": "Japanese",
+      "type": "m3u8",
+      "headers": {
+        "Referer": "https://player.invalid/"
+      },
+      "subtitles": [
+        {
+          "url": "https://subs.invalid/en.vtt",
+          "language": "English"
+        }
+      ]
+    }
+  ],
+  "kissFailure": [],
+  "wcoFailure": [],
+  "aotFailure": []
+}

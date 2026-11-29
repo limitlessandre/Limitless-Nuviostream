@@ -68,7 +68,9 @@ Canonical visible name: `Provider • DIAG CODE • Concise Explanation`. Put th
 | TIMEOUT | An actual bounded operation/deadline expired; retain metadata/player/media stage |
 | METADATA FAILED | Essential metadata unavailable, malformed or conflicting |
 | UNSUPPORTED CONTENT | An explicit provider capability/access limitation, not unproved source absence |
-| RUNTIME ERROR | Unexpected runtime/module failure, sanitized rather than raw exception text |
+| RUNTIME ERROR | Unexpected resolver failure, sanitized rather than raw exception text |
+| MODULE LOAD FAILED | An executable resolver module could not be fetched, parsed, or initialized; retain an observed HTTP status when available |
+| EXTRACTION FAILED | No valid result remained and the resolver did not expose a more specific observed cause; never claim absence |
 
 Examples: `WCO • DIAG NO EPISODE MATCH • S0E7`, `AsiaFlix • DIAG HTTP 503 • Server unavailable`, `KissKH • DIAG PLAYER FAILED • Embed resolution`.
 
@@ -112,4 +114,4 @@ Retain historical source and a rollback record containing pre-change commits/ent
 
 Record the provider, source class/content scope, evidence/provenance or native verification reference, reason, affected default, tests and limitations before relying on a deviation. Useful mirrors, adaptive sources and provider-specific title conventions are evidence-based exceptions, not shortcuts to more streams. Do not invent identity, tracks, qualities, HTTP causes or diagnostic safety to avoid a failure.
 
-The current WCO 2.9.0 implementation/entry is frozen while native testing proceeds. Findings for other existing providers are in the [active-provider audit](docs/provider-standards/ACTIVE_PROVIDER_AUDIT.md) and [prioritized plan](docs/provider-standards/REMEDIATION_PLAN.md); remediate one authorized provider at a time. These standards/tools do not perform runtime normalization or automatically migrate diagnostics.
+The user-authorized [initial KissKH/WCO diagnostic safety migration](diagnostic-safety/README.md) preserves the audited WCO 2.9.0 extraction bytes behind a media-only result boundary in WCO 2.9.1. Native Mobile/Desktop acceptance is pending; no further WCO extraction rewrite is authorized by this standards text. Findings for other existing providers are in the [active-provider audit](docs/provider-standards/ACTIVE_PROVIDER_AUDIT.md) and [prioritized plan](docs/provider-standards/REMEDIATION_PLAN.md); remediate one authorized provider at a time. These standards/tools do not perform runtime normalization or automatically migrate diagnostics.

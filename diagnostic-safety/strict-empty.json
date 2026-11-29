@@ -1,0 +1,11 @@
+{
+  "policy": {
+    "provider": "KissKH",
+    "diagnosticTransportUnavailable": true
+  },
+  "items": [],
+  "failure": {
+    "code": "EXTRACTION FAILED",
+    "stage": "unknown underlying resolver cause"
+  }
+}

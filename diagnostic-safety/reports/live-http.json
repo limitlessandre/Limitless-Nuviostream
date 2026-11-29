@@ -1,0 +1,731 @@
+{
+  "checkedAt": "2026-11-29T13:39:35.155Z",
+  "kind": "Node live HTTP only",
+  "cases": [
+    {
+      "label": "Guardian Fitz",
+      "elapsedMs": 23028,
+      "streamCount": 4,
+      "checks": [
+        {
+          "name": "WCO • FHD 1080p • [DUB]",
+          "quality": "1080p",
+          "status": 206,
+          "bytes": 65536,
+          "measuredHeight": 1080,
+          "headerNames": [
+            "Referer",
+            "Origin",
+            "User-Agent"
+          ]
+        },
+        {
+          "name": "WCO • HD 720p • [DUB]",
+          "quality": "720p",
+          "status": 206,
+          "bytes": 65536,
+          "measuredHeight": 720,
+          "headerNames": [
+            "Referer",
+            "Origin",
+            "User-Agent"
+          ]
+        },
+        {
+          "name": "WCO • FHD 1080p • [HSUB]",
+          "quality": "1080p",
+          "status": 206,
+          "bytes": 65536,
+          "measuredHeight": 1080,
+          "headerNames": [
+            "Referer",
+            "Origin",
+            "User-Agent"
+          ]
+        },
+        {
+          "name": "WCO • HD 720p • [HSUB]",
+          "quality": "720p",
+          "status": 206,
+          "bytes": 65536,
+          "measuredHeight": 720,
+          "headerNames": [
+            "Referer",
+            "Origin",
+            "User-Agent"
+          ]
+        }
+      ],
+      "evidence": [],
+      "statuses": [
+        {
+          "stage": "metadata",
+          "status": 200
+        },
+        {
+          "stage": "metadata",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 204
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 204
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        }
+      ],
+      "nativePlaybackValidated": false
+    },
+    {
+      "label": "Amphibia combined",
+      "elapsedMs": 28582,
+      "streamCount": 2,
+      "checks": [
+        {
+          "name": "WCO • FHD 1080p • [DUB]",
+          "quality": "1080p",
+          "status": 206,
+          "bytes": 65536,
+          "measuredHeight": 1080,
+          "headerNames": [
+            "Referer",
+            "Origin",
+            "User-Agent"
+          ]
+        },
+        {
+          "name": "WCO • HD 720p • [DUB]",
+          "quality": "720p",
+          "status": 206,
+          "bytes": 65536,
+          "measuredHeight": 720,
+          "headerNames": [
+            "Referer",
+            "Origin",
+            "User-Agent"
+          ]
+        }
+      ],
+      "evidence": [],
+      "statuses": [
+        {
+          "stage": "metadata",
+          "status": 200
+        },
+        {
+          "stage": "metadata",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 204
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        }
+      ],
+      "nativePlaybackValidated": false
+    },
+    {
+      "label": "AOT ordinary",
+      "elapsedMs": 21694,
+      "streamCount": 4,
+      "checks": [
+        {
+          "name": "WCO • HD 720p • [DUB]",
+          "quality": "720p",
+          "status": 206,
+          "bytes": 65536,
+          "measuredHeight": 720,
+          "headerNames": [
+            "Referer",
+            "Origin",
+            "User-Agent"
+          ]
+        },
+        {
+          "name": "WCO • SD 480p • [DUB]",
+          "quality": "480p",
+          "status": 206,
+          "bytes": 65536,
+          "measuredHeight": 480,
+          "headerNames": [
+            "Referer",
+            "Origin",
+            "User-Agent"
+          ]
+        },
+        {
+          "name": "WCO • HD 720p • [HSUB]",
+          "quality": "720p",
+          "status": 206,
+          "bytes": 65536,
+          "measuredHeight": 720,
+          "headerNames": [
+            "Referer",
+            "Origin",
+            "User-Agent"
+          ]
+        },
+        {
+          "name": "WCO • SD 480p • [HSUB]",
+          "quality": "480p",
+          "status": 206,
+          "bytes": 65536,
+          "measuredHeight": 480,
+          "headerNames": [
+            "Referer",
+            "Origin",
+            "User-Agent"
+          ]
+        }
+      ],
+      "evidence": [],
+      "statuses": [
+        {
+          "stage": "metadata",
+          "status": 200
+        },
+        {
+          "stage": "metadata",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 204
+        },
+        {
+          "stage": "source/player/media",
+          "status": 204
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        },
+        {
+          "stage": "source/player/media",
+          "status": 206
+        }
+      ],
+      "nativePlaybackValidated": false
+    },
+    {
+      "label": "AOT S0E7",
+      "elapsedMs": 14810,
+      "streamCount": 0,
+      "checks": [],
+      "evidence": [
+        "WCO • DIAG NO SPECIAL MATCH • S0E7 • No special with verified title identity was resolved"
+      ],
+      "statuses": [
+        {
+          "stage": "metadata",
+          "status": 200
+        },
+        {
+          "stage": "metadata",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 503
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        },
+        {
+          "stage": "source/player/media",
+          "status": 200
+        }
+      ],
+      "nativePlaybackValidated": false
+    }
+  ]
+}

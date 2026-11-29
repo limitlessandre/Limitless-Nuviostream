@@ -1,6 +1,6 @@
 {
   "name": "Limitless Nexus",
-  "version": "2.3.49",
+  "version": "2.3.50",
   "description": "Nexus build repository for Limitless providers. Active playable providers follow the canonical root-level NAMING_STANDARDS.md quality/audio/subtitle/mirror scheme; unknown stream classes are labeled [UNK] instead of guessed.",
   "scrapers": [
     {
@@ -55,14 +55,14 @@
       "id": "limitless-wco",
       "name": "WCO",
       "description": "Standalone unified WCO provider with strict episode identity, combined-episode matching, independent frozen legacy fallback, verified playback headers, measured or first-party-evidenced quality, and stage-specific diagnostics.",
-      "version": "2.9.0",
+      "version": "2.9.1",
       "author": "Limitless Nexus WCO production merge",
       "supportedTypes": [
         "movie",
         "tv",
         "anime"
       ],
-      "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/wco-unified-production-v1.js?rev=290",
+      "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/wco-unified-production-v1.js?rev=291",
       "enabled": true,
       "hasSettings": true,
       "limited": true,
@@ -181,13 +181,13 @@
       "id": "limitless-kisskh",
       "name": "KissKH",
       "description": "Standalone Nexus-owned KissKH provider with strict title ownership, sequential domain/media fallbacks, EncDec token/subtitle handling, adaptive HLS expansion, no-source diagnostics, and Nexus naming-standard tags. Current Japanese first-party KissKH streams are manually verified [HSUB] when no selectable subtitle tracks exist.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": "Limitless Nexus; flow cross-checked against maintained KissKH references",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/kisskh-production-v2.js?rev=111",
+      "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/kisskh-production-v2.js?rev=112",
       "enabled": true,
       "hasSettings": false,
       "limited": true,

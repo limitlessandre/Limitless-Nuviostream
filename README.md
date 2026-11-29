@@ -38,19 +38,19 @@ The current root manifest is authoritative; this table is a documentation checkp
 |---|---:|---|
 | Re:ANIME | 1.8.0 | Established; diagnostic/silent-failure audit findings remain |
 | AniKoto Resurrection Test | 0.2.1 | Experimental Nexus diagnostic rebuild; no Master promotion implied |
-| WCO | 2.9.0 | Unified normal WCO deployed; native Desktop validation in progress; Master unchanged at 2.7.1 |
+| WCO | 2.9.1 | Diagnostic safety output boundary; native Mobile/Desktop acceptance pending; no Master promotion |
 | AsiaFlix | 0.5.3 | Active provider; no longer the old AsiaFlix Test 0.3.6 checkpoint |
 | Tubi | 1.3.1 | Established; wrapper/diagnostic audit findings remain |
 | NetMirror | 2.0.2 | Fast verified route; separate language encodes, not fabricated dual audio |
 | Vidlink | 1.2.0 | General naming decision tree; preserve actual caption tracks |
-| KissKH | 1.1.1 | Scoped first-party Japanese hard-sub verification; diagnostic remediation needed |
+| KissKH | 1.1.2 | Favicon diagnostics removed; scoped first-party Japanese hard-sub verification preserved; native acceptance pending |
 
-Repository manifest version: **2.3.49**. The separate WCO Unified TEST manifest entry was removed after normal WCO installation. Historical WCO implementations remain preserved in Provider Lab. WCO source, manifest metadata and version are unchanged by this standards/testing update.
+Repository manifest version: **2.3.50**. The separate WCO Unified TEST manifest entry was removed after normal WCO installation. Historical WCO implementations remain preserved in Provider Lab. The initial KissKH/WCO diagnostic safety update changes their output boundary only. See [migration status and client limitations](diagnostic-safety/README.md), especially cached-link reuse.
 
 ## Working principles and next work
 
 Preserve working content identity while debugging extraction. A playable URL is not finished until the series/episode, quality, audio/subtitle class, headers and mirror value are verified. Prefer independent useful fallbacks over duplicate frontends. Do not generalize one provider's playback evidence to another.
 
-New work follows the global two-quality default and the detailed standards. Existing providers are initially audited nonblockingly, then maintained one authorized source at a time. HTTP-icon diagnostics and silent wrapper failures are prioritized in the remediation plan, not migrated automatically by this update.
+New work follows the global two-quality default and the detailed standards. Existing providers are initially audited nonblockingly, then maintained one authorized source at a time. The initial KissKH/WCO safety update is ready for native testing; remaining HTTP-icon diagnostics and silent wrapper failures remain queued individually.
 
-WCO 2.9.0 remains under native Desktop testing. Do not begin Master promotion without separate authorization. Read current branch files/manifest and relevant provider regression/release evidence before making changes; this README's checkpoint must not override a newer manifest. The goal is a compact maintainable catalog with reliable, independently useful coverage.
+WCO 2.9.1 and KissKH 1.1.2 remain under native Mobile/Desktop testing. Do not begin Master promotion without separate authorization. Read current branch files/manifest and relevant provider regression/release evidence before making changes; this README's checkpoint must not override a newer manifest. The goal is a compact maintainable catalog with reliable, independently useful coverage.

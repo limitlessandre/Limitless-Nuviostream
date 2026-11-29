@@ -1,0 +1,64 @@
+{
+  "commit": "6a4c781f4a901a0c7488f5f8a4c9ac08357dc0ce",
+  "sources": [
+    {
+      "path": "composeApp/src/commonMain/kotlin/com/nuvio/app/features/streams/StreamModels.kt",
+      "sha256": "5f05aaa86b796870e3b195d4766803e46629c31c985d1336d5cdd4bf6168775e"
+    },
+    {
+      "path": "composeApp/src/commonMain/kotlin/com/nuvio/app/features/streams/StreamAutoPlaySelector.kt",
+      "sha256": "e3d943fd16986959148fdb8481cc9060f4fc6d88eecd48b3d1dd64cd99eaeab1"
+    },
+    {
+      "path": "composeApp/src/commonMain/kotlin/com/nuvio/app/features/streams/StreamAutoPlayModels.kt",
+      "sha256": "602098bcdf76f67d4c541534a81ad29e76cf3f89062628b23e74e15a85d8f994"
+    },
+    {
+      "path": "composeApp/src/commonMain/kotlin/com/nuvio/app/features/streams/StreamLinkCacheRepository.kt",
+      "sha256": "82689a167c4bbc68e87e4b1e1785ebc2fd06e6cbd3037dcaa3770108efdb5679"
+    },
+    {
+      "path": "composeApp/src/fullCommonMain/kotlin/com/nuvio/app/features/plugins/runtime/PluginRuntime.kt",
+      "sha256": "0e5b2e2d4335b5b48468a70b3a3ce6ad039c952b3e241420b882561e11bd5d7c"
+    },
+    {
+      "path": "composeApp/src/commonMain/kotlin/com/nuvio/app/features/plugins/PluginModels.kt",
+      "sha256": "af3eb9ce5cc1a9bdadf71dc19d5781128aba6e6921c3f3bca4f3a816e957ff35"
+    },
+    {
+      "path": "composeApp/src/commonMain/kotlin/com/nuvio/app/features/streams/StreamFetchSupport.kt",
+      "sha256": "baa72ac7e38cbedafe52d6535e7e7bb3068931bf4d413f5562b77e8f7f8bedab"
+    },
+    {
+      "path": "composeApp/src/commonMain/kotlin/com/nuvio/app/features/player/PlayerScreenRuntimeSourceFallback.kt",
+      "sha256": "24181beee6558ccad9cd105d1cb7861c7cae1f014d54986209debc3efff1659a"
+    },
+    {
+      "path": "composeApp/src/commonMain/kotlin/com/nuvio/app/features/player/PlayerScreenRuntimeSourceActions.kt",
+      "sha256": "96243a8ce3cad9ac2aab0ca25bbd3d338f327686ff8c18226d2b5e08618f8d22"
+    },
+    {
+      "path": "composeApp/src/commonMain/kotlin/com/nuvio/app/StreamDestination.kt",
+      "sha256": "4c426e84cc131a34e0d81801d54b37ce87b38a40112945be27a3adfa7fec30bc"
+    },
+    {
+      "path": "composeApp/src/commonMain/kotlin/com/nuvio/app/features/player/PlayerNextEpisodeAutoPlay.kt",
+      "sha256": "90d0cccdd27ac62d25c43b822120ec17003fcad000697a6bfdd6b230fe6e5c72"
+    },
+    {
+      "path": "composeApp/src/commonMain/kotlin/com/nuvio/app/features/streams/StreamsScreen.kt",
+      "sha256": "cd24e5475f0c77d064abd019fcc36238bf547470b1a0d00d4e6711190f146cac"
+    },
+    {
+      "path": "composeApp/src/commonMain/kotlin/com/nuvio/app/features/player/PlayerStreamList.kt",
+      "sha256": "6950038aa43698ee58df4e351ceea992200c0e6ccbde6f102415e37fca1631a7"
+    }
+  ],
+  "adaptations": [
+    "cache clock/storage stubbed",
+    "P2P feature flag mutable; server/Usenet/platform repositories stubbed",
+    "parser Unknown resource text substituted",
+    "fallback repository default arguments supplied by harness; original body unchanged"
+  ],
+  "nativeValidated": false
+}

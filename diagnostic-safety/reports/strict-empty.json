@@ -1,0 +1,18 @@
+{
+  "mode": "strict",
+  "checked": 0,
+  "issues": [
+    {
+      "code": "DIAGNOSTIC_API_LIMIT",
+      "severity": "review",
+      "message": "Empty output retains a typed internal failure because no safe diagnostic transport is available; native display remains unresolved."
+    },
+    {
+      "code": "SELECTION_COMPLETENESS_UNPROVED",
+      "severity": "review",
+      "message": "No candidate inventory supplied; omitted superior/unknown sources cannot be checked. Do not treat this as proof of full selection correctness."
+    }
+  ],
+  "nativePlaybackProved": false,
+  "errors": 0
+}
