@@ -7,7 +7,7 @@
   ],
   "keep_unknown_language": false,
   "keep_multilingual": true,
-  "excluded_count": 545,
+  "excluded_count": 547,
   "excluded": [
     {
       "internalName": "18+",
@@ -1968,20 +1968,6 @@
       "reason": "no-allowed-language"
     },
     {
-      "internalName": "Deokwave",
-      "name": "Deokwave",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Deokwave.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
       "internalName": "Desicinemas",
       "name": "Desicinemas",
       "source": "Phisher Repo",
@@ -3530,6 +3516,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "HDHub4u",
+      "name": "HDHub4u",
+      "source": "raghav repo",
+      "sourceRepo": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/HDHub4u.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "Hdkore",
       "name": "Hdkore",
       "source": "BigBullApp",
@@ -3947,6 +3947,20 @@
         "de"
       ],
       "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/KellerKino.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Kimera",
+      "name": "Kimera",
+      "source": "Phisher Repo",
+      "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+      "language": [
+        "mx"
+      ],
+      "normalizedLanguages": [
+        "mx"
+      ],
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kimera.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -5096,7 +5110,7 @@
       "normalizedLanguages": [
         "da"
       ],
-      "url": "https://raw.githubusercontent.com/sealinwater/north/builds/North.cs3?v=52",
+      "url": "https://raw.githubusercontent.com/sealinwater/north/builds/North.cs3?v=54",
       "reason": "no-allowed-language"
     },
     {
@@ -6255,6 +6269,20 @@
         "ar"
       ],
       "url": "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/Takkiadrama.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "TamilBlaster",
+      "name": "TamilBlaster",
+      "source": "Desi Extensions",
+      "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
+      "language": [
+        "ta"
+      ],
+      "normalizedLanguages": [
+        "ta"
+      ],
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilBlaster.cs3",
       "reason": "no-allowed-language"
     },
     {

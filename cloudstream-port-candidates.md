@@ -69,6 +69,7 @@ Exact/alias overlap: **5**
 - **EclipsiaAnime** (`EclipsiaAnime`) — en; Anime, AnimeMovie, OVA — AniList & Kitsu Catalog with Anime Providers
 - **GoTaku** (`GoTaku`) — en; Anime, AnimeMovie, OVA — Hardsub and dub from Gotaku
 - **HiAnime** (`HiAnime`) — en; Anime, OVA
+- **JustAnime** (`JustAnime`) — en; Anime, AnimeMovie, OVA — Watch Sub & Dub Anime in HD from JustAnime
 - **Kickassanime** (`Kickassanime`) — en; AnimeMovie, Anime, OVA
 - **NineAnime** (`NineAnime`) — en; Anime, AnimeMovie, OVA — anime from 9anime clone with sub and dub
 - **OHLI24** (`OHLI24`) — en; Anime, AnimeMovie — OHLI24 - Korean anime streaming (K-sub)
@@ -76,7 +77,6 @@ Exact/alias overlap: **5**
 - **Otakutsu** (`Otakutsu`) — en; Anime, AnimeMovie — Anime streaming from Otakutsu
 - **RaghavAnime** (`RaghavAnime`) — en; Anime, AnimeMovie, OVA — ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources
 - **RaghavAnimeKitsu** (`RaghavAnimeKitsu`) — en; Anime, AnimeMovie, OVA — ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog
-- **Senshi** (`Senshi`) — en; Anime, AnimeMovie, OVA — site is down dont download
 - **Subsplease** (`Subsplease`) — en; Anime — One stop shop for new animes!
 - **TwoDHive** (`TwoDHive`) — en; Anime, AnimeMovie, OVA — Anime and movies from 2Dhive with Sub and Dub support
 - **WatchAnimeWorld** (`WatchAnimeWorld`) — en; Anime, AnimeMovie — WatchAnimeWorld - Hindi, Tamil, Telugu & English anime with Mega multi-audio HLS playback

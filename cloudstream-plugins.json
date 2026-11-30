@@ -1156,16 +1156,16 @@
     "name": "EasyPlayProvider"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/73a4a39480e0d4ca/Eclipsia.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/581c84e682c6d971/Eclipsia.cs3",
     "status": 1,
-    "version": 18,
+    "version": 20,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1078437,
+    "fileSize": 1074639,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1174,19 +1174,19 @@
     ],
     "iconUrl": "https://cs3-server.orkestr.run/img/47cdacc9a3f2f869.png",
     "apiVersion": 1,
-    "fileHash": "sha256-73a4a39480e0d4ca81b445ce560197f736983b33acd451e2c63b264b910c0dde"
+    "fileHash": "sha256-581c84e682c6d971d3537dd24f9d3f5d77bbdf4c65ff44a6c00190f333495cee"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/c48fec895ce7053c/EclipsiaAnime.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/7ffce22c5c17c926/EclipsiaAnime.cs3",
     "status": 1,
-    "version": 12,
+    "version": 13,
     "name": "EclipsiaAnime",
     "internalName": "EclipsiaAnime",
     "authors": [
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 997254,
+    "fileSize": 997256,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1196,7 +1196,7 @@
     ],
     "iconUrl": "https://cs3-server.orkestr.run/img/47cdacc9a3f2f869.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c48fec895ce7053c9167c9e703bf19d20cd2e56592f34c15409f8b7dcdebe087"
+    "fileHash": "sha256-7ffce22c5c17c926161538831cc82d5192f8fc3891639e480f6442e96c112587"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/files/1758b60e2025909a/EclipsiaBDIX.cs3",
@@ -1653,16 +1653,38 @@
     "fileHash": "sha256-cfb3559349aacc4138567f4492b5e6943d7820bb0e88ebdeec251bef355849ab"
   },
   {
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/JustAnime.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "JustAnime",
+    "internalName": "JustAnime",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "Watch Sub & Dub Anime in HD from JustAnime",
+    "fileSize": 37157,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://justanime.to/icon-192.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-069da9302cd92bbfd7b81c87eb1a852194ecbae992c2a3ce2182ec82c1511533"
+  },
+  {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
     "status": 1,
-    "version": 54,
+    "version": 57,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 657586,
+    "fileSize": 685215,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -1671,7 +1693,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-3fcbc8db3054526a67345af8a3908fc042391994eaf254ca2359728704015b3d"
+    "fileHash": "sha256-8de8d9ec6a72b5315b71b67ef120a5cf26f690195d5c36dbecd797269f82e720"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
@@ -2963,28 +2985,6 @@
     "fileHash": "sha256-3479bd5098923ca06fae56a53b733f58efe01e2d3911444be940899c17b6549f"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Senshi.cs3",
-    "status": 1,
-    "version": 15,
-    "name": "Senshi",
-    "internalName": "Senshi",
-    "authors": [
-      "raghav"
-    ],
-    "description": "site is down dont download",
-    "fileSize": 114378,
-    "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "language": "en",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "iconUrl": "https://senshi.to/assets/Senshi_Logo-D4bDbCzd.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-c7015a11f1f6dd8afd9bbe086271807ee517e3fc928e7896c87203b3a57c7a13"
-  },
-  {
     "name": "SeriousSam",
     "internalName": "SeriousSam",
     "description": "Play Serious Sam.",
@@ -3221,14 +3221,14 @@
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Streamed.cs3",
     "status": 1,
-    "version": 30,
+    "version": 31,
     "name": "Streamed",
     "internalName": "Streamed",
     "authors": [
       "kraptor"
     ],
     "description": "Streamed ile Canlı Spor Yayınlarını İzleyebilirsiniz.",
-    "fileSize": 32923,
+    "fileSize": 33987,
     "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "en",
     "tvTypes": [
@@ -3236,7 +3236,7 @@
     ],
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://streamed.pk/&size=128",
     "apiVersion": 1,
-    "fileHash": "sha256-ca97ea8a05797c90e282fafaef6668088f8e88df15028336a7c59d9ba729223a"
+    "fileHash": "sha256-95e760b2bc6fb879495782aeb31b50bcbd1497a0ec433c143e7465fad9d32973"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
@@ -3857,14 +3857,14 @@
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/WatchWrestling.cs3",
     "status": 1,
-    "version": 19,
+    "version": 20,
     "name": "WatchWrestling",
     "internalName": "WatchWrestling",
     "authors": [
       "kraptor"
     ],
     "description": "Watch WWE | WWE Raw | Smackdown Live",
-    "fileSize": 20293,
+    "fileSize": 20303,
     "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "en",
     "tvTypes": [
@@ -3872,7 +3872,7 @@
     ],
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://instapro.ac&size=32",
     "apiVersion": 1,
-    "fileHash": "sha256-87810f2811d5b0e87686b4c7acfa1336aeb252d2ad7c4557bebd99ab4b4c7a06"
+    "fileHash": "sha256-a7f3f870017e1dec183dad3d75cdde2706312d5d3686f7089ae7ab930d250666"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Way2Movies.png",
