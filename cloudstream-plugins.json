@@ -129,6 +129,28 @@
     "fileHash": "sha256-505a7f2d1a4eb9e3078ed4ad88249471d60dd111a14a3392751fea0c55a49b52"
   },
   {
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniHosts.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "AniHosts",
+    "internalName": "AniHosts",
+    "authors": [
+      "KSHITIJ8473"
+    ],
+    "description": "Anime with multi audio (hindi,english,sub,kannada,telugu,tamil)",
+    "fileSize": 87645,
+    "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://anihosts.xyz/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-cf7629e022aae7b7a19f8ae1ceae9b4139fff9963e56de865a6b341ce98d94ea"
+  },
+  {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anikage.cs3",
     "status": 1,
     "version": 8,
@@ -1156,16 +1178,16 @@
     "name": "EasyPlayProvider"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/581c84e682c6d971/Eclipsia.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/d71fab87728b408e/Eclipsia.cs3",
     "status": 1,
-    "version": 20,
+    "version": 21,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1074639,
+    "fileSize": 1075403,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1174,7 +1196,7 @@
     ],
     "iconUrl": "https://cs3-server.orkestr.run/img/47cdacc9a3f2f869.png",
     "apiVersion": 1,
-    "fileHash": "sha256-581c84e682c6d971d3537dd24f9d3f5d77bbdf4c65ff44a6c00190f333495cee"
+    "fileHash": "sha256-d71fab87728b408ef0dd2c862920172ef75f4d4b2f947ccde1a798401bea716a"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/files/7ffce22c5c17c926/EclipsiaAnime.cs3",
@@ -1301,14 +1323,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
     "status": 1,
-    "version": 42,
+    "version": 43,
     "name": "FourKHDHub",
     "internalName": "FourKHDHub",
     "authors": [
       "Phisher98"
     ],
     "description": "4K Movies Extension by HDHUB4U",
-    "fileSize": 141399,
+    "fileSize": 145165,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -1317,7 +1339,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-810d4bc2b4a096747551bcd74a67deaab81bc8081be61fd1fa4a688c986a0700"
+    "fileHash": "sha256-20190747b88ee04f7111f1c195226f73eecf9cec581f034b79d50e9532e4666a"
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Replaymatch.cs3",
@@ -3241,7 +3263,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 718,
+    "version": 719,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -3249,7 +3271,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2254360,
+    "fileSize": 2307031,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -3262,7 +3284,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-9fded46729e1f1532380643d551ebc1886957ca5b14fb73584c31ceefdaf4875"
+    "fileHash": "sha256-31e66da9e07bb55de84eb9b850e478c68204a496736129e5a821d63908c6856a"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
@@ -3604,14 +3626,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
     "status": 1,
-    "version": 46,
+    "version": 47,
     "name": "UHDmoviesProvider",
     "internalName": "UHDmoviesProvider",
     "authors": [
       "Phisher98"
     ],
     "description": "Indian Multi-language 4K Provider",
-    "fileSize": 128990,
+    "fileSize": 133572,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -3620,7 +3642,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/UHDmoviesProvider/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-96798618d155b8fec9feed0ec01a6cce69bd6fbec09332244105f2c17299a415"
+    "fileHash": "sha256-76996d96a76764aaec4a6840e7f5831563ebf2bbece7c9f52da1d20cbc7fad5e"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
@@ -3837,14 +3859,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/WatchParty.cs3",
     "status": 1,
-    "version": 2,
+    "version": 3,
     "name": "WatchParty",
     "internalName": "WatchParty",
     "authors": [
       "Phisher98"
     ],
     "description": "Synchronized Watch Party: Watch movies and series together with real-time playback sync, persistent chat window, and host moderation.",
-    "fileSize": 169939,
+    "fileSize": 242036,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -3852,7 +3874,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/w1.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-0df347efeaeb9a393832c3f271276ee4e422bd207ea52a4cdc3e3c8a5236818c"
+    "fileHash": "sha256-6ac901b680a904436aa93ae3024c91f146d94b21f2ab55cd9ab6bbc6f6bf84a3"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/WatchWrestling.cs3",
@@ -3942,14 +3964,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
     "status": 1,
-    "version": 32,
+    "version": 33,
     "name": "XDMovies",
     "internalName": "XDMovies",
     "authors": [
       "Phisher98"
     ],
     "description": "Watch Latest Movies",
-    "fileSize": 242612,
+    "fileSize": 246454,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -3962,7 +3984,7 @@
     ],
     "iconUrl": "https://huh.xdmovies.wtf/assets/logo1.png",
     "apiVersion": 1,
-    "fileHash": "sha256-280b9fdffeb8b23ccc46ca9153d214319fa7cbf6d9ae9654f9c805433da9363f"
+    "fileHash": "sha256-78317eabb22f5c0ba6c2d49cab53edf8aae9b8a5e08262fa7b34e20136f4d700"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/YoTurkish.cs3",

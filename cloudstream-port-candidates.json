@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 191,
-  "no_obvious_native_overlap_count": 186,
+  "cloudstream_provider_count": 192,
+  "no_obvious_native_overlap_count": 187,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 5,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -51,7 +51,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 718,
+      "version": 719,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -111,7 +111,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 32,
+      "version": 33,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -865,6 +865,30 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.462,
+        "native_matches": []
+      },
+      "priority": "medium-priority",
+      "priority_score": 4,
+      "reasons": [
+        "Anime coverage"
+      ]
+    },
+    {
+      "internalName": "AniHosts",
+      "name": "AniHosts",
+      "description": "Anime with multi audio (hindi,english,sub,kannada,telugu,tamil)",
+      "language": "en",
+      "tvTypes": [
+        "Anime",
+        "AnimeMovie",
+        "OVA"
+      ],
+      "version": 4,
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniHosts.cs3",
+      "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.4,
         "native_matches": []
       },
       "priority": "medium-priority",
@@ -2004,8 +2028,8 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 20,
-      "url": "https://cs.eclipsia.dpdns.org/files/581c84e682c6d971/Eclipsia.cs3",
+      "version": 21,
+      "url": "https://cs.eclipsia.dpdns.org/files/d71fab87728b408e/Eclipsia.cs3",
       "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -2073,7 +2097,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 42,
+      "version": 43,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -2856,7 +2880,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 46,
+      "version": 47,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -3722,7 +3746,7 @@
       "tvTypes": [
         "All"
       ],
-      "version": 2,
+      "version": 3,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/WatchParty.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {

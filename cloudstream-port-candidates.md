@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **191**  
-No obvious native overlap: **186**  
+Filtered CloudStream providers: **192**  
+No obvious native overlap: **187**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **5**
 
@@ -46,6 +46,7 @@ Exact/alias overlap: **5**
 - **AniChan** (`AniChan`) — en; Anime, AnimeMovie — Watch Anime in HD with Sub, Dub and Hardsub
 - **Anichi** (`Anichi`) — en; AnimeMovie, Anime, OVA — AllManga/Mkissa Source
 - **Anidap** (`Anidap`) — en; Anime, AnimeMovie, OVA — Anime with Sub, Dub from Anidap
+- **AniHosts** (`AniHosts`) — en; Anime, AnimeMovie, OVA — Anime with multi audio (hindi,english,sub,kannada,telugu,tamil)
 - **Anikage** (`Anikage`) — en; AnimeMovie, Anime, OVA
 - **AniKoto** (`AniKoto`) — en; Anime, AnimeMovie, OVA
 - **AniKotoAnime** (`AniKotoAnime`) — en; Anime, AnimeMovie, OVA — AniKoto Anime - Watch Anime Sub & Dub in HD
