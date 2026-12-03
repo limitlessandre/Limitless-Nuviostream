@@ -7,7 +7,7 @@
   ],
   "keep_unknown_language": false,
   "keep_multilingual": true,
-  "excluded_count": 548,
+  "excluded_count": 551,
   "excluded": [
     {
       "internalName": "18+",
@@ -511,6 +511,20 @@
         "uk"
       ],
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/AnimeONProvider.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "AnimePlay",
+      "name": "AnimePlay",
+      "source": "Desi Extensions",
+      "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimePlay.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -1314,6 +1328,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "BigBullPremium",
+      "name": "BigBullPremium",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BigBullPremium.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "BingedReview",
       "name": "BingedReview",
       "source": "Cinephile",
@@ -1683,6 +1711,20 @@
         "bn"
       ],
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/Cinedoz.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "CineDoze",
+      "name": "CineDoze",
+      "source": "Redowan's BDIX repository",
+      "sourceRepo": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
+      "language": [
+        "bn"
+      ],
+      "normalizedLanguages": [
+        "bn"
+      ],
+      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/CineDoze.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -2080,6 +2122,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "DiziBak",
+      "name": "DiziBak",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBak.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "DiziBal",
       "name": "DiziBal",
       "source": "BigBullApp",
@@ -2427,20 +2483,6 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziSol.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "Dizist",
-      "name": "Dizist",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -3214,6 +3256,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "FloxAnimeIndia",
+      "name": "FloxAnimeIndia",
+      "source": "Desi Extensions",
+      "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/FloxAnimeIndia.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "FS27",
       "name": "FrenchStream",
       "source": "AllForU",
@@ -3583,20 +3639,6 @@
         "ru"
       ],
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/HDrezkaProvider.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "HentaiUkrProvider",
-      "name": "HentaiUkrProvider",
-      "source": "CakesTwix Providers Repository Codeberg",
-      "sourceRepo": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/master/repo.json",
-      "language": [
-        "uk"
-      ],
-      "normalizedLanguages": [
-        "uk"
-      ],
-      "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/HentaiUkrProvider.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -4563,6 +4605,20 @@
         "id"
       ],
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Minioppai.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Mlsbd",
+      "name": "Mlsbd",
+      "source": "Redowan's BDIX repository",
+      "sourceRepo": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
+      "language": [
+        "bn"
+      ],
+      "normalizedLanguages": [
+        "bn"
+      ],
+      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/Mlsbd.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -7329,20 +7385,6 @@
         "de"
       ],
       "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/ZDF.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "Zdizi",
-      "name": "Zdizi",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Zdizi.cs3",
       "reason": "no-allowed-language"
     },
     {

@@ -345,7 +345,7 @@
     "name": "AnimeSuge"
   },
   {
-    "version": 1,
+    "version": 2,
     "internalName": "Animetsu",
     "name": "Animetsu",
     "pluginClassName": "com.allforu.AnimetsuPlugin",
@@ -360,11 +360,11 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v1.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v2.cs3",
     "description": "Animetsu - AniList anime catalogue with the site's Home rails, infinite scroll, sub & dub HLS playback",
     "iconUrl": "https://animetsu.site/android-chrome-512x512.png",
-    "fileHash": "sha256-76dbfee4f2ce9b88b882f48b74e88dcc18ff5589d10a0960cf5df8a22b44f99f",
-    "fileSize": 65489
+    "fileHash": "sha256-5f49077e5fe180e7f83e261f5674dc926d1db2261195daa675bb4f7b6b75a663",
+    "fileSize": 71866
   },
   {
     "version": 7,
@@ -1178,16 +1178,16 @@
     "name": "EasyPlayProvider"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/d71fab87728b408e/Eclipsia.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/385c59fae49f1cfb/Eclipsia.cs3",
     "status": 1,
-    "version": 21,
+    "version": 22,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1075403,
+    "fileSize": 1075964,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1196,7 +1196,7 @@
     ],
     "iconUrl": "https://cs3-server.orkestr.run/img/47cdacc9a3f2f869.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d71fab87728b408ef0dd2c862920172ef75f4d4b2f947ccde1a798401bea716a"
+    "fileHash": "sha256-385c59fae49f1cfbb7020bb62e579309736641d77743433f9e054f9421fd73e6"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/files/7ffce22c5c17c926/EclipsiaAnime.cs3",
@@ -2129,6 +2129,29 @@
     "fileSize": 7732050
   },
   {
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MkvBase.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "MkvBase",
+    "internalName": "MkvBase",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "",
+    "fileSize": 48313,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "fileHash": "sha256-e6cc94ae412045ed526d05289eafa6e263a9046fadd0606b82c66ecd42091450"
+  },
+  {
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/moviebox.png",
     "fileHash": "sha256-dba3dfa0a73278b366e787dab4c84e2bf15d63bd80f6dae5664bfeabc5d01dd0",
     "apiVersion": 1,
@@ -2173,10 +2196,10 @@
   },
   {
     "iconUrl": "https://movienestbd.best/favicon.png",
-    "fileHash": "sha256-c08eba0637134f6287c976eee07b55ab5ebb7b05838c1c45a8be91c900747fd2",
+    "fileHash": "sha256-4093229ad83ae0a4b8d7a8628a6bff5990eb224c05265e21b0ca0063873394e6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Mamun015/mamun015-cloudstream-bdix",
-    "fileSize": 31445,
+    "fileSize": 31372,
     "status": 1,
     "language": "en",
     "authors": [
@@ -2192,7 +2215,7 @@
       "Documentary",
       "Others"
     ],
-    "version": 5,
+    "version": 3,
     "internalName": "Movienestbd",
     "description": "MovieNestBD. Movies, web series and anime in many languages, with direct HLS links.",
     "url": "https://raw.githubusercontent.com/Mamun015/mamun015-cloudstream-bdix/builds/Movienestbd.cs3",

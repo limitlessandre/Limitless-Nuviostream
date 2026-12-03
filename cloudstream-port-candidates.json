@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 192,
-  "no_obvious_native_overlap_count": 187,
+  "cloudstream_provider_count": 193,
+  "no_obvious_native_overlap_count": 188,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 5,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -21,7 +21,7 @@
         "Documentary",
         "Others"
       ],
-      "version": 5,
+      "version": 3,
       "url": "https://raw.githubusercontent.com/Mamun015/mamun015-cloudstream-bdix/builds/Movienestbd.cs3",
       "repositoryUrl": "https://github.com/Mamun015/mamun015-cloudstream-bdix",
       "overlap": {
@@ -146,6 +146,33 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.538,
+        "native_matches": []
+      },
+      "priority": "high-priority",
+      "priority_score": 12,
+      "reasons": [
+        "Asian drama / K-drama coverage",
+        "Anime coverage",
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "MkvBase",
+      "name": "MkvBase",
+      "description": "",
+      "language": "en",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime",
+        "AsianDrama"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MkvBase.cs3",
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.308,
         "native_matches": []
       },
       "priority": "high-priority",
@@ -1097,8 +1124,8 @@
         "Anime",
         "AnimeMovie"
       ],
-      "version": 1,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v1.cs3",
+      "version": 2,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v2.cs3",
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -2028,8 +2055,8 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 21,
-      "url": "https://cs.eclipsia.dpdns.org/files/d71fab87728b408e/Eclipsia.cs3",
+      "version": 22,
+      "url": "https://cs.eclipsia.dpdns.org/files/385c59fae49f1cfb/Eclipsia.cs3",
       "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
       "overlap": {
         "status": "no-obvious-overlap",

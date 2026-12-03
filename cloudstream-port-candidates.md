@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **192**  
-No obvious native overlap: **187**  
+Filtered CloudStream providers: **193**  
+No obvious native overlap: **188**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **5**
 
@@ -15,6 +15,7 @@ Exact/alias overlap: **5**
 - **SuperStream** (`SuperStream`) — en; AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie — SuperStream (Retrieve the cookie using Login with Google to properly utilize SuperStream.
 - **XDMovies** (`XDMovies`) — en; AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie — Watch Latest Movies
 - **CineStream** (`CineStream`) — en; TvSeries, Movie, AsianDrama, Anime, Torrent — One stop solution for Movies, Series, Anime, AsianDrama and Torrents
+- **MkvBase** (`MkvBase`) — en; Movie, TvSeries, Anime, AsianDrama
 - **Moviesmod** (`Moviesmod`) — en; TvSeries, Movie, AsianDrama, Anime — Includes TopMovies
 - **ReelFren** (`ReelFren`) — en; Movie, TvSeries, Anime, AsianDrama — ReelFren Provide Shorts Videos From Various Providers
 - **ShowBox** (`ShowBox`) — en; AsianDrama, Anime, TvSeries, Movie — ShowBox (Retrieve the cookie using Login with Google to properly utilize ShowBox.
