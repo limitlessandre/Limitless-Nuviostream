@@ -10,8 +10,15 @@ Updated: 2026-12-04. Working directly on `Limitless-nexus` (base a49099a) per th
 | 111477, PrimeSrc, vidfast | BLOCKED (Cloudflare/token) | not bypassed |
 | vidrock, vidsrc family, vidnest, nontongo, 2embed | BLOCKED/REJECTED | obfuscation, rotating tokens or no media |
 | Kodi / SkyStream / Hikari / Stremio / SA7ANI readable providers | DISCOVERED | next mining targets |
+| movy.sx (`api.wecollege.net`, Euthopiar plugin `movy.js`) | BLOCKED | 2026-12-04: /seed and sources endpoints return Cloudflare 403 HTML from this environment; not bypassed |
+| bingr / 7movies / fmovies (Euthopiar plugins) | REJECTED as independent families | aggregate vidrock/vidnest/cinezo/punkflix/vidbolt embeds (403 or already BLOCKED) |
+| freekz.to | REJECTED as independent | uses Aoneroom (same family as NetMirror/Vidlink) |
 
 Nexus commit log for this effort is appended below as each provider lands.
+
+- `0e359fc` Pluto TV 0.1.1 (manifest 2.3.51). Verified: raw Nexus file SHA-256 == local `ba85b377…`; 11/11 Pluto tests, strict fixture 0 errors, 94/94 standards+diagnostic-safety tests; live Daria S1E1/S1E3 OK, S3E5 NO EPISODE MATCH. Native playback PENDING USER TEST.
+
+**Resume action:** continue mining Kodi `plugin.video.*`, SkyStream/Hikari plugin lists and Stremio addons returning direct HTTP streams for an unblocked, non-Aoneroom, non-embed-aggregator family; only 1 of the target ≤10 providers exists so far.
 
 ---
 # Historical Phase-1 checkpoint (feature branch; IA content superseded)
