@@ -1,6 +1,6 @@
 {
   "name": "Limitless Nuviostream",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "description": "Confirmed Limitless Nexus providers with canonical quality, audio/subtitle, mirror, and unknown-stream naming standards.",
   "scrapers": [
     {
@@ -30,15 +30,15 @@
     {
       "id": "limitless-wco",
       "name": "WCO",
-      "description": "Confirmed WCO provider with mirror coverage, strict title/episode ownership, anime identity support, specials handling, Power Rangers mapping, and Nexus naming standards.",
-      "version": "2.7.1",
+      "description": "Standalone unified WCO provider with strict episode identity, combined-episode matching, independent frozen legacy fallback, verified playback headers, measured or first-party-evidenced quality, and stage-specific diagnostics.",
+      "version": "2.9.1",
       "author": "Limitless Nexus WCO production merge",
       "supportedTypes": [
         "movie",
         "tv",
         "anime"
       ],
-      "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/wco-master.js?rev=271p2",
+      "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/wco-unified-production-v1.js?rev=291",
       "enabled": true,
       "hasSettings": true,
       "limited": true,
