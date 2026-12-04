@@ -1,6 +1,6 @@
 {
   "name": "Limitless Nexus",
-  "version": "2.3.51",
+  "version": "2.3.52",
   "description": "Nexus build repository for Limitless providers. Active playable providers follow the canonical root-level NAMING_STANDARDS.md quality/audio/subtitle/mirror scheme; unknown stream classes are labeled [UNK] instead of guessed.",
   "scrapers": [
     {
@@ -221,6 +221,27 @@
         "m3u8"
       ],
       "logo": "https://pluto.tv/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "limitless-internet-archive-cartoons",
+      "name": "Internet Archive",
+      "description": "Internet Archive (archive.org) episode-file provider for English-original series. Identity proof = SxxExx coordinate AND exact TMDB episode title in the file path; MP4 ftyp probe; archive.org first-party heights; foreign/hard-sub-marked files rejected. User uploads: availability varies and some items are access-restricted. Verified live 2026-12-04 for Gravity Falls, Adventure Time, Regular Show, Daria, The Simpsons, DuckTales (2017) and Hey Arnold! S1E1; native Nuvio playback PENDING.",
+      "version": "0.1.0",
+      "author": "Limitless Nexus cartoon expansion",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/ccr-aac41f4a-18xij8/custom/providers/internet-archive-cartoons-nexus-v1.js?rev=010",
+      "enabled": true,
+      "hasSettings": false,
+      "limited": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://archive.org/images/glogo.jpg",
       "contentLanguage": [
         "en"
       ]

@@ -234,7 +234,6 @@ async function validateAndBuild(boot, episode, meta, deadline) {
     quality: height ? `${height}p` : "Auto",
     language: englishAudio ? "English" : undefined,
     headers,
-    behaviorHints: { notWebReady: false },
     provider: "pluto-tv"
   };
 }

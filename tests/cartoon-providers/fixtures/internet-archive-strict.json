@@ -1,0 +1,13 @@
+{
+  "policy": { "provider": "Internet Archive" },
+  "items": [
+    { "row": { "name": "Internet Archive • FHD 1080p • [DUB]", "url": "https://archive.invalid/download/item/S1E2.mp4", "quality": "1080p", "language": "English" },
+      "evidence": { "media": { "validated": true }, "source": { "firstParty": true, "urlBound": true, "identityBound": true, "height": 1080 }, "content": { "trusted": true, "originalLanguage": "en" } } },
+    { "row": { "name": "Internet Archive • SD 480p • [DUB]", "url": "https://archive.invalid/download/item2/S1E2.ia.mp4", "quality": "480p", "language": "English" },
+      "evidence": { "media": { "validated": true }, "source": { "firstParty": true, "urlBound": true, "identityBound": true, "height": 480 }, "content": { "trusted": true, "originalLanguage": "en" } } }
+  ],
+  "candidateInventory": [
+    { "url": "https://archive.invalid/download/item/S1E2.mp4", "validated": true, "height": 1080 },
+    { "url": "https://archive.invalid/download/item2/S1E2.ia.mp4", "validated": true, "height": 480 }
+  ]
+}

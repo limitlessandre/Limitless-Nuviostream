@@ -1,0 +1,6 @@
+const prov={pluto:require(require('path').join(__dirname,'../../../custom/providers/pluto-cartoons-nexus-v1.js')),ia:require(require('path').join(__dirname,'../../../custom/providers/internet-archive-cartoons-nexus-v1.js'))};
+const shows={'The Owl House':92685,'Amphibia':85349,'Gravity Falls':40075,'Adventure Time':15260,'The Amazing World of Gumball':37606,'Steven Universe':61175,'Regular Show':31132,'SpongeBob SquarePants':387,'Ben 10 (2005)':4686,'Star vs. the Forces of Evil':61923,'Teen Titans (2003)':604,'Danny Phantom':2309,'The Ren & Stimpy Show':504,'Daria':2131,'Ed, Edd n Eddy':606,'Rocko\'s Modern Life':657,'Hey Arnold!':537,'The Simpsons':456,'Futurama':615,'DuckTales (2017)':72350};
+const eps=[[1,1],[1,2],[1,3],[2,2]];
+(async()=>{const out=[];for(const [n,id] of Object.entries(shows)){for(const [s,e] of eps){for(const [k,p] of Object.entries(prov)){const t=Date.now();const r=await p.getStreams(String(id),'tv',s,e);const d=p.lastDiagnostics;
+out.push({show:n,tmdb:id,s,e,provider:k,ms:Date.now()-t,rows:r.map(x=>x.name),sample:r[0]?decodeURIComponent(r[0].url).replace(/^https:\/\/archive\.org\/download\//,'').replace(/\?.*/,'').slice(0,100):null,diag:r.length?null:(d[d.length-1]||{}).name});}}}
+require('fs').writeFileSync(process.argv[2],JSON.stringify(out,null,1));console.log('done',out.length)})();

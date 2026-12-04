@@ -1,19 +1,38 @@
 # Cartoon provider expansion — resume checkpoint
 
-Branch: `ccr-aac41f4a-18xij8` (created from `origin/Limitless-nexus` @ a49099a). Master/Provider Lab untouched.
-Drive docs 00–07 are READ-ONLY for this connector (canEdit=false), so all research is kept here as Markdown/CSV and must be synced to Drive manually (see "Drive sync").
+Updated: 2026-12-04. Branch `ccr-aac41f4a-18xij8` (from `origin/Limitless-nexus` a49099a). Master/Provider Lab untouched. Provider file SHA-256 (prefix, taken before the final commit): pluto `1ddcac878135ca3a…`, internet-archive `b2c6ec21c1782c54…` — recompute with `sha256sum` after any edit.
 
-## Current phase
-Phase 1 (discovery) in progress → Phase 2 baseline → Phase 3 candidate probing.
+## Status by phase
+| Phase | State |
+|---|---|
+| 1 Discovery catalog | DONE (63 entries in `repo-catalog.csv`; 40 CloudStream repo.json crawled → `data/cloudstream-repo-plugins-2026-12-04.json`, 804 plugin entries; HEAD SHAs in `data/github-heads-…json`). Kodi/SkyStream/Hikari/Aniyomi add-ons are only DISCOVERED, not mined. |
+| 2 Baseline (TMDB IDs/episode titles) | DONE for 20 shows (see `coverage-matrix.md`); Looney Tunes/Tom & Jerry classics NOT mappable (TMDB has no usable episode graph) |
+| 3 Candidates | 24 candidates reviewed (`candidates.md`); 2 implemented, 1 high-value lead BLOCKED (111477), 1 BLOCKED (PrimeSrc) |
+| 4 Standards | Both providers: canonical names, bounded requests, typed internal diagnostics, strict checker clean. Visible diagnostics: INTERNAL-ONLY – CLIENT BLOCKER (`DIAGNOSTICS.md`) |
+| 5 Verification | LIVE_HTTP only. NATIVE_PLAYBACK = PENDING everywhere (no client in sandbox) |
 
-## Environment facts (2026-12-04)
-- Egress is proxy-allowlisted: many hosts return 000 (blocked). WCO hosts return 403 to curl. Live verification is limited to reachable hosts; record every block.
-- `gh api` only reaches this repo; upstream repos are read via anonymous `git clone` (research clones in /home/user/research-clones, NOT committed) and raw.githubusercontent.com.
-- No Nuvio Mobile/Desktop available → NATIVE_PLAYBACK is PENDING for everything.
+## Commits
+`0da22b5` checkpoint · `aee6fba` catalog+candidates · `6dfc76e` Pluto TV provider · (next commit) Internet Archive provider, coverage matrix, notes. Rollback: `PROVIDER_NOTES.md#rollback`.
 
-## Resume
-1. Read this file, `repo-catalog.csv`, `candidates.md`, `coverage-matrix.md`.
-2. Continue at the "Next step" below.
+## Reproduce
+```sh
+node --test tests/cartoon-providers/*.test.cjs                       # 25 offline tests
+node scripts/check-provider-standards.js tests/cartoon-providers/fixtures/pluto-strict.json --strict
+node scripts/check-provider-standards.js tests/cartoon-providers/fixtures/internet-archive-strict.json --strict
+node research/cartoon-expansion/tools/live-matrix.cjs research/cartoon-expansion/data/live-matrix-NEW.json   # live, needs egress to pluto/archive.org/TMDB
+node research/cartoon-expansion/tools/browser-probe.cjs <embed-url> 25   # lineage probe (Playwright)
+```
 
-## Next step
-Probe reachable cartoon sources (supercartoons.net, www.topcartoons.tv, toonstream.me, kimcartoon.com.co, animetoon.org, vidsrc.to, 2embed.cc, multiembed.mov, vidzee.wtf, vidnest.fun, nontongo.win) for Western-cartoon episode matches.
+## Drive sync (connector cannot edit these docs: canEdit=false)
+Copy into Drive: `repo-catalog.csv` → doc 05 (or a Sheet); `coverage-matrix.md` → doc 06; `candidates.md` + this file → doc 03/04; `DIAGNOSTICS.md` → doc 07 appendix. Nothing here contains tokens/cookies/private stream URLs.
+
+## Next steps (in order)
+1. Operator: native Nuvio Mobile/Desktop acceptance of both providers using `diagnostic-safety/NATIVE_VALIDATION.md` (manual, First Stream, Regex, binge, next-episode, fallback, Reuse Last Link; plus Pluto Authorization-header playback and IA 1080p MP4 + .srt).
+2. Operator decision on 111477 (Cloudflare-gated open directory covering ~20 lineup shows) and PrimeSrc: only an authorised access path can unblock; do not bypass.
+3. Decide on Matroska/HEVC support for IA (would lift Regular Show/Gravity Falls S2/Steven Universe-type items to 1080p).
+4. Mine remaining ecosystems for further first-party free sources (Kodi `plugin.video.*`, SkyStream/Hikari plugin lists); clean-room study of vidrock/vidsrc chains only if licence-safe.
+5. Commission the typed-diagnostics client change (see `DIAGNOSTICS.md`).
+6. Pre-existing failing suites on Nexus (4 NetMirror/AsiaFlix probes) need separate triage.
+
+## Environment notes
+Egress is allowlisted (many hosts unreachable; WCO hosts 403), `gh api` only reaches this repo, upstream repos were read via anonymous `git clone` into `/home/user/research-clones` (not committed). Executing third-party obfuscated provider code was refused by the session’s permission classifier and was not worked around; static reading + direct HTTP probes were used instead.

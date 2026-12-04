@@ -1,0 +1,1819 @@
+[
+ {
+  "show": "The Owl House",
+  "tmdb": 92685,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 1159,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "The Owl House",
+  "tmdb": 92685,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 1280,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E1"
+ },
+ {
+  "show": "The Owl House",
+  "tmdb": 92685,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 695,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "The Owl House",
+  "tmdb": 92685,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 871,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E2"
+ },
+ {
+  "show": "The Owl House",
+  "tmdb": 92685,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 820,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "The Owl House",
+  "tmdb": 92685,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 701,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E3"
+ },
+ {
+  "show": "The Owl House",
+  "tmdb": 92685,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 749,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "The Owl House",
+  "tmdb": 92685,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 713,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S2E2"
+ },
+ {
+  "show": "Amphibia",
+  "tmdb": 85349,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 787,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "Amphibia",
+  "tmdb": 85349,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 805,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E1"
+ },
+ {
+  "show": "Amphibia",
+  "tmdb": 85349,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 806,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "Amphibia",
+  "tmdb": 85349,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 774,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E2"
+ },
+ {
+  "show": "Amphibia",
+  "tmdb": 85349,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 823,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "Amphibia",
+  "tmdb": 85349,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 794,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E3"
+ },
+ {
+  "show": "Amphibia",
+  "tmdb": 85349,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 862,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "Amphibia",
+  "tmdb": 85349,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 783,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S2E2"
+ },
+ {
+  "show": "Gravity Falls",
+  "tmdb": 40075,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 961,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "Gravity Falls",
+  "tmdb": 40075,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 2241,
+  "rows": [
+   "Internet Archive • FHD 1080p • [DUB]",
+   "Internet Archive • SD 480p • [DUB]"
+  ],
+  "sample": "gravity-falls-s-1/S1E1 - Tourist Trapped.mp4",
+  "diag": null
+ },
+ {
+  "show": "Gravity Falls",
+  "tmdb": 40075,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 795,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "Gravity Falls",
+  "tmdb": 40075,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 1433,
+  "rows": [
+   "Internet Archive • FHD 1080p • [DUB]",
+   "Internet Archive • SD 480p • [DUB]"
+  ],
+  "sample": "gravity-falls-s-1/S1E2 - The Legend of the Gobblewonker.mp4",
+  "diag": null
+ },
+ {
+  "show": "Gravity Falls",
+  "tmdb": 40075,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 838,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "Gravity Falls",
+  "tmdb": 40075,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 1406,
+  "rows": [
+   "Internet Archive • FHD 1080p • [DUB]",
+   "Internet Archive • SD 480p • [DUB]"
+  ],
+  "sample": "gravity-falls-s-1/S1E3 - Headhunters.mp4",
+  "diag": null
+ },
+ {
+  "show": "Gravity Falls",
+  "tmdb": 40075,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 868,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "Gravity Falls",
+  "tmdb": 40075,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 1385,
+  "rows": [
+   "Internet Archive • SD 480p • [DUB]"
+  ],
+  "sample": "one-crazy-summer_202408/Gravity Falls The Complete Series BluRay(1080p  x265 HEVC 10bit AAC 5.1 RCVR",
+  "diag": null
+ },
+ {
+  "show": "Adventure Time",
+  "tmdb": 15260,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 815,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "Adventure Time",
+  "tmdb": 15260,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 1251,
+  "rows": [
+   "Internet Archive • SD-Low 360p • [DUB]"
+  ],
+  "sample": "adventure-time-s-01-e-06-the-jiggler_202509/Adventure Time S01-S10 (2010-)/Adventure Time S01 (360p ",
+  "diag": null
+ },
+ {
+  "show": "Adventure Time",
+  "tmdb": 15260,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 789,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "Adventure Time",
+  "tmdb": 15260,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 4366,
+  "rows": [
+   "Internet Archive • SD-Low 360p • [DUB]"
+  ],
+  "sample": "adventure-time-s-01-e-06-the-jiggler_202509/Adventure Time S01-S10 (2010-)/Adventure Time S01 (360p ",
+  "diag": null
+ },
+ {
+  "show": "Adventure Time",
+  "tmdb": 15260,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 1017,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "Adventure Time",
+  "tmdb": 15260,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 4438,
+  "rows": [
+   "Internet Archive • SD-Low 360p • [DUB]"
+  ],
+  "sample": "adventure-time-s-01-e-06-the-jiggler_202509/Adventure Time S01-S10 (2010-)/Adventure Time S01 (360p ",
+  "diag": null
+ },
+ {
+  "show": "Adventure Time",
+  "tmdb": 15260,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 1013,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "Adventure Time",
+  "tmdb": 15260,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 4792,
+  "rows": [
+   "Internet Archive • SD-Low 360p • [DUB]"
+  ],
+  "sample": "adventure-time-s-01-e-06-the-jiggler_202509/Adventure Time S01-S10 (2010-)/Adventure Time S02 (360p ",
+  "diag": null
+ },
+ {
+  "show": "The Amazing World of Gumball",
+  "tmdb": 37606,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 1204,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "The Amazing World of Gumball",
+  "tmdb": 37606,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 1234,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E1"
+ },
+ {
+  "show": "The Amazing World of Gumball",
+  "tmdb": 37606,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 917,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "The Amazing World of Gumball",
+  "tmdb": 37606,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 839,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E2"
+ },
+ {
+  "show": "The Amazing World of Gumball",
+  "tmdb": 37606,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 974,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "The Amazing World of Gumball",
+  "tmdb": 37606,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 889,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E3"
+ },
+ {
+  "show": "The Amazing World of Gumball",
+  "tmdb": 37606,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 1021,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "The Amazing World of Gumball",
+  "tmdb": 37606,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 920,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S2E2"
+ },
+ {
+  "show": "Steven Universe",
+  "tmdb": 61175,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 873,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "Steven Universe",
+  "tmdb": 61175,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 663,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E1"
+ },
+ {
+  "show": "Steven Universe",
+  "tmdb": 61175,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 995,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "Steven Universe",
+  "tmdb": 61175,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 732,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E2"
+ },
+ {
+  "show": "Steven Universe",
+  "tmdb": 61175,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 932,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "Steven Universe",
+  "tmdb": 61175,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 668,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E3"
+ },
+ {
+  "show": "Steven Universe",
+  "tmdb": 61175,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 1155,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "Steven Universe",
+  "tmdb": 61175,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 722,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S2E2"
+ },
+ {
+  "show": "Regular Show",
+  "tmdb": 31132,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 950,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "Regular Show",
+  "tmdb": 31132,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 1643,
+  "rows": [
+   "Internet Archive • SD 480p • [DUB]"
+  ],
+  "sample": "regularshow_cn/The Regular Show S01-S08 + Movie + Shorts [1080p BluRay x265 HEVC 10bit]/Season 1/Reg",
+  "diag": null
+ },
+ {
+  "show": "Regular Show",
+  "tmdb": 31132,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 860,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "Regular Show",
+  "tmdb": 31132,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 1450,
+  "rows": [
+   "Internet Archive • SD 480p • [DUB]"
+  ],
+  "sample": "regularshow_cn/The Regular Show S01-S08 + Movie + Shorts [1080p BluRay x265 HEVC 10bit]/Season 1/Reg",
+  "diag": null
+ },
+ {
+  "show": "Regular Show",
+  "tmdb": 31132,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 989,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "Regular Show",
+  "tmdb": 31132,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 1674,
+  "rows": [
+   "Internet Archive • SD 480p • [DUB]"
+  ],
+  "sample": "regularshow_cn/The Regular Show S01-S08 + Movie + Shorts [1080p BluRay x265 HEVC 10bit]/Season 1/Reg",
+  "diag": null
+ },
+ {
+  "show": "Regular Show",
+  "tmdb": 31132,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 841,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "Regular Show",
+  "tmdb": 31132,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 1451,
+  "rows": [
+   "Internet Archive • SD 480p • [DUB]"
+  ],
+  "sample": "regularshow_cn/The Regular Show S01-S08 + Movie + Shorts [1080p BluRay x265 HEVC 10bit]/Season 2/Reg",
+  "diag": null
+ },
+ {
+  "show": "SpongeBob SquarePants",
+  "tmdb": 387,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 1128,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "SpongeBob SquarePants",
+  "tmdb": 387,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 2653,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E1"
+ },
+ {
+  "show": "SpongeBob SquarePants",
+  "tmdb": 387,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 1153,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "SpongeBob SquarePants",
+  "tmdb": 387,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 1779,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E2"
+ },
+ {
+  "show": "SpongeBob SquarePants",
+  "tmdb": 387,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 1069,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "SpongeBob SquarePants",
+  "tmdb": 387,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 961,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E3"
+ },
+ {
+  "show": "SpongeBob SquarePants",
+  "tmdb": 387,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 1112,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "SpongeBob SquarePants",
+  "tmdb": 387,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 991,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S2E2"
+ },
+ {
+  "show": "Ben 10 (2005)",
+  "tmdb": 4686,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 824,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "Ben 10 (2005)",
+  "tmdb": 4686,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 831,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E1"
+ },
+ {
+  "show": "Ben 10 (2005)",
+  "tmdb": 4686,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 703,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "Ben 10 (2005)",
+  "tmdb": 4686,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 946,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E2"
+ },
+ {
+  "show": "Ben 10 (2005)",
+  "tmdb": 4686,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 681,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "Ben 10 (2005)",
+  "tmdb": 4686,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 780,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E3"
+ },
+ {
+  "show": "Ben 10 (2005)",
+  "tmdb": 4686,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 693,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "Ben 10 (2005)",
+  "tmdb": 4686,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 787,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S2E2"
+ },
+ {
+  "show": "Star vs. the Forces of Evil",
+  "tmdb": 61923,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 872,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "Star vs. the Forces of Evil",
+  "tmdb": 61923,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 981,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG IDENTITY CONFLICT • Episode coordinate/title disagree • S1E1"
+ },
+ {
+  "show": "Star vs. the Forces of Evil",
+  "tmdb": 61923,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 744,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "Star vs. the Forces of Evil",
+  "tmdb": 61923,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 839,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG IDENTITY CONFLICT • Episode coordinate/title disagree • S1E2"
+ },
+ {
+  "show": "Star vs. the Forces of Evil",
+  "tmdb": 61923,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 810,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "Star vs. the Forces of Evil",
+  "tmdb": 61923,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 878,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG IDENTITY CONFLICT • Episode coordinate/title disagree • S1E3"
+ },
+ {
+  "show": "Star vs. the Forces of Evil",
+  "tmdb": 61923,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 735,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "Star vs. the Forces of Evil",
+  "tmdb": 61923,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 729,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S2E2"
+ },
+ {
+  "show": "Teen Titans (2003)",
+  "tmdb": 604,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 688,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "Teen Titans (2003)",
+  "tmdb": 604,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 1112,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E1"
+ },
+ {
+  "show": "Teen Titans (2003)",
+  "tmdb": 604,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 1236,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "Teen Titans (2003)",
+  "tmdb": 604,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 649,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E2"
+ },
+ {
+  "show": "Teen Titans (2003)",
+  "tmdb": 604,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 752,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "Teen Titans (2003)",
+  "tmdb": 604,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 694,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E3"
+ },
+ {
+  "show": "Teen Titans (2003)",
+  "tmdb": 604,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 784,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "Teen Titans (2003)",
+  "tmdb": 604,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 653,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S2E2"
+ },
+ {
+  "show": "Danny Phantom",
+  "tmdb": 2309,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 823,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "Danny Phantom",
+  "tmdb": 2309,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 698,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E1"
+ },
+ {
+  "show": "Danny Phantom",
+  "tmdb": 2309,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 922,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "Danny Phantom",
+  "tmdb": 2309,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 716,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E2"
+ },
+ {
+  "show": "Danny Phantom",
+  "tmdb": 2309,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 973,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "Danny Phantom",
+  "tmdb": 2309,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 1260,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E3"
+ },
+ {
+  "show": "Danny Phantom",
+  "tmdb": 2309,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 957,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "Danny Phantom",
+  "tmdb": 2309,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 720,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S2E2"
+ },
+ {
+  "show": "The Ren & Stimpy Show",
+  "tmdb": 504,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 839,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "The Ren & Stimpy Show",
+  "tmdb": 504,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 1040,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E1"
+ },
+ {
+  "show": "The Ren & Stimpy Show",
+  "tmdb": 504,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 882,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "The Ren & Stimpy Show",
+  "tmdb": 504,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 651,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E2"
+ },
+ {
+  "show": "The Ren & Stimpy Show",
+  "tmdb": 504,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 791,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "The Ren & Stimpy Show",
+  "tmdb": 504,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 708,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E3"
+ },
+ {
+  "show": "The Ren & Stimpy Show",
+  "tmdb": 504,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 1470,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "The Ren & Stimpy Show",
+  "tmdb": 504,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 962,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S2E2"
+ },
+ {
+  "show": "Daria",
+  "tmdb": 2131,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 2494,
+  "rows": [
+   "Pluto TV • Unknown Auto • [DUB]"
+  ],
+  "sample": "https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/hls/episode/5faacf3d6492fa001d",
+  "diag": null
+ },
+ {
+  "show": "Daria",
+  "tmdb": 2131,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 1184,
+  "rows": [
+   "Internet Archive • SD-Low 384p • [DUB]"
+  ],
+  "sample": "daria-movie-is-it-a-fall-yet/Daria - S01E01 - Esteemsters.mp4",
+  "diag": null
+ },
+ {
+  "show": "Daria",
+  "tmdb": 2131,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 2098,
+  "rows": [
+   "Pluto TV • Unknown Auto • [DUB]"
+  ],
+  "sample": "https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/hls/episode/5faacf3c6492fa001d",
+  "diag": null
+ },
+ {
+  "show": "Daria",
+  "tmdb": 2131,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 974,
+  "rows": [
+   "Internet Archive • SD-Low 384p • [DUB+SUB]"
+  ],
+  "sample": "daria-movie-is-it-a-fall-yet/Daria - S01E02 - The Invitation.mp4",
+  "diag": null
+ },
+ {
+  "show": "Daria",
+  "tmdb": 2131,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 1870,
+  "rows": [
+   "Pluto TV • Unknown Auto • [DUB]"
+  ],
+  "sample": "https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/hls/episode/5faf3d29f5c6ab001a",
+  "diag": null
+ },
+ {
+  "show": "Daria",
+  "tmdb": 2131,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 845,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E3"
+ },
+ {
+  "show": "Daria",
+  "tmdb": 2131,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 751,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO EPISODE MATCH • Episode not in Pluto series • S2E2"
+ },
+ {
+  "show": "Daria",
+  "tmdb": 2131,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 1306,
+  "rows": [
+   "Internet Archive • SD-Low 384p • [DUB]"
+  ],
+  "sample": "daria-movie-is-it-a-fall-yet/Daria - S02E02 - The Daria Hunter.mp4",
+  "diag": null
+ },
+ {
+  "show": "Ed, Edd n Eddy",
+  "tmdb": 606,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 681,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "Ed, Edd n Eddy",
+  "tmdb": 606,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 971,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG HTTP 403 • item access restricted • S1E1"
+ },
+ {
+  "show": "Ed, Edd n Eddy",
+  "tmdb": 606,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 778,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "Ed, Edd n Eddy",
+  "tmdb": 606,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 999,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG HTTP 403 • item access restricted • S1E2"
+ },
+ {
+  "show": "Ed, Edd n Eddy",
+  "tmdb": 606,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 699,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "Ed, Edd n Eddy",
+  "tmdb": 606,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 982,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG HTTP 403 • item access restricted • S1E3"
+ },
+ {
+  "show": "Ed, Edd n Eddy",
+  "tmdb": 606,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 734,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "Ed, Edd n Eddy",
+  "tmdb": 606,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 1043,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG HTTP 403 • item access restricted • S2E2"
+ },
+ {
+  "show": "Rocko's Modern Life",
+  "tmdb": 657,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 905,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "Rocko's Modern Life",
+  "tmdb": 657,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 856,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E1"
+ },
+ {
+  "show": "Rocko's Modern Life",
+  "tmdb": 657,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 857,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "Rocko's Modern Life",
+  "tmdb": 657,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 858,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E2"
+ },
+ {
+  "show": "Rocko's Modern Life",
+  "tmdb": 657,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 829,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "Rocko's Modern Life",
+  "tmdb": 657,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 766,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E3"
+ },
+ {
+  "show": "Rocko's Modern Life",
+  "tmdb": 657,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 1236,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "Rocko's Modern Life",
+  "tmdb": 657,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 884,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S2E2"
+ },
+ {
+  "show": "Hey Arnold!",
+  "tmdb": 537,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 873,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "Hey Arnold!",
+  "tmdb": 537,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 1391,
+  "rows": [
+   "Internet Archive • SD 480p • [DUB]"
+  ],
+  "sample": "hey-arnold-1996/Season 1/Hey Arnold! S01E01 - Downtown As Fruits - Eugene's Bike.mp4",
+  "diag": null
+ },
+ {
+  "show": "Hey Arnold!",
+  "tmdb": 537,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 895,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "Hey Arnold!",
+  "tmdb": 537,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 788,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG IDENTITY CONFLICT • Episode coordinate/title disagree • S1E2"
+ },
+ {
+  "show": "Hey Arnold!",
+  "tmdb": 537,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 952,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "Hey Arnold!",
+  "tmdb": 537,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 705,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG IDENTITY CONFLICT • Episode coordinate/title disagree • S1E3"
+ },
+ {
+  "show": "Hey Arnold!",
+  "tmdb": 537,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 938,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "Hey Arnold!",
+  "tmdb": 537,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 763,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S2E2"
+ },
+ {
+  "show": "The Simpsons",
+  "tmdb": 456,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 832,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "The Simpsons",
+  "tmdb": 456,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 1774,
+  "rows": [
+   "Internet Archive • HD 720p • [DUB]"
+  ],
+  "sample": "the-simpsons-full-series/The Simpsons S01E01 - Simpsons Roasting on an Open Fire.mp4",
+  "diag": null
+ },
+ {
+  "show": "The Simpsons",
+  "tmdb": 456,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 863,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "The Simpsons",
+  "tmdb": 456,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 1089,
+  "rows": [
+   "Internet Archive • HD 720p • [DUB]"
+  ],
+  "sample": "the-simpsons-full-series/The Simpsons S01E02 - Bart the Genius.ia.mp4",
+  "diag": null
+ },
+ {
+  "show": "The Simpsons",
+  "tmdb": 456,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 897,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "The Simpsons",
+  "tmdb": 456,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 939,
+  "rows": [
+   "Internet Archive • HD 720p • [DUB]"
+  ],
+  "sample": "the-simpsons-full-series/The Simpsons S01E03 - Homer's Odyssey.ia.mp4",
+  "diag": null
+ },
+ {
+  "show": "The Simpsons",
+  "tmdb": 456,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 886,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "The Simpsons",
+  "tmdb": 456,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 908,
+  "rows": [
+   "Internet Archive • HD 720p • [DUB]"
+  ],
+  "sample": "the-simpsons-full-series/The Simpsons S02E02 - Simpson and Delilah.ia.mp4",
+  "diag": null
+ },
+ {
+  "show": "Futurama",
+  "tmdb": 615,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 833,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "Futurama",
+  "tmdb": 615,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 754,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG IDENTITY CONFLICT • Episode coordinate/title disagree • S1E1"
+ },
+ {
+  "show": "Futurama",
+  "tmdb": 615,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 837,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "Futurama",
+  "tmdb": 615,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 965,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E2"
+ },
+ {
+  "show": "Futurama",
+  "tmdb": 615,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 856,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "Futurama",
+  "tmdb": 615,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 799,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S1E3"
+ },
+ {
+  "show": "Futurama",
+  "tmdb": 615,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 1128,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "Futurama",
+  "tmdb": 615,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 787,
+  "rows": [],
+  "sample": null,
+  "diag": "Internet Archive • DIAG NO EPISODE MATCH • Episode not in archive items • S2E2"
+ },
+ {
+  "show": "DuckTales (2017)",
+  "tmdb": 72350,
+  "s": 1,
+  "e": 1,
+  "provider": "pluto",
+  "ms": 806,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E1"
+ },
+ {
+  "show": "DuckTales (2017)",
+  "tmdb": 72350,
+  "s": 1,
+  "e": 1,
+  "provider": "ia",
+  "ms": 1471,
+  "rows": [
+   "Internet Archive • HD 720p • [DUB+SUB]"
+  ],
+  "sample": "ducktales-2017-complete-tv-series/DuckTales (2017) - S01E01 - Woo-oo!.ia.mp4",
+  "diag": null
+ },
+ {
+  "show": "DuckTales (2017)",
+  "tmdb": 72350,
+  "s": 1,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 733,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E2"
+ },
+ {
+  "show": "DuckTales (2017)",
+  "tmdb": 72350,
+  "s": 1,
+  "e": 2,
+  "provider": "ia",
+  "ms": 1292,
+  "rows": [
+   "Internet Archive • HD 720p • [DUB+SUB]"
+  ],
+  "sample": "ducktales-2017-complete-tv-series/DuckTales (2017) - S01E02 - Daytrip of Doom!.ia.mp4",
+  "diag": null
+ },
+ {
+  "show": "DuckTales (2017)",
+  "tmdb": 72350,
+  "s": 1,
+  "e": 3,
+  "provider": "pluto",
+  "ms": 973,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S1E3"
+ },
+ {
+  "show": "DuckTales (2017)",
+  "tmdb": 72350,
+  "s": 1,
+  "e": 3,
+  "provider": "ia",
+  "ms": 1406,
+  "rows": [
+   "Internet Archive • HD 720p • [DUB+SUB]"
+  ],
+  "sample": "ducktales-2017-complete-tv-series/DuckTales (2017) - S01E03 - The Great Dime Chase!.ia.mp4",
+  "diag": null
+ },
+ {
+  "show": "DuckTales (2017)",
+  "tmdb": 72350,
+  "s": 2,
+  "e": 2,
+  "provider": "pluto",
+  "ms": 839,
+  "rows": [],
+  "sample": null,
+  "diag": "Pluto TV • DIAG NO SERIES MATCH • Not in Pluto on-demand catalog • S2E2"
+ },
+ {
+  "show": "DuckTales (2017)",
+  "tmdb": 72350,
+  "s": 2,
+  "e": 2,
+  "provider": "ia",
+  "ms": 1412,
+  "rows": [
+   "Internet Archive • HD 720p • [DUB+SUB]"
+  ],
+  "sample": "ducktales-2017-complete-tv-series/DuckTales (2017) - S02E02 - The Depths of Cousin Fethry!.ia.mp4",
+  "diag": null
+ }
+]
