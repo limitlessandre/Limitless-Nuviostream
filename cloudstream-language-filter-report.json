@@ -7,7 +7,7 @@
   ],
   "keep_unknown_language": false,
   "keep_multilingual": true,
-  "excluded_count": 551,
+  "excluded_count": 550,
   "excluded": [
     {
       "internalName": "18+",
@@ -1216,34 +1216,6 @@
       "reason": "no-allowed-language"
     },
     {
-      "internalName": "BdixCloudTV",
-      "name": "BdixCloudTV",
-      "source": "Redowan's BDIX repository",
-      "sourceRepo": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
-      "language": [
-        "bn"
-      ],
-      "normalizedLanguages": [
-        "bn"
-      ],
-      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/BdixCloudTV.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "BdixDflix",
-      "name": "BdixDflix",
-      "source": "Redowan's BDIX repository",
-      "sourceRepo": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
-      "language": [
-        "bn"
-      ],
-      "normalizedLanguages": [
-        "bn"
-      ],
-      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/BdixDflix.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
       "internalName": "BdixDflix",
       "name": "BdixDflix",
       "source": "🇧🇩 Mamun015 BDIX Repository",
@@ -1255,20 +1227,6 @@
         "bn"
       ],
       "url": "https://raw.githubusercontent.com/Mamun015/mamun015-cloudstream-bdix/builds/BdixDflix.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "BdixDhakaFlix",
-      "name": "BdixDhakaFlix",
-      "source": "Redowan's BDIX repository",
-      "sourceRepo": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
-      "language": [
-        "bn"
-      ],
-      "normalizedLanguages": [
-        "bn"
-      ],
-      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/BdixDhakaFlix.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -1297,6 +1255,20 @@
         "bn"
       ],
       "url": "https://raw.githubusercontent.com/Mamun015/mamun015-cloudstream-bdix/builds/BdixICCFtp.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "BdixRoarZone",
+      "name": "BdixRoarZone",
+      "source": "Redowan's BDIX repository",
+      "sourceRepo": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
+      "language": [
+        "bn"
+      ],
+      "normalizedLanguages": [
+        "bn"
+      ],
+      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/BdixRoarZone.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -1812,20 +1784,6 @@
       "reason": "no-allowed-language"
     },
     {
-      "internalName": "Cizgimax",
-      "name": "Cizgimax",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Cizgimax.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
       "internalName": "CizgiSite",
       "name": "CizgiSite",
       "source": "BigBullApp",
@@ -2318,20 +2276,6 @@
       "reason": "no-allowed-language"
     },
     {
-      "internalName": "DiziKutusu",
-      "name": "DiziKutusu",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziKutusu.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
       "internalName": "Dizilab",
       "name": "Dizilab",
       "source": "BigBullApp",
@@ -2696,20 +2640,6 @@
       "reason": "no-allowed-language"
     },
     {
-      "internalName": "DramaVakti",
-      "name": "DramaVakti",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaVakti.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
       "internalName": "DriveM3UProvider",
       "name": "DriveM3UProvider",
       "source": "Cartoony Repo",
@@ -2889,6 +2819,20 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/EliteStreams.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "EmwBD",
+      "name": "EmwBD",
+      "source": "Redowan's BDIX repository",
+      "sourceRepo": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
+      "language": [
+        "bn"
+      ],
+      "normalizedLanguages": [
+        "bn"
+      ],
+      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/EmwBD.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -3745,6 +3689,20 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/InatTV.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "India4Movies",
+      "name": "India4Movies",
+      "source": "Desi Extensions",
+      "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/India4Movies.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -6412,6 +6370,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "TamilMV",
+      "name": "TamilMV",
+      "source": "Phisher Repo",
+      "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+      "language": [
+        "ta"
+      ],
+      "normalizedLanguages": [
+        "ta"
+      ],
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "TamilToon",
       "name": "TamilToon",
       "source": "Desi Extensions",
@@ -6465,6 +6437,20 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/The Movie Flix.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "TheMoviesFlix",
+      "name": "TheMoviesFlix",
+      "source": "Redowan's BDIX repository",
+      "sourceRepo": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/TheMoviesFlix.cs3",
       "reason": "no-allowed-language"
     },
     {

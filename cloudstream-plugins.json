@@ -1178,37 +1178,37 @@
     "name": "EasyPlayProvider"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/385c59fae49f1cfb/Eclipsia.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/5be8362f60ee2ee2/Eclipsia.cs3",
     "status": 1,
-    "version": 22,
+    "version": 23,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1075964,
+    "fileSize": 1083452,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/47cdacc9a3f2f869.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/47cdacc9a3f2f869.png",
     "apiVersion": 1,
-    "fileHash": "sha256-385c59fae49f1cfbb7020bb62e579309736641d77743433f9e054f9421fd73e6"
+    "fileHash": "sha256-5be8362f60ee2ee299428d5aee75dd49ff8885a00ad529df59a08eba7f9d5356"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/7ffce22c5c17c926/EclipsiaAnime.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/e05811469d5f8d0c/EclipsiaAnime.cs3",
     "status": 1,
-    "version": 13,
+    "version": 14,
     "name": "EclipsiaAnime",
     "internalName": "EclipsiaAnime",
     "authors": [
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 997256,
+    "fileSize": 1002974,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1216,30 +1216,30 @@
       "AnimeMovie",
       "OVA"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/47cdacc9a3f2f869.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/47cdacc9a3f2f869.png",
     "apiVersion": 1,
-    "fileHash": "sha256-7ffce22c5c17c926161538831cc82d5192f8fc3891639e480f6442e96c112587"
+    "fileHash": "sha256-e05811469d5f8d0c0f46f17dccfa294135165ea9b7708103499bff4e1bc433b3"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/1758b60e2025909a/EclipsiaBDIX.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/dcfea2263d27da7b/EclipsiaBDIX.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "EclipsiaBDIX",
     "internalName": "EclipsiaBDIX",
     "authors": [
       "Eclipsia"
     ],
     "description": "Bangladesh Only",
-    "fileSize": 849222,
+    "fileSize": 849987,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/113e041859b58540.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/113e041859b58540.png",
     "apiVersion": 1,
-    "fileHash": "sha256-1758b60e2025909abacb22b9edc9eab140f706ab82cd0c48ecae0bf25244674e"
+    "fileHash": "sha256-dcfea2263d27da7b10f7fd6f6272206c3c527d1dc1dce8bf409f614f9fa7685c"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
@@ -1932,7 +1932,7 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/files/ac788dcd6aeb50fd/LiveSports.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "LiveSports",
     "internalName": "LiveSports",
     "authors": [
@@ -1945,7 +1945,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/1af19da1f4cde7ed.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/1af19da1f4cde7ed.png",
     "apiVersion": 1,
     "fileHash": "sha256-ac788dcd6aeb50fd3e15fcaf8ede1e775ecfdf4f8e8010b722c49a8d29d59f81"
   },
@@ -2330,6 +2330,27 @@
     "fileHash": "sha256-5dbfd7e16ff16b89868dc3a238bcb405fbcc2a4481a18e861a6e6d1dc9d1e0e3"
   },
   {
+    "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/MoviPK.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "MoviPK",
+    "internalName": "MoviPK",
+    "authors": [
+      "MoviPK,Redowan"
+    ],
+    "description": "Watch & Download Bollywood, Hollywood Hindi Dubbed, South Indian, and Web Series",
+    "fileSize": 26340,
+    "repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.movi.pk/wp-content/uploads/2024/12/favicon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8c4e0f622e6b6a4739f0c2b7f7cfb631356b7e29d0e92ef37bdf43210e68347b"
+  },
+  {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Movy.cs3",
     "status": 1,
     "version": 7,
@@ -2421,7 +2442,7 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/files/04b7bc0a586924a8/NetMirror.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "NetMirror",
     "internalName": "NetMirror",
     "authors": [
@@ -2435,7 +2456,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/66620f82ee5045fb.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/66620f82ee5045fb.png",
     "apiVersion": 1,
     "fileHash": "sha256-04b7bc0a586924a84e410d588330f7113d0a3352ceddf6c26f492e45271c384e"
   },

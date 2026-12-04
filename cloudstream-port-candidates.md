@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **193**  
-No obvious native overlap: **188**  
+Filtered CloudStream providers: **194**  
+No obvious native overlap: **189**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **5**
 
@@ -119,6 +119,7 @@ Exact/alias overlap: **5**
 - **MoviesBazar** (`MoviesBazar`) — en; Movie, TvSeries — The MoviesBazar source only, powered by the PlavioHD addon.
 - **MoviesDrive** (`MoviesDrive`) — en; Movie, TvSeries — The MoviesDrive source only, powered by the PlavioHD addon.
 - **MoviesHunt** (`MoviesHunt`) — en; Movie, TvSeries — The MoviesHunt source only, powered by the PlavioHD addon.
+- **MoviPK** (`MoviPK`) — en; Movie, TvSeries — Watch & Download Bollywood, Hollywood Hindi Dubbed, South Indian, and Web Series
 - **NoirX** (`NoirX`) — en; Movie, TvSeries — NoirX - Movies & TV shows in HD (multi-language, multi-quality, subtitles)
 - **Nxsha** (`Nxsha`) — en; Movie, TvSeries — The Nxsha source only, powered by the PlavioHD addon.
 - **Obejrzyj** (`Obejrzyj`) — en; Movie, TvSeries — The Obejrzyj source only, powered by the PlavioHD addon.

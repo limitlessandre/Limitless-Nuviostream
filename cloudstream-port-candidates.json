@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 193,
-  "no_obvious_native_overlap_count": 188,
+  "cloudstream_provider_count": 194,
+  "no_obvious_native_overlap_count": 189,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 5,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -1405,8 +1405,8 @@
         "AnimeMovie",
         "OVA"
       ],
-      "version": 13,
-      "url": "https://cs.eclipsia.dpdns.org/files/7ffce22c5c17c926/EclipsiaAnime.cs3",
+      "version": 14,
+      "url": "https://cs.eclipsia.dpdns.org/files/e05811469d5f8d0c/EclipsiaAnime.cs3",
       "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -2055,8 +2055,8 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 22,
-      "url": "https://cs.eclipsia.dpdns.org/files/385c59fae49f1cfb/Eclipsia.cs3",
+      "version": 23,
+      "url": "https://cs.eclipsia.dpdns.org/files/5be8362f60ee2ee2/Eclipsia.cs3",
       "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -2078,8 +2078,8 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 10,
-      "url": "https://cs.eclipsia.dpdns.org/files/1758b60e2025909a/EclipsiaBDIX.cs3",
+      "version": 11,
+      "url": "https://cs.eclipsia.dpdns.org/files/dcfea2263d27da7b/EclipsiaBDIX.cs3",
       "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -2498,6 +2498,29 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.435,
+        "native_matches": []
+      },
+      "priority": "low-priority",
+      "priority_score": 2,
+      "reasons": [
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "MoviPK",
+      "name": "MoviPK",
+      "description": "Watch & Download Bollywood, Hollywood Hindi Dubbed, South Indian, and Web Series",
+      "language": "en",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "version": 5,
+      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/MoviPK.cs3",
+      "repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.462,
         "native_matches": []
       },
       "priority": "low-priority",
@@ -3597,7 +3620,7 @@
       "tvTypes": [
         "Live"
       ],
-      "version": 10,
+      "version": 11,
       "url": "https://cs.eclipsia.dpdns.org/files/ac788dcd6aeb50fd/LiveSports.cs3",
       "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
       "overlap": {
@@ -4503,7 +4526,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 10,
+      "version": 11,
       "url": "https://cs.eclipsia.dpdns.org/files/04b7bc0a586924a8/NetMirror.cs3",
       "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
       "overlap": {
