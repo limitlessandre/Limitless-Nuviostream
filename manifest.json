@@ -1,6 +1,6 @@
 {
   "name": "Limitless Nexus",
-  "version": "2.3.50",
+  "version": "2.3.51",
   "description": "Nexus build repository for Limitless providers. Active playable providers follow the canonical root-level NAMING_STANDARDS.md quality/audio/subtitle/mirror scheme; unknown stream classes are labeled [UNK] instead of guessed.",
   "scrapers": [
     {
@@ -202,6 +202,27 @@
         "zh",
         "ja",
         "th"
+      ]
+    },
+    {
+      "id": "limitless-pluto-cartoons",
+      "name": "Pluto TV",
+      "description": "Pluto TV first-party on-demand series provider (anonymous session, stitched HLS). Verified catalog: Daria Season 1 only (2026-12-04); other series fail closed with internal typed diagnostics. Exact TMDB episode-title identity proof, bounded requests, no remote code. Contains Pluto's own ad breaks. Native Nuvio playback PENDING.",
+      "version": "0.1.1",
+      "author": "Limitless Nexus cartoon expansion",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/pluto-cartoons-nexus-v1.js?rev=011",
+      "enabled": true,
+      "hasSettings": false,
+      "limited": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://pluto.tv/favicon.ico",
+      "contentLanguage": [
+        "en"
       ]
     }
   ]

@@ -1,0 +1,10099 @@
+[
+{
+"repo_json": "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json",
+"name": "Cloudstream providers repository",
+"plugin_count": 5,
+"plugins": [
+{
+"name": "DailymotionProvider",
+"internalName": "DailymotionProvider",
+"language": null,
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/recloudstream/extensions",
+"status": 1,
+"version": 4
+},
+{
+"name": "InternetArchiveProvider",
+"internalName": "InternetArchiveProvider",
+"language": null,
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/recloudstream/extensions",
+"status": 1,
+"version": 1
+},
+{
+"name": "InvidiousProvider",
+"internalName": "InvidiousProvider",
+"language": null,
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/recloudstream/extensions",
+"status": 1,
+"version": 9
+},
+{
+"name": "TwitchProvider",
+"internalName": "TwitchProvider",
+"language": null,
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/recloudstream/extensions",
+"status": 1,
+"version": 2
+},
+{
+"name": "YoutubeProvider",
+"internalName": "YoutubeProvider",
+"language": null,
+"tvTypes": [
+"Other",
+"Live",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/recloudstream/extensions",
+"status": 1,
+"version": 1
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/self-similarity/MegaRepo/builds/repo.json",
+"name": "Mega repository",
+"plugin_count": 1,
+"plugins": [
+{
+"name": "MegaProvider",
+"internalName": "MegaProvider",
+"language": "en",
+"tvTypes": null,
+"repositoryUrl": "https://github.com/self-similarity/MegaRepo",
+"status": 1,
+"version": 2
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/CranberrySoup/AniyomiCompatExtension/master/repo.json",
+"name": "Aniyomi Compat",
+"plugin_count": 1,
+"plugins": [
+{
+"name": "AniyomiProvider",
+"internalName": "AniyomiProvider",
+"language": null,
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/CranberrySoup/AniyomiCompatExtension",
+"status": 1,
+"version": 8
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/Gian-Fr/ItalianProvider/builds/repo.json",
+"name": "Italian providers repository",
+"plugin_count": 2,
+"plugins": [
+{
+"name": "AltadefinizioneProvider",
+"internalName": "AltadefinizioneProvider",
+"language": "it",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/Gian-Fr/ItalianProvider",
+"status": 1,
+"version": 1
+},
+{
+"name": "GuardaSerieProvider",
+"internalName": "GuardaSerieProvider",
+"language": "it",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Gian-Fr/ItalianProvider",
+"status": 1,
+"version": 1
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/master/repo.json",
+"name": "CakesTwix Providers Repository Codeberg",
+"plugin_count": 22,
+"plugins": [
+{
+"name": "AnimeONProvider",
+"internalName": "AnimeONProvider",
+"language": "uk",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 49
+},
+{
+"name": "AnimeUAProvider",
+"internalName": "AnimeUAProvider",
+"language": "uk",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 10
+},
+{
+"name": "AnitubeinuaProvider",
+"internalName": "AnitubeinuaProvider",
+"language": "uk",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 3,
+"version": 22
+},
+{
+"name": "BambooUAProvider",
+"internalName": "BambooUAProvider",
+"language": "uk",
+"tvTypes": [
+"Anime",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 14
+},
+{
+"name": "CikavaIdeyaProvider",
+"internalName": "CikavaIdeyaProvider",
+"language": "uk",
+"tvTypes": [
+"Cartoon",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 5
+},
+{
+"name": "CoaninetProvider",
+"internalName": "CoaninetProvider",
+"language": "uk",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 3
+},
+{
+"name": "DoramyWorldProvider",
+"internalName": "DoramyWorldProvider",
+"language": "uk",
+"tvTypes": [
+"AsianDrama",
+"Movie"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 4
+},
+{
+"name": "EneyidaProvider",
+"internalName": "EneyidaProvider",
+"language": "uk",
+"tvTypes": [
+"Anime",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 3,
+"version": 20
+},
+{
+"name": "HentaiUkrProvider",
+"internalName": "HentaiUkrProvider",
+"language": "uk",
+"tvTypes": [
+"NSFW"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 0,
+"version": 7
+},
+{
+"name": "KinostrainProvider",
+"internalName": "KinostrainProvider",
+"language": "uk",
+"tvTypes": [
+"TvSeries",
+"Cartoon",
+"Movie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 3
+},
+{
+"name": "KinoTronProvider",
+"internalName": "KinoTronProvider",
+"language": "uk",
+"tvTypes": [
+"Cartoon",
+"TvSeries",
+"Movie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 19
+},
+{
+"name": "KinoVezhaProvider",
+"internalName": "KinoVezhaProvider",
+"language": "uk",
+"tvTypes": [
+"Cartoon",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 14
+},
+{
+"name": "KlonTVProvider",
+"internalName": "KlonTVProvider",
+"language": "uk",
+"tvTypes": [
+"Anime",
+"TvSeries",
+"Cartoon",
+"Movie"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 25
+},
+{
+"name": "SerialnoProvider",
+"internalName": "SerialnoProvider",
+"language": "uk",
+"tvTypes": [
+"Cartoon",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 13
+},
+{
+"name": "SimpsonsUATvProvider",
+"internalName": "SimpsonsUATvProvider",
+"language": "uk",
+"tvTypes": [
+"Cartoon",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 3,
+"version": 9
+},
+{
+"name": "SyncPlugin",
+"internalName": "SyncPlugin",
+"language": "uk",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 5
+},
+{
+"name": "UAFlixProvider",
+"internalName": "UAFlixProvider",
+"language": "uk",
+"tvTypes": [
+"Anime",
+"Cartoon",
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 26
+},
+{
+"name": "UaKinoCXProvider",
+"internalName": "UaKinoCXProvider",
+"language": "uk",
+"tvTypes": [
+"Anime",
+"Cartoon",
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 3
+},
+{
+"name": "UakinoProvider",
+"internalName": "UakinoProvider",
+"language": "uk",
+"tvTypes": [
+"Anime",
+"TvSeries",
+"Movie",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 37
+},
+{
+"name": "UASerialsProProvider",
+"internalName": "UASerialsProProvider",
+"language": "uk",
+"tvTypes": [
+"Anime",
+"Cartoon",
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 29
+},
+{
+"name": "UFDubProvider",
+"internalName": "UFDubProvider",
+"language": "uk",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"AsianDrama",
+"Cartoon",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 14
+},
+{
+"name": "UnimayProvider",
+"internalName": "UnimayProvider",
+"language": "uk",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+"status": 1,
+"version": 13
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/techtanic/SkillShare-Repo/builds/repo.json",
+"name": "SkillShare-Repo",
+"plugin_count": 1,
+"plugins": [
+{
+"name": "SkillShareProvider",
+"internalName": "SkillShareProvider",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/techtanic/SkillShare-Repo",
+"status": 1,
+"version": 1
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CS.json",
+"name": "Megix Repo(Hindi & English)",
+"plugin_count": 5,
+"plugins": [
+{
+"name": "Bollyflix",
+"internalName": "Bollyflix",
+"language": "hi",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"AsianDrama",
+"Anime"
+],
+"repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
+"status": 1,
+"version": 33
+},
+{
+"name": "CineStream",
+"internalName": "CineStream",
+"language": "en",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"AsianDrama",
+"Anime",
+"Torrent"
+],
+"repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
+"status": 1,
+"version": 487
+},
+{
+"name": "MoviesDrive",
+"internalName": "MoviesDrive",
+"language": "hi",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"AsianDrama",
+"Anime"
+],
+"repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
+"status": 1,
+"version": 33
+},
+{
+"name": "Moviesmod",
+"internalName": "Moviesmod",
+"language": null,
+"tvTypes": [
+"TvSeries",
+"Movie",
+"AsianDrama",
+"Anime"
+],
+"repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
+"status": 1,
+"version": 33
+},
+{
+"name": "VegaMovies",
+"internalName": "VegaMovies",
+"language": "hi",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"AsianDrama",
+"Anime"
+],
+"repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
+"status": 1,
+"version": 82
+}
+]
+},
+{
+"repo_json": "https://git.disroot.org/ayza/FStream/raw/branch/main/repo.json",
+"name": "FStream",
+"plugin_count": 1,
+"plugins": [
+{
+"name": "FStream",
+"internalName": "FStream",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://git.disroot.org/ayza/FStream/",
+"status": 1,
+"version": 16
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+"name": "Phisher Repo",
+"plugin_count": 92,
+"plugins": [
+{
+"name": "AllMovieLandProvider",
+"internalName": "AllMovieLandProvider",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 25
+},
+{
+"name": "Anichi",
+"internalName": "Anichi",
+"language": "en",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 31
+},
+{
+"name": "Anikage",
+"internalName": "Anikage",
+"language": "en",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 8
+},
+{
+"name": "AniKoto",
+"internalName": "AniKoto",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 7
+},
+{
+"name": "Anilight",
+"internalName": "Anilight",
+"language": "en",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 4
+},
+{
+"name": "Animeav1",
+"internalName": "Animeav1",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 10
+},
+{
+"name": "AnimeCloud",
+"internalName": "AnimeCloud",
+"language": "de",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 11
+},
+{
+"name": "AnimeDekhoProvider",
+"internalName": "AnimeDekhoProvider",
+"language": "hi",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 73
+},
+{
+"name": "Animedubhindi",
+"internalName": "Animedubhindi",
+"language": "hi",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 10
+},
+{
+"name": "Animekhor",
+"internalName": "Animekhor",
+"language": "zh",
+"tvTypes": [
+"AnimeMovie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 13
+},
+{
+"name": "Animenosub",
+"internalName": "Animenosub",
+"language": "en",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 13
+},
+{
+"name": "AnimePahe",
+"internalName": "AnimePahe",
+"language": "en",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 62
+},
+{
+"name": "Animesalt",
+"internalName": "Animesalt",
+"language": "hi",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 18
+},
+{
+"name": "Animexin",
+"internalName": "Animexin",
+"language": "en",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 25
+},
+{
+"name": "AniPm",
+"internalName": "AniPm",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 2
+},
+{
+"name": "AniSnatch",
+"internalName": "AniSnatch",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 2
+},
+{
+"name": "AniVortex",
+"internalName": "AniVortex",
+"language": "hi",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 16
+},
+{
+"name": "Aniworld",
+"internalName": "Aniworld",
+"language": "de",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 26
+},
+{
+"name": "Anizone",
+"internalName": "Anizone",
+"language": "en",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 16
+},
+{
+"name": "BanglaPlex",
+"internalName": "BanglaPlex",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 10
+},
+{
+"name": "Chikianimation",
+"internalName": "Chikianimation",
+"language": "zh",
+"tvTypes": [
+"AnimeMovie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 2
+},
+{
+"name": "Cinefreak",
+"internalName": "Cinefreak",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 36
+},
+{
+"name": "Cinemacity",
+"internalName": "Cinemacity",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 32
+},
+{
+"name": "Coflix",
+"internalName": "Coflix",
+"language": "fr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 20
+},
+{
+"name": "Comix",
+"internalName": "Comix",
+"language": "en",
+"tvTypes": [
+"Others",
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 9
+},
+{
+"name": "Desicinemas",
+"internalName": "Desicinemas",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 20
+},
+{
+"name": "Donghuastream",
+"internalName": "Donghuastream",
+"language": "zh",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 23
+},
+{
+"name": "DoraBash",
+"internalName": "DoraBash",
+"language": "hi",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 21
+},
+{
+"name": "DudeFilms",
+"internalName": "DudeFilms",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 16
+},
+{
+"name": "Fibwatch",
+"internalName": "Fibwatch",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 15
+},
+{
+"name": "Fivemovierulz",
+"internalName": "Fivemovierulz",
+"language": "ta",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 12
+},
+{
+"name": "FourKHDHub",
+"internalName": "FourKHDHub",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 43
+},
+{
+"name": "GoldenAudiobooks",
+"internalName": "GoldenAudiobooks",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 1
+},
+{
+"name": "Goojara",
+"internalName": "Goojara",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 5
+},
+{
+"name": "Gotaku",
+"internalName": "Gotaku",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 3
+},
+{
+"name": "HDhub4u",
+"internalName": "HDhub4u",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 59
+},
+{
+"name": "Hdmovie2",
+"internalName": "Hdmovie2",
+"language": "hi",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 9
+},
+{
+"name": "HiAnime",
+"internalName": "HiAnime",
+"language": "en",
+"tvTypes": [
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 2
+},
+{
+"name": "Hindmoviez",
+"internalName": "Hindmoviez",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 19
+},
+{
+"name": "IdlixProvider",
+"internalName": "IdlixProvider",
+"language": "id",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Anime",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 28
+},
+{
+"name": "IPTVPlayer",
+"internalName": "IPTVPlayer",
+"language": "hi",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 10
+},
+{
+"name": "IStreamFlare",
+"internalName": "IStreamFlare",
+"language": "hi",
+"tvTypes": [
+"AsianDrama",
+"TvSeries",
+"Anime",
+"Movie",
+"Cartoon",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 8
+},
+{
+"name": "Jellyfin",
+"internalName": "Jellyfin",
+"language": "en",
+"tvTypes": [
+"TvSeries",
+"Anime",
+"Movie",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 10
+},
+{
+"name": "Kartoons",
+"internalName": "Kartoons",
+"language": "hi",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 15
+},
+{
+"name": "Kickassanime",
+"internalName": "Kickassanime",
+"language": "en",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 29
+},
+{
+"name": "Kimera",
+"internalName": "Kimera",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 1
+},
+{
+"name": "KisskhProvider",
+"internalName": "KisskhProvider",
+"language": "en",
+"tvTypes": [
+"AsianDrama",
+"TvSeries",
+"Anime",
+"Movie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 25
+},
+{
+"name": "Latanime",
+"internalName": "Latanime",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 5
+},
+{
+"name": "LayarKacaProvider",
+"internalName": "LayarKacaProvider",
+"language": "id",
+"tvTypes": [
+"AsianDrama",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 10
+},
+{
+"name": "MassTamilanProvider",
+"internalName": "MassTamilanProvider",
+"language": "ta",
+"tvTypes": [
+"Music",
+"Movie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 9
+},
+{
+"name": "Megakino",
+"internalName": "Megakino",
+"language": "de",
+"tvTypes": [
+"Movie,Anime,Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 6
+},
+{
+"name": "Microtv",
+"internalName": "Microtv",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 3
+},
+{
+"name": "MovieBoxProvider",
+"internalName": "MovieBoxProvider",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 45
+},
+{
+"name": "MovieNestBD",
+"internalName": "MovieNestBD",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 3
+},
+{
+"name": "Movies4u",
+"internalName": "Movies4u",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 20
+},
+{
+"name": "MoviesDrive",
+"internalName": "MoviesDrive",
+"language": "hi",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"AsianDrama",
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 34
+},
+{
+"name": "Moviesmod",
+"internalName": "Moviesmod",
+"language": "en",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"AsianDrama",
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 34
+},
+{
+"name": "MultiMoviesProvider",
+"internalName": "MultiMoviesProvider",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 57
+},
+{
+"name": "Netcinez",
+"internalName": "Netcinez",
+"language": "pt-br",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 5
+},
+{
+"name": "ObejrzyjTo",
+"internalName": "ObejrzyjTo",
+"language": "pl",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 3
+},
+{
+"name": "OHLI24",
+"internalName": "OHLI24",
+"language": "ko",
+"tvTypes": [
+"AsianDrama",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 7
+},
+{
+"name": "OnePace",
+"internalName": "OnePace",
+"language": "en",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 24
+},
+{
+"name": "OneTouchTV",
+"internalName": "OneTouchTV",
+"language": "en",
+"tvTypes": [
+"AsianDrama",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 5
+},
+{
+"name": "Pencurimovie",
+"internalName": "Pencurimovie",
+"language": "id",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 8
+},
+{
+"name": "Pinoymoviepedia",
+"internalName": "Pinoymoviepedia",
+"language": "fil",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 5
+},
+{
+"name": "Piratexplay",
+"internalName": "Piratexplay",
+"language": "hi",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 6
+},
+{
+"name": "Pmsm",
+"internalName": "Pmsm",
+"language": "id",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 10
+},
+{
+"name": "PublicSportsIPTV",
+"internalName": "PublicSportsIPTV",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 5
+},
+{
+"name": "QuickIPTV",
+"internalName": "QuickIPTV",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 8
+},
+{
+"name": "Reanime",
+"internalName": "Reanime",
+"language": "en",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 4
+},
+{
+"name": "RingZ",
+"internalName": "RingZ",
+"language": "hi",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 12
+},
+{
+"name": "ShowBox",
+"internalName": "ShowBox",
+"language": "en",
+"tvTypes": [
+"AsianDrama",
+"Anime",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 17
+},
+{
+"name": "StreamPlay",
+"internalName": "StreamPlay",
+"language": "en",
+"tvTypes": [
+"AsianDrama",
+"TvSeries",
+"Anime",
+"Movie",
+"Cartoon",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 719
+},
+{
+"name": "StremioAddon",
+"internalName": "StremioAddon",
+"language": "en",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Torrent"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 18
+},
+{
+"name": "StremioX",
+"internalName": "StremioX",
+"language": "en",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 29
+},
+{
+"name": "SuperStream",
+"internalName": "SuperStream",
+"language": "en",
+"tvTypes": [
+"AsianDrama",
+"TvSeries",
+"Anime",
+"Movie",
+"Cartoon",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 45
+},
+{
+"name": "Tamilblasters",
+"internalName": "Tamilblasters",
+"language": "ta",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 15
+},
+{
+"name": "ToonHub",
+"internalName": "ToonHub",
+"language": "hi",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 12
+},
+{
+"name": "Toonstream",
+"internalName": "Toonstream",
+"language": "hi",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"Cartoon",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 14
+},
+{
+"name": "ToonTales",
+"internalName": "ToonTales",
+"language": "hi",
+"tvTypes": [
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 5
+},
+{
+"name": "Topcartoons",
+"internalName": "Topcartoons",
+"language": "hi",
+"tvTypes": [
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 5
+},
+{
+"name": "Topstreamfilm",
+"internalName": "Topstreamfilm",
+"language": "de",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 9
+},
+{
+"name": "TorraStream",
+"internalName": "TorraStream",
+"language": "en",
+"tvTypes": [
+"Movie",
+"Torrent",
+"AsianDrama",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 101
+},
+{
+"name": "UHDmoviesProvider",
+"internalName": "UHDmoviesProvider",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 47
+},
+{
+"name": "Ultima",
+"internalName": "Ultima",
+"language": "en",
+"tvTypes": [
+"All"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 2,
+"version": 76
+},
+{
+"name": "VegaMovies",
+"internalName": "VegaMovies",
+"language": "hi",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"AsianDrama",
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 84
+},
+{
+"name": "WatchParty",
+"internalName": "WatchParty",
+"language": "en",
+"tvTypes": [
+"All"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 3
+},
+{
+"name": "XDMovies",
+"internalName": "XDMovies",
+"language": "en",
+"tvTypes": [
+"AsianDrama",
+"TvSeries",
+"Anime",
+"Movie",
+"Cartoon",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 33
+},
+{
+"name": "XonProvider",
+"internalName": "XonProvider",
+"language": "hi",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 11
+},
+{
+"name": "YTS",
+"internalName": "YTS",
+"language": "en",
+"tvTypes": [
+"Movie",
+"Torrent"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 12
+},
+{
+"name": "ZDKSerials",
+"internalName": "ZDKSerials",
+"language": "hi",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 2
+},
+{
+"name": "Zinkmovies",
+"internalName": "Zinkmovies",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+"status": 1,
+"version": 17
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
+"name": "CNC Repo(All Language)",
+"plugin_count": 47,
+"plugins": [
+{
+"name": "AniKoto",
+"internalName": "AniKoto",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 12
+},
+{
+"name": "AnimeSuge",
+"internalName": "AnimeSuge",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 12
+},
+{
+"name": "BilibiliProvider",
+"internalName": "BilibiliProvider",
+"language": "ta",
+"tvTypes": [
+"Anime",
+"Movies",
+"TvSeries",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 3,
+"version": 38
+},
+{
+"name": "CastleTvProvider",
+"internalName": "CastleTvProvider",
+"language": "ta",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 48
+},
+{
+"name": "CineDozeProvider",
+"internalName": "CineDozeProvider",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 2
+},
+{
+"name": "CineTvProvider",
+"internalName": "CineTvProvider",
+"language": "ta",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 37
+},
+{
+"name": "CineVoodProvider",
+"internalName": "CineVoodProvider",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 9
+},
+{
+"name": "ClownIPTVProvider",
+"internalName": "ClownIPTVProvider",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 2
+},
+{
+"name": "CNC Verse",
+"internalName": "CNC Verse",
+"language": "ta",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 116
+},
+{
+"name": "CNC Verse Mobile",
+"internalName": "CNC Verse Mobile",
+"language": "ta",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 14
+},
+{
+"name": "CricifyProvider",
+"internalName": "CricifyProvider",
+"language": "ta",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 78
+},
+{
+"name": "DaddyLiveProvider",
+"internalName": "DaddyLiveProvider",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 8
+},
+{
+"name": "DesiSerialsProvider",
+"internalName": "DesiSerialsProvider",
+"language": "hi",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 35
+},
+{
+"name": "DoFlixProvider",
+"internalName": "DoFlixProvider",
+"language": "ta",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 39
+},
+{
+"name": "EasyPlayProvider",
+"internalName": "EasyPlayProvider",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 12
+},
+{
+"name": "EinthusanProvider",
+"internalName": "EinthusanProvider",
+"language": "ta",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 39
+},
+{
+"name": "GoldenAudiobook",
+"internalName": "GoldenAudiobook",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 36
+},
+{
+"name": "HDOProvider",
+"internalName": "HDOProvider",
+"language": "ta",
+"tvTypes": [
+"Movies",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 0,
+"version": 37
+},
+{
+"name": "HDrezkaProvider",
+"internalName": "HDrezkaProvider",
+"language": "ru",
+"tvTypes": [
+"AsianDrama",
+"Anime",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 39
+},
+{
+"name": "JioTVPlusProvider",
+"internalName": "JioTVPlusProvider",
+"language": "ta",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 2
+},
+{
+"name": "LibriVoxAudiobook",
+"internalName": "LibriVoxAudiobook",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 36
+},
+{
+"name": "LivXowProvider",
+"internalName": "LivXowProvider",
+"language": "ta",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 27
+},
+{
+"name": "M3UPlaylistPlayerProvider",
+"internalName": "M3UPlaylistPlayerProvider",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 22
+},
+{
+"name": "MLSBDProvider",
+"internalName": "MLSBDProvider",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"AnimeMovie",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 37
+},
+{
+"name": "MovieBoxProvider",
+"internalName": "MovieBoxProvider",
+"language": "ta",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 55
+},
+{
+"name": "MovieBoxProviderIN",
+"internalName": "MovieBoxProviderIN",
+"language": "ta",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 57
+},
+{
+"name": "MovieLinkBDProvider",
+"internalName": "MovieLinkBDProvider",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"AnimeMovie",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 29
+},
+{
+"name": "MoviePlusProvider",
+"internalName": "MoviePlusProvider",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 6
+},
+{
+"name": "MoviezwapProvider",
+"internalName": "MoviezwapProvider",
+"language": "te",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 34
+},
+{
+"name": "NTVProvider",
+"internalName": "NTVProvider",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 6
+},
+{
+"name": "PikashowProvider",
+"internalName": "PikashowProvider",
+"language": "ta",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 34
+},
+{
+"name": "PlayFyProvider",
+"internalName": "PlayFyProvider",
+"language": "ta",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 21
+},
+{
+"name": "PlayZTVProvider",
+"internalName": "PlayZTVProvider",
+"language": "ta",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 49
+},
+{
+"name": "PPVProvider",
+"internalName": "PPVProvider",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 4
+},
+{
+"name": "RadioIndiaProvider",
+"internalName": "RadioIndiaProvider",
+"language": "ta",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 35
+},
+{
+"name": "Rtally",
+"internalName": "Rtally",
+"language": "ta",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 54
+},
+{
+"name": "SKTechProvider",
+"internalName": "SKTechProvider",
+"language": "ta",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 65
+},
+{
+"name": "SonyLIVProvider",
+"internalName": "SonyLIVProvider",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 2
+},
+{
+"name": "SportzxProvider",
+"internalName": "SportzxProvider",
+"language": "ta",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 33
+},
+{
+"name": "StreamFlixProvider",
+"internalName": "StreamFlixProvider",
+"language": "ta",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 36
+},
+{
+"name": "SubscriptionManager",
+"internalName": "SubscriptionManager",
+"language": null,
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 18
+},
+{
+"name": "TamilDhoolProvider",
+"internalName": "TamilDhoolProvider",
+"language": "ta",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 42
+},
+{
+"name": "Tamilian",
+"internalName": "Tamilian",
+"language": "ta",
+"tvTypes": [
+"Movies"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 34
+},
+{
+"name": "TamilUltraProvider",
+"internalName": "TamilUltraProvider",
+"language": "ta",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 42
+},
+{
+"name": "VegaMoviesProvider",
+"internalName": "VegaMoviesProvider",
+"language": "hi",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"AsianDrama",
+"Anime"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 2
+},
+{
+"name": "Watch32",
+"internalName": "Watch32",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 37
+},
+{
+"name": "XonProvider",
+"internalName": "XonProvider",
+"language": "ta",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+"status": 1,
+"version": 37
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/Luna712/Luna712-CloudStream-Extensions/master/repo.json",
+"name": "Luna712's CloudStream extension repository",
+"plugin_count": 2,
+"plugins": [
+{
+"name": "DailymotionProvider",
+"internalName": "DailymotionProvider",
+"language": null,
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/Luna712/Luna712-CloudStream-Extensions",
+"status": 0,
+"version": 1
+},
+{
+"name": "InternetArchiveProvider",
+"internalName": "InternetArchiveProvider",
+"language": null,
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/Luna712/Luna712-CloudStream-Extensions",
+"status": 1,
+"version": 22
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
+"name": "Redowan's BDIX repository",
+"plugin_count": 14,
+"plugins": [
+{
+"name": "9kMovies",
+"internalName": "9kMovies",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 1,
+"version": 15
+},
+{
+"name": "BanglaPlex",
+"internalName": "BanglaPlex",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 1,
+"version": 5
+},
+{
+"name": "BdixBdipTV",
+"internalName": "BdixBdipTV",
+"language": "bn",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 1,
+"version": 10
+},
+{
+"name": "BdixCircleftp",
+"internalName": "BdixCircleftp",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"OVA",
+"Cartoon",
+"AsianDrama",
+"Others",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 1,
+"version": 28
+},
+{
+"name": "BdixCloudTV",
+"internalName": "BdixCloudTV",
+"language": "bn",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 0,
+"version": 8
+},
+{
+"name": "BdixDflix",
+"internalName": "BdixDflix",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"OVA",
+"Cartoon",
+"AsianDrama",
+"Others",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 0,
+"version": 12
+},
+{
+"name": "BdixDhakaFlix",
+"internalName": "BdixDhakaFlix",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"OVA",
+"Cartoon",
+"AsianDrama",
+"Others",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 0,
+"version": 9
+},
+{
+"name": "BdixRoarZone",
+"internalName": "BdixRoarZone",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"Cartoon",
+"AsianDrama",
+"Documentary",
+"Others"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 1,
+"version": 2
+},
+{
+"name": "CineDoze",
+"internalName": "CineDoze",
+"language": "bn",
+"tvTypes": [
+"NSFW",
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 1,
+"version": 1
+},
+{
+"name": "EmwBD",
+"internalName": "EmwBD",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"AnimeMovie",
+"AsianDrama",
+"NSFW"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 1,
+"version": 21
+},
+{
+"name": "Mlsbd",
+"internalName": "Mlsbd",
+"language": "bn",
+"tvTypes": [
+"NSFW",
+"Movie",
+"TvSeries",
+"AnimeMovie",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 1,
+"version": 18
+},
+{
+"name": "MoviPK",
+"internalName": "MoviPK",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 1,
+"version": 5
+},
+{
+"name": "Mp4Moviez",
+"internalName": "Mp4Moviez",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"NSFW"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 1,
+"version": 4
+},
+{
+"name": "TheMoviesFlix",
+"internalName": "TheMoviesFlix",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"NSFW"
+],
+"repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+"status": 1,
+"version": 7
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
+"name": "3rabi \u0639\u0631\u0628\u064a",
+"plugin_count": 46,
+"plugins": [
+{
+"name": "3isk",
+"internalName": "3isk",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "5TV",
+"internalName": "5TV",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "Aflaam",
+"internalName": "Aflaam",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "Asia2tv 2",
+"internalName": "Aia2tv 2",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 5
+},
+{
+"name": "Akwam",
+"internalName": "Akwam",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 4
+},
+{
+"name": "Alooytv",
+"internalName": "Alooytv",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 3
+},
+{
+"name": "Anime3rb",
+"internalName": "Anim3rb",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "Anime-Phoenix",
+"internalName": "Anime-Phoenix",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Anime",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "Anime4up",
+"internalName": "Anime4up",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 4
+},
+{
+"name": "Animerco",
+"internalName": "Animerco",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 4
+},
+{
+"name": "AnimeRift",
+"internalName": "AnimeRift",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Anime",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "AnimeWitcher",
+"internalName": "Animewitcher",
+"language": "ar",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 5
+},
+{
+"name": "Brstej",
+"internalName": "Bristege",
+"language": "ar",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 4
+},
+{
+"name": "Carateen",
+"internalName": "Carateen",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"Cartoon",
+"Live"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "Cee (\ud83c\uddee\ud83c\uddf6)",
+"internalName": "Cee",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "CimaClub",
+"internalName": "CimaClub",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "Cimalight",
+"internalName": "Cimalight",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 3
+},
+{
+"name": "Cimatn",
+"internalName": "Cimatn",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Drama"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 0,
+"version": 3
+},
+{
+"name": "Shabakaty Cinemana (\ud83c\uddee\ud83c\uddf6)",
+"internalName": "cinemana",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 5
+},
+{
+"name": "Dima toon",
+"internalName": "dima-toon",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "EgyWatch",
+"internalName": "Egy",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 3
+},
+{
+"name": "Egydead",
+"internalName": "Egydead",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 4
+},
+{
+"name": "Elif",
+"internalName": "Elif",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Anime",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "Eshek",
+"internalName": "eseek",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 4
+},
+{
+"name": "Faselhd",
+"internalName": "Faselhd",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 7
+},
+{
+"name": "Krmzy",
+"internalName": "Krmzy",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "LarozaTv",
+"internalName": "LarozaTv",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"tvTypes"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 1
+},
+{
+"name": "LodyNet",
+"internalName": "Lodynet",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"tvTypes"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 3
+},
+{
+"name": "Mycima",
+"internalName": "MyCimaProvider",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 3
+},
+{
+"name": "OscarTv",
+"internalName": "OscarTv",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"TvChannel",
+"Live"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 0,
+"version": 2
+},
+{
+"name": ".Extension Rating \u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0627\u0636\u0627\u0641\u0627\u062a",
+"internalName": "Rate",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 0,
+"version": 2
+},
+{
+"name": "FullMatchShows",
+"internalName": "Replaymatch",
+"language": "en",
+"tvTypes": [
+"Movie",
+"Others",
+"live"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 3
+},
+{
+"name": "Shahid4u",
+"internalName": "Shahid4u",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 5
+},
+{
+"name": "Shahidwbas",
+"internalName": "Shahidwbas",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "Syrialive",
+"internalName": "Syria-live",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Live"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "TopCinema",
+"internalName": "Topcinema",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"tvTypes"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "Tuktukcima",
+"internalName": "TukTukcima",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "TuniflexBlog",
+"internalName": "TuniflexBlog",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Anime",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 3
+},
+{
+"name": "Tuniflix",
+"internalName": "Tuniflix",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Drama"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "TVgarden(Famelack)",
+"internalName": "TVgarden",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Live"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 3
+},
+{
+"name": "VIU",
+"internalName": "Viu",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Drama"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 2
+},
+{
+"name": "Vodu",
+"internalName": "Vodu",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 1
+},
+{
+"name": "WeCima",
+"internalName": "Wecima",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"tvTypes"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 4
+},
+{
+"name": "Witanime",
+"internalName": "Witanime",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 4
+},
+{
+"name": "Yacintv",
+"internalName": "Yacintv",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Live",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 5
+},
+{
+"name": "YouTube",
+"internalName": "Youtube",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Live",
+"Anime",
+"Music",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+"status": 1,
+"version": 3
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/refs/heads/builds/repo.json",
+"name": "doGior's Had Enough",
+"plugin_count": 15,
+"plugins": [
+{
+"name": "AltaDefinizione",
+"internalName": "AltaDefinizione",
+"language": "it",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 0,
+"version": 8
+},
+{
+"name": "AnimeUnity",
+"internalName": "AnimeUnity",
+"language": "it",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 1,
+"version": 30
+},
+{
+"name": "AnimeWorld",
+"internalName": "AnimeWorld",
+"language": "it",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 1,
+"version": 18
+},
+{
+"name": "Arte",
+"internalName": "Arte",
+"language": "en",
+"tvTypes": [
+"Documentary"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 1,
+"version": 4
+},
+{
+"name": "CalcioStreaming",
+"internalName": "CalcioStreaming",
+"language": "it",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 1,
+"version": 15
+},
+{
+"name": "CorsaroNero",
+"internalName": "CorsaroNero",
+"language": "it",
+"tvTypes": [
+"Movie",
+"Torrent"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 0,
+"version": 4
+},
+{
+"name": "IlCorsaroViola",
+"internalName": "IlCorsaroViola",
+"language": "it",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Torrent",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 1,
+"version": 1
+},
+{
+"name": "IPTV",
+"internalName": "IPTV",
+"language": null,
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 1,
+"version": 1
+},
+{
+"name": "Nebula",
+"internalName": "Nebula",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 1,
+"version": 1
+},
+{
+"name": "SimklProvider",
+"internalName": "SimklProvider",
+"language": "en",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA",
+"TvSeries",
+"Movie",
+"Documentary",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 1,
+"version": 2
+},
+{
+"name": "StreamCenter",
+"internalName": "StreamCenter",
+"language": "it",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"AsianDrama",
+"Anime",
+"Torrent",
+"Live",
+"Others"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 1,
+"version": 15
+},
+{
+"name": "StreamingCommunity",
+"internalName": "StreamingCommunity",
+"language": "it",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Documentary",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 1,
+"version": 35
+},
+{
+"name": "TV",
+"internalName": "TV",
+"language": null,
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 1,
+"version": 3
+},
+{
+"name": "Vavoo",
+"internalName": "Vavoo",
+"language": null,
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 1,
+"version": 7
+},
+{
+"name": "YouTube",
+"internalName": "YouTube",
+"language": null,
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+"status": 1,
+"version": 15
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/repo.json",
+"name": "DieGon Repository",
+"plugin_count": 25,
+"plugins": [
+{
+"name": "AltaDefinizione",
+"internalName": "AltaDefinizione",
+"language": "it",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 0,
+"version": 25
+},
+{
+"name": "AnimeSaturn",
+"internalName": "AnimeSaturn",
+"language": "it",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 0,
+"version": 4
+},
+{
+"name": "AnimeUnion",
+"internalName": "AnimeUnion",
+"language": "it",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 2
+},
+{
+"name": "AnimeUnity",
+"internalName": "AnimeUnity",
+"language": "it",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 21
+},
+{
+"name": "AnimeWorld",
+"internalName": "AnimeWorld",
+"language": "it",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 20
+},
+{
+"name": "Arte",
+"internalName": "Arte",
+"language": "en",
+"tvTypes": [
+"Documentary"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 5
+},
+{
+"name": "AutoExtensions",
+"internalName": "AutoExtensions",
+"language": null,
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 2
+},
+{
+"name": "CalcioStreaming",
+"internalName": "CalcioStreaming",
+"language": "it",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 22
+},
+{
+"name": "CB01",
+"internalName": "CB01",
+"language": "it",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 0,
+"version": 26
+},
+{
+"name": "GuardaPlay",
+"internalName": "GuardaPlay",
+"language": "it",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Cartoon",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 2
+},
+{
+"name": "GuardaSerie",
+"internalName": "GuardaSerie",
+"language": "it",
+"tvTypes": [
+"TvSeries",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 7
+},
+{
+"name": "Huhu",
+"internalName": "Huhu",
+"language": null,
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 7
+},
+{
+"name": "La7Play",
+"internalName": "La7Play",
+"language": "it",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 1
+},
+{
+"name": "Nuvio",
+"internalName": "Nuvio",
+"language": "it",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 3,
+"version": 1
+},
+{
+"name": "OnlineSerieTV",
+"internalName": "OnlineSerieTV",
+"language": "it",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Cartoon",
+"Anime",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 5
+},
+{
+"name": "PlexWatch",
+"internalName": "PlexWatch",
+"language": "it",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 1
+},
+{
+"name": "SectionOrganizer",
+"internalName": "SectionOrganizer",
+"language": null,
+"tvTypes": [
+"All"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 3,
+"version": 4
+},
+{
+"name": "SleepGuard",
+"internalName": "SleepGuard",
+"language": null,
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 2
+},
+{
+"name": "StreamingCommunity",
+"internalName": "StreamingCommunity",
+"language": "it",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Documentary",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 54
+},
+{
+"name": "Stremio",
+"internalName": "Stremio",
+"language": "it",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 15
+},
+{
+"name": "SyncStream",
+"internalName": "SyncStream",
+"language": null,
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 3,
+"version": 12
+},
+{
+"name": "Torrentio",
+"internalName": "Torrentio",
+"language": "it",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Torrent",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 9
+},
+{
+"name": "TV",
+"internalName": "TV",
+"language": null,
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 5
+},
+{
+"name": "WatchParty",
+"internalName": "WatchParty",
+"language": null,
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 5
+},
+{
+"name": "Wrapped",
+"internalName": "Wrapped",
+"language": null,
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
+"status": 1,
+"version": 1
+}
+]
+},
+{
+"repo_json": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json",
+"name": "Vietnamese Extension",
+"plugin_count": 7,
+"plugins": [
+{
+"name": "Cross-Device Sync",
+"internalName": "SyncProvider",
+"language": null,
+"tvTypes": null,
+"repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
+"status": 1,
+"version": 9
+},
+{
+"name": "FshareProvider",
+"internalName": "FshareProvider",
+"language": null,
+"tvTypes": [
+"Anime",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
+"status": 1,
+"version": 35
+},
+{
+"name": "IPTVProvider",
+"internalName": "IPTVProvider",
+"language": null,
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
+"status": 1,
+"version": 9
+},
+{
+"name": "MonPlayerProvider",
+"internalName": "MonPlayerProvider",
+"language": null,
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
+"status": 1,
+"version": 9
+},
+{
+"name": "ViStreamProvider",
+"internalName": "ViStreamProvider",
+"language": null,
+"tvTypes": [
+"TvSeries",
+"Anime",
+"Movie"
+],
+"repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
+"status": 1,
+"version": 35
+},
+{
+"name": "XtreamIPTVProvider",
+"internalName": "XtreamIPTVProvider",
+"language": null,
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
+"status": 1,
+"version": 1
+},
+{
+"name": "StremioProvider",
+"internalName": "StremioProvider",
+"language": null,
+"tvTypes": [
+"TvSeries",
+"Anime",
+"Movie"
+],
+"repositoryUrl": "https://codeberg.org/frezza147/test",
+"status": 1,
+"version": 7
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json",
+"name": "German providers repository",
+"plugin_count": 25,
+"plugins": [
+{
+"name": "Aniworld",
+"internalName": "Aniworld",
+"language": "de",
+"tvTypes": [
+"Anime",
+"AnimeMovies"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 1
+},
+{
+"name": "ARD",
+"internalName": "ARD",
+"language": "de",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Live"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 5
+},
+{
+"name": "Arte",
+"internalName": "Arte",
+"language": "de",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 2
+},
+{
+"name": "C3TV",
+"internalName": "C3TV",
+"language": "de",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 5
+},
+{
+"name": "Discovery",
+"internalName": "Discovery",
+"language": "de",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 2
+},
+{
+"name": "EinschaltenIn",
+"internalName": "EinschaltenIn",
+"language": "de",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 6
+},
+{
+"name": "FilmFrei24",
+"internalName": "FilmFrei24",
+"language": "de",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 2
+},
+{
+"name": "Filmo",
+"internalName": "Filmo",
+"language": "de",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 1
+},
+{
+"name": "FilmPalast",
+"internalName": "FilmPalast",
+"language": "de",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 7
+},
+{
+"name": "FlixiTV",
+"internalName": "FlixiTV",
+"language": "de",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 1
+},
+{
+"name": "HDFilme",
+"internalName": "HDFilme",
+"language": "de",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 7
+},
+{
+"name": "HuhuTo",
+"internalName": "HuhuTo",
+"language": "de",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 2
+},
+{
+"name": "IptvOrg",
+"internalName": "IptvOrg",
+"language": null,
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 2
+},
+{
+"name": "KellerKino",
+"internalName": "KellerKino",
+"language": "de",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 1
+},
+{
+"name": "Kinoger",
+"internalName": "Kinoger",
+"language": "de",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 6
+},
+{
+"name": "KinoKing",
+"internalName": "KinoKing",
+"language": "de",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 1
+},
+{
+"name": "Megakino",
+"internalName": "Megakino",
+"language": "de",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 6
+},
+{
+"name": "Moflix",
+"internalName": "Moflix",
+"language": "de",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 5
+},
+{
+"name": "Netzkino",
+"internalName": "Netzkino",
+"language": "de",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 1
+},
+{
+"name": "PlutoTV",
+"internalName": "PlutoTV",
+"language": "de",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Live"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 1
+},
+{
+"name": "Serienstream",
+"internalName": "Serienstream",
+"language": "de",
+"tvTypes": [
+"Series"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 5
+},
+{
+"name": "Southpark",
+"internalName": "Southpark",
+"language": "de",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 1
+},
+{
+"name": "SpiegelTV",
+"internalName": "SpiegelTV",
+"language": "de",
+"tvTypes": [
+"Documentary"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 1
+},
+{
+"name": "Welt",
+"internalName": "Welt",
+"language": "de",
+"tvTypes": [
+"Documentary"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 2
+},
+{
+"name": "ZDF",
+"internalName": "ZDF",
+"language": "de",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Live",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+"status": 1,
+"version": 1
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/repo.json",
+"name": "Indostream Repo",
+"plugin_count": 27,
+"plugins": [
+{
+"name": "Anichin",
+"internalName": "Anichin",
+"language": "id",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 6
+},
+{
+"name": "Animasu",
+"internalName": "Animasu",
+"language": "id",
+"tvTypes": [
+"AnimeMovie",
+"OVA",
+"Anime"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 18
+},
+{
+"name": "AnimeIndo",
+"internalName": "AnimeIndo",
+"language": "id",
+"tvTypes": [
+"AnimeMovie",
+"OVA",
+"Anime"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 32
+},
+{
+"name": "AnimeSail",
+"internalName": "AnimeSail",
+"language": "id",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 21
+},
+{
+"name": "Anoboy",
+"internalName": "Anoboy",
+"language": "id",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 7
+},
+{
+"name": "Budi",
+"internalName": "Budi",
+"language": "id",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 3
+},
+{
+"name": "DramaQu",
+"internalName": "DramaQu",
+"language": "id",
+"tvTypes": [
+"AsianDrama",
+"Movie"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 4
+},
+{
+"name": "Dubbindo",
+"internalName": "Dubbindo",
+"language": "id",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Cartoon",
+"Anime"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 5
+},
+{
+"name": "Dutamovie",
+"internalName": "Dutamovie",
+"language": "id",
+"tvTypes": [
+"AsianDrama",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 10
+},
+{
+"name": "Gomunime",
+"internalName": "Gomunime",
+"language": "id",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 10
+},
+{
+"name": "Idlix",
+"internalName": "Idlix",
+"language": "id",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Anime",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 35
+},
+{
+"name": "IndoTV",
+"internalName": "IndoTV",
+"language": "id",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 10
+},
+{
+"name": "Kuramanime",
+"internalName": "Kuramanime",
+"language": "id",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 44
+},
+{
+"name": "Kuronime",
+"internalName": "Kuronime",
+"language": "id",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 25
+},
+{
+"name": "Layaranime",
+"internalName": "Layaranime",
+"language": "id",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 1
+},
+{
+"name": "LayarKaca",
+"internalName": "LayarKaca",
+"language": "id",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 32
+},
+{
+"name": "Minioppai",
+"internalName": "Minioppai",
+"language": "id",
+"tvTypes": [
+"NSFW"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 18
+},
+{
+"name": "Nekopoi",
+"internalName": "Nekopoi",
+"language": "id",
+"tvTypes": [
+"NSFW",
+"Anime"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 16
+},
+{
+"name": "Ngefilm",
+"internalName": "Ngefilm",
+"language": "id",
+"tvTypes": [
+"AsianDrama",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 4
+},
+{
+"name": "Nimegami",
+"internalName": "Nimegami",
+"language": "id",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 17
+},
+{
+"name": "NontonAnimeID",
+"internalName": "NontonAnimeID",
+"language": "id",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 30
+},
+{
+"name": "NontonDrama",
+"internalName": "NontonDrama",
+"language": "id",
+"tvTypes": [
+"AsianDrama",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 5
+},
+{
+"name": "Oploverz",
+"internalName": "Oploverz",
+"language": "id",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 59
+},
+{
+"name": "Oppadrama",
+"internalName": "Oppadrama",
+"language": "id",
+"tvTypes": [
+"AsianDrama",
+"Movie"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 3
+},
+{
+"name": "Otakudesu",
+"internalName": "Otakudesu",
+"language": "id",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 21
+},
+{
+"name": "Pencurimovie",
+"internalName": "Pencurimovie",
+"language": "id",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 8
+},
+{
+"name": "Samehadaku",
+"internalName": "Samehadaku",
+"language": "id",
+"tvTypes": [
+"AnimeMovie",
+"OVA",
+"Anime"
+],
+"repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+"status": 1,
+"version": 29
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/refs/heads/main/builds/repo.json",
+"name": "saimuel repo",
+"plugin_count": 10,
+"plugins": [
+{
+"name": "NetCine",
+"internalName": "NetCine",
+"language": "pt-br",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
+"status": 1,
+"version": 7
+},
+{
+"name": "PobreFlix",
+"internalName": "PobreFlix",
+"language": "pt-br",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
+"status": 1,
+"version": 7
+},
+{
+"name": "TopFilmes",
+"internalName": "TopFilmes",
+"language": "pt-br",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
+"status": 1,
+"version": 2
+},
+{
+"name": "AnimesCloud",
+"internalName": "AnimesCloud",
+"language": "pt-br",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
+"status": 1,
+"version": 4
+},
+{
+"name": "MegaFlix",
+"internalName": "MegaFlix",
+"language": "pt-br",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
+"status": 1,
+"version": 4
+},
+{
+"name": "UltraCine",
+"internalName": "UltraCine",
+"language": "pt-br",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
+"status": 1,
+"version": 4
+},
+{
+"name": "DonghuaNoSekai",
+"internalName": "DonghuaNoSekai",
+"language": "pt-br",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
+"status": 1,
+"version": 1
+},
+{
+"name": "Doramas",
+"internalName": "Doramas",
+"language": "pt-br",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
+"status": 1,
+"version": 2
+},
+{
+"name": "AnimesDigital",
+"internalName": "AnimesDigital",
+"language": "pt-br",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
+"status": 1,
+"version": 2
+},
+{
+"name": "OverFlix",
+"internalName": "OverFlix",
+"language": "pt-br",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/saimuelbr/saimuelrepo",
+"status": 1,
+"version": 2
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json",
+"name": "cs-karma",
+"plugin_count": 34,
+"plugins": [
+{
+"name": "AnimeAV",
+"internalName": "AnimeAV",
+"language": "mx",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 20
+},
+{
+"name": "Animejara",
+"internalName": "Animejara",
+"language": "mx",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 4
+},
+{
+"name": "AnimeWorld",
+"internalName": "AnimeWorld",
+"language": "it",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 5
+},
+{
+"name": "AnimeYTX",
+"internalName": "AnimeYTX",
+"language": "mx",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 12
+},
+{
+"name": "BasketballReplays",
+"internalName": "BasketballReplays",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 6
+},
+{
+"name": "DocumentaryArea",
+"internalName": "DocumentaryArea",
+"language": "en",
+"tvTypes": [
+"Documentary"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 2
+},
+{
+"name": "DoramasLatinoX",
+"internalName": "DoramasLatinoX",
+"language": "mx",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 9
+},
+{
+"name": "Dubbindo",
+"internalName": "Dubbindo",
+"language": "id",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 2
+},
+{
+"name": "Esheaq",
+"internalName": "Esheaq",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 27
+},
+{
+"name": "Flixlatam",
+"internalName": "Flixlatam",
+"language": "mx",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 11
+},
+{
+"name": "Footballia",
+"internalName": "Footballia",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 9
+},
+{
+"name": "FootReplays",
+"internalName": "FootReplays",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 2
+},
+{
+"name": "FullRaces",
+"internalName": "FullRaces",
+"language": "en",
+"tvTypes": [
+"Live",
+"Others"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 16
+},
+{
+"name": "Gnulahd",
+"internalName": "Gnulahd",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"Anime",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 13
+},
+{
+"name": "Hackstore",
+"internalName": "Hackstore",
+"language": "es",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 2
+},
+{
+"name": "Iwatchtheoffice",
+"internalName": "Iwatchtheoffice",
+"language": "en",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 3
+},
+{
+"name": "JPFilms",
+"internalName": "JPFilms",
+"language": "en",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 10
+},
+{
+"name": "KissKH",
+"internalName": "KissKH",
+"language": "en",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 5
+},
+{
+"name": "Krmzy",
+"internalName": "Krmzy",
+"language": "ar",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 2
+},
+{
+"name": "Latanime",
+"internalName": "Latanime",
+"language": "mx",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 9
+},
+{
+"name": "LayarKaca",
+"internalName": "LayarKaca",
+"language": "id",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 17
+},
+{
+"name": "Movix",
+"internalName": "Movix",
+"language": "fr",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 34
+},
+{
+"name": "Nekokun",
+"internalName": "Nekokun",
+"language": "id",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 5
+},
+{
+"name": "OK",
+"internalName": "OK",
+"language": "ru",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 9
+},
+{
+"name": "OnShort",
+"internalName": "OnShort",
+"language": "en",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 4
+},
+{
+"name": "Sokuja",
+"internalName": "Sokuja",
+"language": "id",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 3
+},
+{
+"name": "Streamed",
+"internalName": "Streamed",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 31
+},
+{
+"name": "Subsplease",
+"internalName": "Subsplease",
+"language": "en",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 4
+},
+{
+"name": "Supercartoons",
+"internalName": "Supercartoons",
+"language": "en",
+"tvTypes": [
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 2
+},
+{
+"name": "TVGarden",
+"internalName": "TVGarden",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 12
+},
+{
+"name": "WatchWrestling",
+"internalName": "WatchWrestling",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 20
+},
+{
+"name": "Wcoflix",
+"internalName": "Wcoflix",
+"language": "en",
+"tvTypes": [
+"Anime",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 10
+},
+{
+"name": "Yablom",
+"internalName": "Yablom",
+"language": "fr",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 7
+},
+{
+"name": "YoTurkish",
+"internalName": "YoTurkish",
+"language": "en",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+"status": 1,
+"version": 5
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+"name": "Storm-ext Fork by redblacker8",
+"plugin_count": 39,
+"plugins": [
+{
+"name": "AllCalidadProvider",
+"internalName": "AllCalidadProvider",
+"language": "mx",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 1
+},
+{
+"name": "AngulismoTvProvider",
+"internalName": "AngulismoTvProvider",
+"language": "mx",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 1
+},
+{
+"name": "AnimeAV1Provider",
+"internalName": "AnimeAV1Provider",
+"language": "mx",
+"tvTypes": [
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 1
+},
+{
+"name": "AnimeflvProvider",
+"internalName": "AnimeflvProvider",
+"language": "mx",
+"tvTypes": [
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 0,
+"version": 6
+},
+{
+"name": "AnimeJlProvider",
+"internalName": "AnimeJlProvider",
+"language": "mx",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 5
+},
+{
+"name": "AreaDocumentalProvider",
+"internalName": "AreaDocumentalProvider",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 1
+},
+{
+"name": "CablevisionHdProvider",
+"internalName": "CablevisionHdProvider",
+"language": "mx",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 7
+},
+{
+"name": "CatalogoGeneral",
+"internalName": "CatalogoGeneral",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 3
+},
+{
+"name": "CatalogoHboMax",
+"internalName": "CatalogoHboMax",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 3
+},
+{
+"name": "CatalogoInfantil",
+"internalName": "CatalogoInfantil",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 8
+},
+{
+"name": "CatalogoNetflix",
+"internalName": "CatalogoNetflix",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 7
+},
+{
+"name": "CinecalidadProvider",
+"internalName": "CinecalidadProvider",
+"language": "mx",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 8
+},
+{
+"name": "CineHdPlusProvider",
+"internalName": "CineHdPlusProvider",
+"language": "mx",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 4
+},
+{
+"name": "CuevanaProvider",
+"internalName": "CuevanaProvider",
+"language": "mx",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 15
+},
+{
+"name": "DisneyPlusProvider",
+"internalName": "DisneyPlusProvider",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Live"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 3
+},
+{
+"name": "DocumaniaTVProvider",
+"internalName": "DocumaniaTVProvider",
+"language": "es",
+"tvTypes": [
+"Documentary",
+"Movie"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 2
+},
+{
+"name": "DoramasFlixProvider",
+"internalName": "DoramasFlixProvider",
+"language": "mx",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 8
+},
+{
+"name": "DoramasYTProvider",
+"internalName": "DoramasYTProvider",
+"language": "mx",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 7
+},
+{
+"name": "EntrepeliculasyseriesProvider",
+"internalName": "EntrepeliculasyseriesProvider",
+"language": "mx",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 12
+},
+{
+"name": "HDFullProvider",
+"internalName": "HDFullProvider",
+"language": "es",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 5
+},
+{
+"name": "IzziGoProvider",
+"internalName": "IzziGoProvider",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Live"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 3,
+"version": 18
+},
+{
+"name": "JKAnimeProvider",
+"internalName": "JKAnimeProvider",
+"language": "mx",
+"tvTypes": [
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 9
+},
+{
+"name": "LACartoonsProvider",
+"internalName": "LACartoonsProvider",
+"language": "es",
+"tvTypes": [
+"Cartoons",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 6
+},
+{
+"name": "LaMovieProvider",
+"internalName": "LaMovieProvider",
+"language": "mx",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 2
+},
+{
+"name": "LatAnimeProvider",
+"internalName": "LatAnimeProvider",
+"language": "mx",
+"tvTypes": [
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 5
+},
+{
+"name": "MonoschinosProvider",
+"internalName": "MonoschinosProvider",
+"language": "mx",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 9
+},
+{
+"name": "MundoDonghuaProvider",
+"internalName": "MundoDonghuaProvider",
+"language": "es",
+"tvTypes": [
+"Anime",
+"OVA",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 4
+},
+{
+"name": "PeliculasFlixProvider",
+"internalName": "PeliculasFlixProvider",
+"language": "es",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 3
+},
+{
+"name": "PelispediaProvider",
+"internalName": "PelispediaProvider",
+"language": "mx",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 7
+},
+{
+"name": "Pelisplus4KProvider",
+"internalName": "Pelisplus4KProvider",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"AsianDrama",
+"Anime"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 0,
+"version": 13
+},
+{
+"name": "PelisplusHDProvider",
+"internalName": "PelisplusHDProvider",
+"language": "mx",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 14
+},
+{
+"name": "PpvProvider",
+"internalName": "PpvProvider",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 4
+},
+{
+"name": "PrimeVideoProvider",
+"internalName": "PrimeVideoProvider",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Live"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 3,
+"version": 1
+},
+{
+"name": "ReyDonghuaProvider",
+"internalName": "ReyDonghuaProvider",
+"language": "mx",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 0,
+"version": 2
+},
+{
+"name": "SeriesflixProvider",
+"internalName": "SeriesflixProvider",
+"language": "es",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 4
+},
+{
+"name": "SeriesMetroProvider",
+"internalName": "SeriesMetroProvider",
+"language": "mx",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 4
+},
+{
+"name": "SoloLatinoProvider",
+"internalName": "SoloLatinoProvider",
+"language": "mx",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 12
+},
+{
+"name": "SportsBiteProvider",
+"internalName": "SportsBiteProvider",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 1
+},
+{
+"name": "TioAnimeProvider",
+"internalName": "TioAnimeProvider",
+"language": "es",
+"tvTypes": [
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/redblacker8/storm-ext",
+"status": 1,
+"version": 4
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/rockhero1234/cinephile/refs/heads/builds/repo.json",
+"name": "Cinephile",
+"plugin_count": 5,
+"plugins": [
+{
+"name": "BingedReview",
+"internalName": "BingedReview",
+"language": null,
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/rockhero1234/cinephile",
+"status": 1,
+"version": 3
+},
+{
+"name": "Cinevood",
+"internalName": "Cinevood",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/rockhero1234/cinephile",
+"status": 1,
+"version": 11
+},
+{
+"name": "Mp4Moviez",
+"internalName": "Mp4Moviez",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"NSFW"
+],
+"repositoryUrl": "https://github.com/rockhero1234/cinephile",
+"status": 1,
+"version": 1
+},
+{
+"name": "SkymoviesHD",
+"internalName": "SkymoviesHD",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"NSFW"
+],
+"repositoryUrl": "https://github.com/rockhero1234/cinephile",
+"status": 1,
+"version": 1
+},
+{
+"name": "Tamilblasters",
+"internalName": "Tamilblasters",
+"language": "ta",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/rockhero1234/cinephile",
+"status": 1,
+"version": 3
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/repo.json",
+"name": "Cartoony Repo",
+"plugin_count": 12,
+"plugins": [
+{
+"name": "ArabicToons",
+"internalName": "ArabicToons",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Anime",
+"Movie"
+],
+"repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+"status": 1,
+"version": 1
+},
+{
+"name": "Carateen",
+"internalName": "Carateen",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Anime",
+"Movie"
+],
+"repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+"status": 1,
+"version": 1
+},
+{
+"name": "Cartoony",
+"internalName": "Cartoony",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Anime",
+"Movie"
+],
+"repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+"status": 1,
+"version": 14
+},
+{
+"name": "ConanAraby",
+"internalName": "ConanAraby",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Anime",
+"Movie"
+],
+"repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+"status": 1,
+"version": 1
+},
+{
+"name": "DriveM3UProvider",
+"internalName": "DriveM3UProvider",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"Live"
+],
+"repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+"status": 1,
+"version": 1
+},
+{
+"name": "Egibest",
+"internalName": "Egibest",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+"status": 1,
+"version": 5
+},
+{
+"name": "FaselHDX",
+"internalName": "FaselHDX",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Anime",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+"status": 1,
+"version": 23
+},
+{
+"name": "PGMED",
+"internalName": "PGMED",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+"status": 1,
+"version": 11
+},
+{
+"name": "QFilm",
+"internalName": "QFilm",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+"status": 1,
+"version": 16
+},
+{
+"name": "Shahid4u",
+"internalName": "Shahid4u",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+"status": 1,
+"version": 11
+},
+{
+"name": "StarDima",
+"internalName": "StarDima",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Anime",
+"Movie"
+],
+"repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+"status": 1,
+"version": 10
+},
+{
+"name": "Topcima",
+"internalName": "Topcima",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+"status": 1,
+"version": 2
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/Reflex755/ReflexRepo/refs/heads/builds/repo.json",
+"name": "Reflex Repo",
+"plugin_count": 2,
+"plugins": [
+{
+"name": "DiviCast",
+"internalName": "DiviCast",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Reflex755/ReflexRepo",
+"status": 1,
+"version": 1
+},
+{
+"name": "LibraryOfLadev",
+"internalName": "LibraryOfLadev",
+"language": "en",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/Reflex755/ReflexRepo",
+"status": 1,
+"version": 3
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
+"name": "raghav repo",
+"plugin_count": 38,
+"plugins": [
+{
+"name": "AniChan",
+"internalName": "AniChan",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 19
+},
+{
+"name": "Anidap",
+"internalName": "Anidap",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 22
+},
+{
+"name": "AniHosts",
+"internalName": "AniHosts",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 4
+},
+{
+"name": "AniKotoAnime",
+"internalName": "AniKotoAnime",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 22
+},
+{
+"name": "AniLight",
+"internalName": "AniLight",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 2
+},
+{
+"name": "AnimeInWeb",
+"internalName": "AnimeInWeb",
+"language": "id",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 9
+},
+{
+"name": "AnimeTH",
+"internalName": "AnimeTH",
+"language": "th",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 7
+},
+{
+"name": "AnimeWorldIndia",
+"internalName": "AnimeWorldIndia",
+"language": "hi",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 14
+},
+{
+"name": "AniPM",
+"internalName": "AniPM",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 11
+},
+{
+"name": "AniSuge",
+"internalName": "AniSuge",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 11
+},
+{
+"name": "AniWaves",
+"internalName": "AniWaves",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 12
+},
+{
+"name": "Anv",
+"internalName": "Anv",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 8
+},
+{
+"name": "DamiTVProvider",
+"internalName": "DamiTVProvider",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 32
+},
+{
+"name": "EliteStreams",
+"internalName": "EliteStreams",
+"language": "hi",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 12
+},
+{
+"name": "GoTaku",
+"internalName": "GoTaku",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 14
+},
+{
+"name": "HDHub4u",
+"internalName": "HDHub4u",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 1
+},
+{
+"name": "HiCine",
+"internalName": "HiCine",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 10
+},
+{
+"name": "JustPlay",
+"internalName": "JustPlay",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 57
+},
+{
+"name": "Kdesa",
+"internalName": "Kdesa",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 12
+},
+{
+"name": "LiveTGTV + M3U PLAYER",
+"internalName": "LiveTGTV + M3U PLAYER",
+"language": "hi",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 8
+},
+{
+"name": "LIVETVProvider",
+"internalName": "LIVETVProvider",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 47
+},
+{
+"name": "Movy",
+"internalName": "Movy",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 7
+},
+{
+"name": "Multimovies",
+"internalName": "Multimovies",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 15
+},
+{
+"name": "Nepu",
+"internalName": "Nepu",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 9
+},
+{
+"name": "NetNaija",
+"internalName": "NetNaija",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 23
+},
+{
+"name": "NetNaija-box",
+"internalName": "NetNaija-box",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Live"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 8
+},
+{
+"name": "NineAnime",
+"internalName": "NineAnime",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 11
+},
+{
+"name": "Play4u",
+"internalName": "Play4u",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 1
+},
+{
+"name": "RaghavAnime",
+"internalName": "RaghavAnime",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 98
+},
+{
+"name": "RaghavAnimeKitsu",
+"internalName": "RaghavAnimeKitsu",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 49
+},
+{
+"name": "RareAnimesIndia",
+"internalName": "RareAnimesIndia",
+"language": "hi",
+"tvTypes": [
+"Anime",
+"Cartoon",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 12
+},
+{
+"name": "ReAnime",
+"internalName": "ReAnime",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 10
+},
+{
+"name": "TheMoviesFlix",
+"internalName": "TheMoviesFlix",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 28
+},
+{
+"name": "Toonix",
+"internalName": "Toonix",
+"language": "hi",
+"tvTypes": [
+"Cartoon",
+"Anime",
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 11
+},
+{
+"name": "TorrentsV1",
+"internalName": "TorrentsV1",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA",
+"Movie",
+"TvSeries",
+"Torrent"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 28
+},
+{
+"name": "TwoDHive",
+"internalName": "TwoDHive",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 22
+},
+{
+"name": "VegaMovies",
+"internalName": "VegaMovies",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 11
+},
+{
+"name": "Xanime",
+"internalName": "Xanime",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+"status": 1,
+"version": 6
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/mouradchaouche/cloudstream-frenchrepo/main/repo.json",
+"name": "AMSC French",
+"plugin_count": 7,
+"plugins": [
+{
+"name": "\u2714\ufe0f Wiflix - Flemmix",
+"internalName": "WiflixProvider",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/mouradchaouche/cloudstream-frenchrepo",
+"status": 1,
+"version": 7
+},
+{
+"name": "\u2714\ufe0f French Anime",
+"internalName": "FrenchAnime",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/mouradchaouche/cloudstream-frenchrepo",
+"status": 1,
+"version": 5
+},
+{
+"name": "\u2714\ufe0f FsMirrorLol - Frenchstream",
+"internalName": "FsMirrorLol",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/mouradchaouche/cloudstream-frenchrepo",
+"status": 1,
+"version": 5
+},
+{
+"name": "\u274c 1Jour1Film",
+"internalName": "1Jour1Film",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/mouradchaouche/cloudstream-frenchrepo",
+"status": 1,
+"version": 6
+},
+{
+"name": "\u2714\ufe0f Coflix !!",
+"internalName": "Coflix",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/mouradchaouche/cloudstream-frenchrepo",
+"status": 1,
+"version": 1
+},
+{
+"name": "\u2714\ufe0f Frembed FR",
+"internalName": "Frembed",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/mouradchaouche/cloudstream-frenchrepo",
+"status": 1,
+"version": 4
+},
+{
+"name": "\u2714\ufe0f WITV IPTV",
+"internalName": "Witv",
+"language": null,
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/mouradchaouche/cloudstream-frenchrepo",
+"status": 1,
+"version": 2
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
+"name": "French providers repository",
+"plugin_count": 4,
+"plugins": [
+{
+"name": "AfterDark",
+"internalName": "AfterDark",
+"language": "fr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/yorik100/Cloudstream",
+"status": 3,
+"version": 110
+},
+{
+"name": "Flemmix/Wiflix",
+"internalName": "Flemmix",
+"language": "fr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/yorik100/Cloudstream",
+"status": 3,
+"version": 35
+},
+{
+"name": "Frembed",
+"internalName": "Frembed",
+"language": "fr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/yorik100/Cloudstream",
+"status": 3,
+"version": 29
+},
+{
+"name": "Xalaflix",
+"internalName": "Xalaflix",
+"language": "fr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/yorik100/Cloudstream",
+"status": 3,
+"version": 32
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
+"name": "AllForU",
+"plugin_count": 45,
+"plugins": [
+{
+"name": "All4U Rate",
+"internalName": "Rate",
+"language": "en",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 16
+},
+{
+"name": "NoirX",
+"internalName": "NoirX",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 12
+},
+{
+"name": "MovieBox",
+"internalName": "MovieBox",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 96
+},
+{
+"name": "AllOtt",
+"internalName": "AllOtt",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 11
+},
+{
+"name": "JioTV",
+"internalName": "JioTV",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 52
+},
+{
+"name": "M3U Player",
+"internalName": "M3UPlayer",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 35
+},
+{
+"name": "Re:ANIME",
+"internalName": "Reanime",
+"language": "en",
+"tvTypes": [
+"AnimeMovie",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 37
+},
+{
+"name": "An1me",
+"internalName": "An1me",
+"language": "el",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 6
+},
+{
+"name": "AnimeAv1",
+"internalName": "Animeav1",
+"language": "es",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 19
+},
+{
+"name": "Latanime",
+"internalName": "Latanime",
+"language": "es",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 19
+},
+{
+"name": "Netcinez",
+"internalName": "Netcinez",
+"language": "pt-br",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 19
+},
+{
+"name": "Chikianimation",
+"internalName": "Chikianimation",
+"language": "zh",
+"tvTypes": [
+"Movie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 18
+},
+{
+"name": "OHLI24",
+"internalName": "OHLI24",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 18
+},
+{
+"name": "AniVortex",
+"internalName": "AniVortex",
+"language": "hi",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 20
+},
+{
+"name": "AllDubz",
+"internalName": "NetNaija",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 20
+},
+{
+"name": "Comix",
+"internalName": "Comix",
+"language": "en",
+"tvTypes": [
+"Anime",
+"Others"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 13
+},
+{
+"name": "SmartTube",
+"internalName": "SmartTube",
+"language": "en",
+"tvTypes": [
+"Others",
+"Movie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 13
+},
+{
+"name": "SimpMusic",
+"internalName": "SimpMusic",
+"language": "en",
+"tvTypes": [
+"Music"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 10
+},
+{
+"name": "EgyBest",
+"internalName": "EgyBest",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 11
+},
+{
+"name": "Anime Phoenix",
+"internalName": "AnimePhoenix",
+"language": "ar",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 11
+},
+{
+"name": "FrenchStream",
+"internalName": "FS27",
+"language": "fr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 12
+},
+{
+"name": "Movie2K",
+"internalName": "Movie2K",
+"language": "de",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 10
+},
+{
+"name": "Samehadaku",
+"internalName": "Samehadaku",
+"language": "id",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 10
+},
+{
+"name": "StreamUnity",
+"internalName": "StreamUnity",
+"language": "it",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 11
+},
+{
+"name": "AnimeOdcinki",
+"internalName": "AnimeOdcinki",
+"language": "pl",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 10
+},
+{
+"name": "Kinogo",
+"internalName": "Kinogo",
+"language": "ru",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 11
+},
+{
+"name": "YummyAni",
+"internalName": "YummyAni",
+"language": "ru",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 10
+},
+{
+"name": "PiratexPlay",
+"internalName": "PiratexPlay",
+"language": "hi",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 14
+},
+{
+"name": "KissAsian",
+"internalName": "KissAsian",
+"language": "zh",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 10
+},
+{
+"name": "LaMovie",
+"internalName": "LaMovie",
+"language": "es",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 12
+},
+{
+"name": "TamilTvToons",
+"internalName": "TamilTvToons",
+"language": "ta",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 11
+},
+{
+"name": "PelishaxPro",
+"internalName": "PelishaxPro",
+"language": "es",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 11
+},
+{
+"name": "Bilibili",
+"internalName": "Bilibili",
+"language": "zh",
+"tvTypes": [
+"Others",
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 9
+},
+{
+"name": "HindiDrama",
+"internalName": "HindiDrama",
+"language": "en",
+"tvTypes": [
+"AsianDrama",
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 8
+},
+{
+"name": "NextGenTV",
+"internalName": "NextGenTV",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 12
+},
+{
+"name": "HDMozi",
+"internalName": "HDMozi",
+"language": "hu",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 7
+},
+{
+"name": "Dizipal",
+"internalName": "Dizipal",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 6
+},
+{
+"name": "Movies Ni Pipay",
+"internalName": "MoviesNiPipay",
+"language": "fil",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 6
+},
+{
+"name": "MicroTV",
+"internalName": "MicroTV",
+"language": "hi",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 7
+},
+{
+"name": "Bombuj",
+"internalName": "Bombuj",
+"language": "cs",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 7
+},
+{
+"name": "OFC Movies",
+"internalName": "OFC",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"Live"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 9
+},
+{
+"name": "AnimeVillage",
+"internalName": "AnimeVillage",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 7
+},
+{
+"name": "Animetsu",
+"internalName": "Animetsu",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 2
+},
+{
+"name": "WatchAnimeWorld",
+"internalName": "WatchAnimeWorld",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 7
+},
+{
+"name": "QuickPlay",
+"internalName": "QuickPlay",
+"language": "en",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+"status": 1,
+"version": 2
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/repo.json",
+"name": "Ayu CloudStream Games",
+"plugin_count": 21,
+"plugins": [
+{
+"name": "AriaOfSorrow",
+"internalName": "AriaOfSorrow",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 1
+},
+{
+"name": "AvatarAirbender",
+"internalName": "AvatarAirbender",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 1
+},
+{
+"name": "Castlevania",
+"internalName": "Castlevania",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 8
+},
+{
+"name": "Contra",
+"internalName": "Contra",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 10
+},
+{
+"name": "DesertStrike",
+"internalName": "DesertStrike",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 1
+},
+{
+"name": "Doom",
+"internalName": "Doom",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 1
+},
+{
+"name": "FlappyBird",
+"internalName": "FlappyBird",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 8
+},
+{
+"name": "Game2048",
+"internalName": "Game2048",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 1
+},
+{
+"name": "JackieChan",
+"internalName": "JackieChan",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 4
+},
+{
+"name": "LittleMermaid",
+"internalName": "LittleMermaid",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 1
+},
+{
+"name": "MedalOfHonor",
+"internalName": "MedalOfHonor",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 1
+},
+{
+"name": "MetalSlugAdvance",
+"internalName": "MetalSlugAdvance",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 7
+},
+{
+"name": "MinishCap",
+"internalName": "MinishCap",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 1
+},
+{
+"name": "OnePiece",
+"internalName": "OnePiece",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 16
+},
+{
+"name": "Pokemon",
+"internalName": "Pokemon",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 1
+},
+{
+"name": "PrinceOfPersia",
+"internalName": "PrinceOfPersia",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 10
+},
+{
+"name": "SeriousSam",
+"internalName": "SeriousSam",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 4
+},
+{
+"name": "SuperMario",
+"internalName": "SuperMario",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 14
+},
+{
+"name": "TekkenAdvance",
+"internalName": "TekkenAdvance",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 7
+},
+{
+"name": "TombRaider",
+"internalName": "TombRaider",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 1
+},
+{
+"name": "Zelda",
+"internalName": "Zelda",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 8
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/repo.json",
+"name": "FLUMMOX Repo",
+"plugin_count": 2,
+"plugins": [
+{
+"name": "BingeCloud",
+"internalName": "BingeCloud",
+"language": "en",
+"tvTypes": [
+"Movies",
+"TV Series",
+"Anime"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 218
+},
+{
+"name": "Otakutsu",
+"internalName": "Otakutsu",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": null,
+"status": 1,
+"version": 4
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
+"name": "Desi Extensions",
+"plugin_count": 34,
+"plugins": [
+{
+"name": "18+",
+"internalName": "18+",
+"language": "hi",
+"tvTypes": [
+"NSFW"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 2
+},
+{
+"name": "4khdHub",
+"internalName": "4khdHub",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 4
+},
+{
+"name": "AnimeDubHindi",
+"internalName": "AnimeDubHindi",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 5
+},
+{
+"name": "AnimeGG",
+"internalName": "AnimeGG",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 3
+},
+{
+"name": "AnimePlay",
+"internalName": "AnimePlay",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 3
+},
+{
+"name": "AnimeSky",
+"internalName": "AnimeSky",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 2
+},
+{
+"name": "AnimeVilla",
+"internalName": "AnimeVilla",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 4
+},
+{
+"name": "AniStream",
+"internalName": "AniStream",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 1
+},
+{
+"name": "Anizone",
+"internalName": "Anizone",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 4
+},
+{
+"name": "AryaVidya",
+"internalName": "AryaVidya",
+"language": "en",
+"tvTypes": [
+"Others"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 16
+},
+{
+"name": "Cinedoz",
+"internalName": "Cinedoz",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 2
+},
+{
+"name": "FloxAnimeIndia",
+"internalName": "FloxAnimeIndia",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"OVA"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 2
+},
+{
+"name": "Hdhub4u",
+"internalName": "Hdhub4u",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 4
+},
+{
+"name": "Joya9",
+"internalName": "Joya9",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 3
+},
+{
+"name": "JustAnime",
+"internalName": "JustAnime",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 1
+},
+{
+"name": "KmMovies",
+"internalName": "KmMovies",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 5
+},
+{
+"name": "MkvBase",
+"internalName": "MkvBase",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 1
+},
+{
+"name": "MovieBox",
+"internalName": "MovieBox",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 14
+},
+{
+"name": "Movies4u",
+"internalName": "Movies4u",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 1
+},
+{
+"name": "MoviesDrive",
+"internalName": "MoviesDrive",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 19
+},
+{
+"name": "MoviesHunt",
+"internalName": "MoviesHunt",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 4
+},
+{
+"name": "NetMovie",
+"internalName": "NetMovie",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 1
+},
+{
+"name": "OttSource",
+"internalName": "OttSource",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 9
+},
+{
+"name": "ReelFren",
+"internalName": "ReelFren",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 5
+},
+{
+"name": "SDmovies",
+"internalName": "SDmovies",
+"language": "hi",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"AsianDrama",
+"Anime",
+"Torrent"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 4
+},
+{
+"name": "StreamHubOne",
+"internalName": "StreamHubOne",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 92
+},
+{
+"name": "TamilBlaster",
+"internalName": "TamilBlaster",
+"language": "ta",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 2
+},
+{
+"name": "TamilToon",
+"internalName": "TamilToon",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 9
+},
+{
+"name": "The Movie Flix",
+"internalName": "The Movie Flix",
+"language": "hi",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 30
+},
+{
+"name": "ToonPlay",
+"internalName": "ToonPlay",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 1
+},
+{
+"name": "vegamovies",
+"internalName": "vegamovies",
+"language": "hi",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 21
+},
+{
+"name": "WatchDrama",
+"internalName": "WatchDrama",
+"language": "en",
+"tvTypes": [
+"TvSeries",
+"Anime",
+"Movie"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 1
+},
+{
+"name": "ZeeFliz",
+"internalName": "ZeeFliz",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 2
+},
+{
+"name": "ZeeFliz4k",
+"internalName": "ZeeFliz4k",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/Faisal0786/Desi",
+"status": 1,
+"version": 2
+}
+]
+},
+{
+"repo_json": "https://cs.eclipsia.dpdns.org/repo.json",
+"name": "Eclipsia",
+"plugin_count": 5,
+"plugins": [
+{
+"name": "Eclipsia",
+"internalName": "Eclipsia",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
+"status": 1,
+"version": 23
+},
+{
+"name": "EclipsiaAnime",
+"internalName": "EclipsiaAnime",
+"language": "en",
+"tvTypes": [
+"Anime",
+"AnimeMovie",
+"OVA"
+],
+"repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
+"status": 1,
+"version": 14
+},
+{
+"name": "EclipsiaBDIX",
+"internalName": "EclipsiaBDIX",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
+"status": 1,
+"version": 11
+},
+{
+"name": "LiveSports",
+"internalName": "LiveSports",
+"language": "en",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
+"status": 1,
+"version": 11
+},
+{
+"name": "NetMirror",
+"internalName": "NetMirror",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
+"status": 1,
+"version": 11
+}
+]
+},
+{
+"repo_json": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json",
+"name": "aslafy-z CloudStream plugins - Stable",
+"plugin_count": 8,
+"plugins": [
+{
+"name": "ARTE",
+"internalName": "ARTE",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+"status": 3,
+"version": 46
+},
+{
+"name": "FranceTV",
+"internalName": "FranceTV",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+"status": 3,
+"version": 47
+},
+{
+"name": "M6Plus",
+"internalName": "M6Plus",
+"language": "fr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+"status": 3,
+"version": 85
+},
+{
+"name": "Novo19",
+"internalName": "Novo19",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+"status": 3,
+"version": 50
+},
+{
+"name": "RMCPlus",
+"internalName": "RMCPlus",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+"status": 3,
+"version": 85
+},
+{
+"name": "T18",
+"internalName": "T18",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+"status": 3,
+"version": 55
+},
+{
+"name": "TF1Plus",
+"internalName": "TF1Plus",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+"status": 3,
+"version": 85
+},
+{
+"name": "TV5MONDEPlus",
+"internalName": "TV5MONDEPlus",
+"language": "fr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+"status": 3,
+"version": 49
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/repo.json",
+"name": "SM-ARB",
+"plugin_count": 7,
+"plugins": [
+{
+"name": "Arabdrama",
+"internalName": "Arabdrama",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/sagemoon1996/cloudstream-repo",
+"status": 1,
+"version": 1
+},
+{
+"name": "Aradrama",
+"internalName": "Aradrama",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/sagemoon1996/cloudstream-repo",
+"status": 1,
+"version": 1
+},
+{
+"name": "AsiaShow",
+"internalName": "AsiaShow",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/sagemoon1996/cloudstream-repo",
+"status": 1,
+"version": 2
+},
+{
+"name": "FiveTV",
+"internalName": "FiveTV",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/sagemoon1996/cloudstream-repo",
+"status": 1,
+"version": 1
+},
+{
+"name": "HayyaShoot",
+"internalName": "HayyaShoot",
+"language": "ar",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/sagemoon1996/cloudstream-repo",
+"status": 1,
+"version": 2
+},
+{
+"name": "OurDrama",
+"internalName": "OurDrama",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/sagemoon1996/cloudstream-repo",
+"status": 1,
+"version": 1
+},
+{
+"name": "Takkiadrama",
+"internalName": "Takkiadrama",
+"language": "ar",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/sagemoon1996/cloudstream-repo",
+"status": 1,
+"version": 1
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/dipender98/Indflix/main/repo.json",
+"name": "Indflix",
+"plugin_count": 3,
+"plugins": [
+{
+"name": "IndStream",
+"internalName": "IndStream",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Live"
+],
+"repositoryUrl": "https://github.com/dipender98/Indflix",
+"status": 1,
+"version": 132
+},
+{
+"name": "Multimovies",
+"internalName": "Multimovies",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/dipender98/Indflix",
+"status": 1,
+"version": 52
+},
+{
+"name": "Vegamovies",
+"internalName": "Vegamovies",
+"language": "hi",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/dipender98/Indflix",
+"status": 1,
+"version": 13
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+"name": "BigBullApp",
+"plugin_count": 136,
+"plugins": [
+{
+"name": "ATV",
+"internalName": "ATV",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 7
+},
+{
+"name": "AniArsiv",
+"internalName": "AniArsiv",
+"language": "tr",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 10
+},
+{
+"name": "AnimeTR",
+"internalName": "AnimeTR",
+"language": "tr",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 8
+},
+{
+"name": "AnimeciX",
+"internalName": "AnimeciX",
+"language": "tr",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 9
+},
+{
+"name": "Animeler",
+"internalName": "Animeler",
+"language": "tr",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 16
+},
+{
+"name": "Anizm",
+"internalName": "Anizm",
+"language": "tr",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 14
+},
+{
+"name": "AsyaAnimeleri",
+"internalName": "AsyaAnimeleri",
+"language": "tr",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 20
+},
+{
+"name": "AsyaDizi",
+"internalName": "AsyaDizi",
+"language": "tr",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 13
+},
+{
+"name": "AsyaFanatikleri",
+"internalName": "AsyaFanatikleri",
+"language": "tr",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 12
+},
+{
+"name": "AsyaFilmIzle",
+"internalName": "AsyaFilmIzle",
+"language": "tr",
+"tvTypes": [
+"AsianDrama",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "AsyaMax",
+"internalName": "AsyaMax",
+"language": "tr",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 6
+},
+{
+"name": "AsyaWatch",
+"internalName": "AsyaWatch",
+"language": "tr",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 17
+},
+{
+"name": "Asyadizileriizle",
+"internalName": "Asyadizileriizle",
+"language": "tr",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 16
+},
+{
+"name": "BelgeselX",
+"internalName": "BelgeselX",
+"language": "tr",
+"tvTypes": [
+"Documentary"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 14
+},
+{
+"name": "BiCaps",
+"internalName": "BiCaps",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 6
+},
+{
+"name": "BigBullPremium",
+"internalName": "BigBullPremium",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 2
+},
+{
+"name": "BirAsyaDizi",
+"internalName": "BirAsyaDizi",
+"language": "tr",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 15
+},
+{
+"name": "BuzFilmizle3",
+"internalName": "BuzFilmizle3",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "CanliDizi",
+"internalName": "CanliDizi",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 11
+},
+{
+"name": "CanliTV",
+"internalName": "CanliTV",
+"language": "tr",
+"tvTypes": [
+"Live"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 24
+},
+{
+"name": "CizgiSite",
+"internalName": "CizgiSite",
+"language": "tr",
+"tvTypes": [
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 14
+},
+{
+"name": "CizgiVeDizi",
+"internalName": "CizgiVeDizi",
+"language": "tr",
+"tvTypes": [
+"Cartoon",
+"Anime"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 10
+},
+{
+"name": "DDiziBox",
+"internalName": "DDiziBox",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "DDizimag",
+"internalName": "DDizimag",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 10
+},
+{
+"name": "DMAX",
+"internalName": "DMAX",
+"language": "tr",
+"tvTypes": [
+"Documentary",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 13
+},
+{
+"name": "Ddizi",
+"internalName": "Ddizi",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 13
+},
+{
+"name": "DiziAbi",
+"internalName": "DiziAbi",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 11
+},
+{
+"name": "DiziBak",
+"internalName": "DiziBak",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 2
+},
+{
+"name": "DiziBal",
+"internalName": "DiziBal",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 11
+},
+{
+"name": "DiziBol",
+"internalName": "DiziBol",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 7
+},
+{
+"name": "DiziCaN",
+"internalName": "DiziCaN",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 19
+},
+{
+"name": "DiziCehennemi",
+"internalName": "DiziCehennemi",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie",
+"Anime"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 7
+},
+{
+"name": "DiziDad",
+"internalName": "DiziDad",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 7
+},
+{
+"name": "DiziFilmIzle",
+"internalName": "DiziFilmIzle",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 10
+},
+{
+"name": "DiziLife",
+"internalName": "DiziLife",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 23
+},
+{
+"name": "DiziMom",
+"internalName": "DiziMom",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 14
+},
+{
+"name": "DiziPal",
+"internalName": "DiziPal",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 26
+},
+{
+"name": "DiziPod",
+"internalName": "DiziPod",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 15
+},
+{
+"name": "DiziRoll",
+"internalName": "DiziRoll",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "DiziSol",
+"internalName": "DiziSol",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 4
+},
+{
+"name": "DiziWatch",
+"internalName": "DiziWatch",
+"language": "tr",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 4
+},
+{
+"name": "DiziYou",
+"internalName": "DiziYou",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 15
+},
+{
+"name": "Diziasia",
+"internalName": "Diziasia",
+"language": "tr",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 15
+},
+{
+"name": "Dizibaba",
+"internalName": "Dizibaba",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 12
+},
+{
+"name": "Dizibox",
+"internalName": "Dizibox",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 19
+},
+{
+"name": "DiziboxIzle",
+"internalName": "DiziboxIzle",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 17
+},
+{
+"name": "Dizifon",
+"internalName": "Dizifon",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 17
+},
+{
+"name": "Dizigecesi",
+"internalName": "Dizigecesi",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 20
+},
+{
+"name": "Dizigom",
+"internalName": "Dizigom",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 11
+},
+{
+"name": "Diziizle",
+"internalName": "Diziizle",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 10
+},
+{
+"name": "Dizikorea3",
+"internalName": "Dizikorea3",
+"language": "tr",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 17
+},
+{
+"name": "Dizilab",
+"internalName": "Dizilab",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 11
+},
+{
+"name": "Dizilla",
+"internalName": "Dizilla",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 20
+},
+{
+"name": "Dizimanya",
+"internalName": "Dizimanya",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 8
+},
+{
+"name": "Dizirella",
+"internalName": "Dizirella",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 11
+},
+{
+"name": "DramaDizilerim",
+"internalName": "DramaDizilerim",
+"language": "tr",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 16
+},
+{
+"name": "DramaDunyam",
+"internalName": "DramaDunyam",
+"language": "tr",
+"tvTypes": [
+"AsianDrama",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "FilmBurada",
+"internalName": "FilmBurada",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "FilmDozu",
+"internalName": "FilmDozu",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 9
+},
+{
+"name": "FilmEkseni",
+"internalName": "FilmEkseni",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 10
+},
+{
+"name": "FilmKovasi",
+"internalName": "FilmKovasi",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 13
+},
+{
+"name": "FilmMakinesi",
+"internalName": "FilmMakinesi",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 10
+},
+{
+"name": "FilmModu",
+"internalName": "FilmModu",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 14
+},
+{
+"name": "FilmciBaba",
+"internalName": "FilmciBaba",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 4
+},
+{
+"name": "Filmgecesi",
+"internalName": "Filmgecesi",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 8
+},
+{
+"name": "FilmiFullizle",
+"internalName": "FilmiFullizle",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "Filmizle",
+"internalName": "Filmizle",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 4
+},
+{
+"name": "FilmizleHell",
+"internalName": "FilmizleHell",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 6
+},
+{
+"name": "Filmizyon",
+"internalName": "Filmizyon",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 10
+},
+{
+"name": "Filmmirasim",
+"internalName": "Filmmirasim",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 4
+},
+{
+"name": "FullHDFilm",
+"internalName": "FullHDFilm",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 12
+},
+{
+"name": "FullHDFilmizlesene",
+"internalName": "FullHDFilmizlesene",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 14
+},
+{
+"name": "HDFilmCehennemi",
+"internalName": "HDFilmCehennemi",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 24
+},
+{
+"name": "HDFilmCehennemi2",
+"internalName": "HDFilmCehennemi2",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 8
+},
+{
+"name": "HDFilmDelisi",
+"internalName": "HDFilmDelisi",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 12
+},
+{
+"name": "HDFilmDiziIzle",
+"internalName": "HDFilmDiziIzle",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 16
+},
+{
+"name": "HDFilmizle",
+"internalName": "HDFilmizle",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 11
+},
+{
+"name": "HDFilmizleBest",
+"internalName": "HDFilmizleBest",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 12
+},
+{
+"name": "Hdkore",
+"internalName": "Hdkore",
+"language": "tr",
+"tvTypes": [
+"AsianDrama",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "InatTV",
+"internalName": "InatTV",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 15
+},
+{
+"name": "Izle7",
+"internalName": "Izle7",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 6
+},
+{
+"name": "IzleFilm",
+"internalName": "IzleFilm",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 10
+},
+{
+"name": "JetFilmizle",
+"internalName": "JetFilmizle",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 14
+},
+{
+"name": "KanalD",
+"internalName": "KanalD",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 11
+},
+{
+"name": "KoreanTurk",
+"internalName": "KoreanTurk",
+"language": "tr",
+"tvTypes": [
+"AsianDrama"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 13
+},
+{
+"name": "KralFilmizle",
+"internalName": "KralFilmizle",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 4
+},
+{
+"name": "Kultfilmler",
+"internalName": "Kultfilmler",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 11
+},
+{
+"name": "LiderFilm",
+"internalName": "LiderFilm",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "LoveFilm",
+"internalName": "LoveFilm",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 10
+},
+{
+"name": "MiniDiziIzle",
+"internalName": "MiniDiziIzle",
+"language": "tr",
+"tvTypes": [
+"AsianDrama",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 3
+},
+{
+"name": "MinikaCocuk",
+"internalName": "MinikaCocuk",
+"language": "tr",
+"tvTypes": [
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 12
+},
+{
+"name": "MinikaGO",
+"internalName": "MinikaGO",
+"language": "tr",
+"tvTypes": [
+"Cartoon"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 13
+},
+{
+"name": "NetFilmizle",
+"internalName": "NetFilmizle",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 10
+},
+{
+"name": "NowTV",
+"internalName": "NowTV",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "Onepacetr",
+"internalName": "Onepacetr",
+"language": "tr",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 11
+},
+{
+"name": "OnlineDizi",
+"internalName": "OnlineDizi",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 11
+},
+{
+"name": "OnlineFilmizle",
+"internalName": "OnlineFilmizle",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 4
+},
+{
+"name": "P720pizle",
+"internalName": "P720pizle",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 7
+},
+{
+"name": "PuhuTV",
+"internalName": "PuhuTV",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 8
+},
+{
+"name": "Rectv",
+"internalName": "Rectv",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 10
+},
+{
+"name": "RoketDizi",
+"internalName": "RoketDizi",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 8
+},
+{
+"name": "SeiCode",
+"internalName": "SeiCode",
+"language": "tr",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "SelcukFlix",
+"internalName": "SelcukFlix",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 16
+},
+{
+"name": "SetFilmIzle",
+"internalName": "SetFilmIzle",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 14
+},
+{
+"name": "Sezonlukdizi",
+"internalName": "Sezonlukdizi",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 16
+},
+{
+"name": "Shortizle",
+"internalName": "Shortizle",
+"language": "tr",
+"tvTypes": [
+"AsianDrama",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 4
+},
+{
+"name": "ShowTV",
+"internalName": "ShowTV",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 9
+},
+{
+"name": "SinemaCX",
+"internalName": "SinemaCX",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 8
+},
+{
+"name": "SinemaIzle",
+"internalName": "SinemaIzle",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 4
+},
+{
+"name": "Sinemakolik",
+"internalName": "Sinemakolik",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 9
+},
+{
+"name": "Sinemetrik",
+"internalName": "Sinemetrik",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 8
+},
+{
+"name": "Sinezy",
+"internalName": "Sinezy",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 11
+},
+{
+"name": "SonAnime",
+"internalName": "SonAnime",
+"language": "tr",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 11
+},
+{
+"name": "StarTV",
+"internalName": "StarTV",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 12
+},
+{
+"name": "StreamImdb",
+"internalName": "StreamImdb",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "TLCtr",
+"internalName": "TLCtr",
+"language": "tr",
+"tvTypes": [
+"Documentary",
+"TvSeries",
+"Live"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 15
+},
+{
+"name": "TRT1",
+"internalName": "TRT1",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 6
+},
+{
+"name": "TV2",
+"internalName": "TV2",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 7
+},
+{
+"name": "TV8",
+"internalName": "TV8",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 15
+},
+{
+"name": "Toruko",
+"internalName": "Toruko",
+"language": "tr",
+"tvTypes": [
+"Anime"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 6
+},
+{
+"name": "TrDiziIzle",
+"internalName": "TrDiziIzle",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 8
+},
+{
+"name": "TurkAnimeTV",
+"internalName": "TurkAnimeTV",
+"language": "tr",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "TurkceCizgiFilmArsivi",
+"internalName": "TurkceCizgiFilmArsivi",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "TurkceDizi",
+"internalName": "TurkceDizi",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 18
+},
+{
+"name": "TvDiziler",
+"internalName": "TvDiziler",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "UltraFilmizle",
+"internalName": "UltraFilmizle",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 14
+},
+{
+"name": "VenusFilmizle",
+"internalName": "VenusFilmizle",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "WebFilmizle",
+"internalName": "WebFilmizle",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "WebdramaTurkey2",
+"internalName": "WebdramaTurkey2",
+"language": "tr",
+"tvTypes": [
+"AsianDrama",
+"Anime"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 14
+},
+{
+"name": "Weboo",
+"internalName": "Weboo",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 8
+},
+{
+"name": "WebteIzle",
+"internalName": "WebteIzle",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 12
+},
+{
+"name": "Yabancidizi",
+"internalName": "Yabancidizi",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 19
+},
+{
+"name": "YerliDiziler",
+"internalName": "YerliDiziler",
+"language": "tr",
+"tvTypes": [
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 8
+},
+{
+"name": "YesilCamTv",
+"internalName": "YesilCamTv",
+"language": "tr",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 10
+},
+{
+"name": "YouTubeDiziFilm",
+"internalName": "YouTubeDiziFilm",
+"language": "tr",
+"tvTypes": [
+"TvSeries",
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+},
+{
+"name": "ZipFilmizle",
+"internalName": "ZipFilmizle",
+"language": "tr",
+"tvTypes": [
+"Movie"
+],
+"repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+"status": 1,
+"version": 5
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/Mamun015/mamun015-cloudstream-bdix/master/repo.json",
+"name": "\ud83c\udde7\ud83c\udde9 Mamun015 BDIX Repository",
+"plugin_count": 6,
+"plugins": [
+{
+"name": "AnirexTo",
+"internalName": "AnirexTo",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"OVA",
+"ONA",
+"Special",
+"Others"
+],
+"repositoryUrl": "https://github.com/Mamun015/mamun015-cloudstream-bdix",
+"status": 1,
+"version": 5
+},
+{
+"name": "BdixCircleftp",
+"internalName": "BdixCircleftp",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"Documentary",
+"Others"
+],
+"repositoryUrl": "https://github.com/Mamun015/mamun015-cloudstream-bdix",
+"status": 1,
+"version": 2
+},
+{
+"name": "BdixDflix",
+"internalName": "BdixDflix",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"AsianDrama",
+"Cartoon",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/Mamun015/mamun015-cloudstream-bdix",
+"status": 1,
+"version": 1
+},
+{
+"name": "BdixDhakaFlix",
+"internalName": "BdixDhakaFlix",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"Cartoon",
+"AsianDrama",
+"Documentary",
+"Others"
+],
+"repositoryUrl": "https://github.com/Mamun015/mamun015-cloudstream-bdix",
+"status": 1,
+"version": 6
+},
+{
+"name": "BdixICCFtp",
+"internalName": "BdixICCFtp",
+"language": "bn",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"Documentary",
+"Others"
+],
+"repositoryUrl": "https://github.com/Mamun015/mamun015-cloudstream-bdix",
+"status": 1,
+"version": 2
+},
+{
+"name": "Movienestbd",
+"internalName": "Movienestbd",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"AnimeMovie",
+"Cartoon",
+"AsianDrama",
+"Documentary",
+"Others"
+],
+"repositoryUrl": "https://github.com/Mamun015/mamun015-cloudstream-bdix",
+"status": 1,
+"version": 3
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json",
+"name": "PlavioHD",
+"plugin_count": 46,
+"plugins": [
+{
+"name": "4KHDHub",
+"internalName": "4KHDHub",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "AniKage",
+"internalName": "AniKage",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "AniZone",
+"internalName": "AniZone",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "Castle",
+"internalName": "Castle",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "CineCalidad",
+"internalName": "CineCalidad",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 1
+},
+{
+"name": "Cinejoy",
+"internalName": "Cinejoy",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "Cinezo",
+"internalName": "Cinezo",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "Dexter",
+"internalName": "Dexter",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 1
+},
+{
+"name": "Dulo",
+"internalName": "Dulo",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "Einthusan",
+"internalName": "Einthusan",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 1
+},
+{
+"name": "HackStore",
+"internalName": "HackStore",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "HDHub4u",
+"internalName": "HDHub4u",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "HDMovie4",
+"internalName": "HDMovie4",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "KissKH",
+"internalName": "KissKH",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "KmMovies",
+"internalName": "KmMovies",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "LaMovie",
+"internalName": "LaMovie",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 1
+},
+{
+"name": "MalluMV",
+"internalName": "MalluMV",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "Mapple",
+"internalName": "Mapple",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "MaxVOD",
+"internalName": "MaxVOD",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "MovieBox",
+"internalName": "MovieBox",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "MovieLinkBD",
+"internalName": "MovieLinkBD",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "Movies4u",
+"internalName": "Movies4u",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 1
+},
+{
+"name": "MoviesBazar",
+"internalName": "MoviesBazar",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "MoviesDrive",
+"internalName": "MoviesDrive",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 1
+},
+{
+"name": "MoviesHunt",
+"internalName": "MoviesHunt",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 1
+},
+{
+"name": "MoviesMod",
+"internalName": "MoviesMod",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 1
+},
+{
+"name": "Movy",
+"internalName": "Movy",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "MultiMovies",
+"internalName": "MultiMovies",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 1
+},
+{
+"name": "NetMirror",
+"internalName": "NetMirror",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "Nxsha",
+"internalName": "Nxsha",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "Obejrzyj",
+"internalName": "Obejrzyj",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "OndaSpanish",
+"internalName": "OndaSpanish",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 1
+},
+{
+"name": "PremiumSmart",
+"internalName": "PremiumSmart",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "SoraStream",
+"internalName": "SoraStream",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "SpaceDom",
+"internalName": "SpaceDom",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "TamilBlasters",
+"internalName": "TamilBlasters",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 1
+},
+{
+"name": "ToonWorld4All",
+"internalName": "ToonWorld4All",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "UHDMovies",
+"internalName": "UHDMovies",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "VAplayer",
+"internalName": "VAplayer",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 1
+},
+{
+"name": "VegaMovies",
+"internalName": "VegaMovies",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "VidBolt",
+"internalName": "VidBolt",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "VidFast",
+"internalName": "VidFast",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "Vidlink",
+"internalName": "Vidlink",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "VidNest",
+"internalName": "VidNest",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "Vidrock",
+"internalName": "Vidrock",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+},
+{
+"name": "Way2Movies",
+"internalName": "Way2Movies",
+"language": "en",
+"tvTypes": [
+"Movie",
+"TvSeries"
+],
+"repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+"status": 1,
+"version": 2
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/sealinwater/north/builds/repo.json",
+"name": "North (Account API Key Required)",
+"plugin_count": 1,
+"plugins": [
+{
+"name": "North",
+"internalName": "North",
+"language": "da",
+"tvTypes": [
+"Movie",
+"TvSeries",
+"Anime",
+"Documentary"
+],
+"repositoryUrl": "https://github.com/sealinwater/north",
+"status": 1,
+"version": 54
+}
+]
+},
+{
+"repo_json": "https://raw.githubusercontent.com/animesfhd/cloudstream-extensions/main/builds/repo.json",
+"name": "AnimesFHD",
+"plugin_count": 1,
+"plugins": [
+{
+"name": "AnimesFHD",
+"internalName": "AnimesFHD",
+"language": "pt-br",
+"tvTypes": [
+"Anime",
+"AnimeMovie"
+],
+"repositoryUrl": "https://github.com/animesfhd/cloudstream-extensions",
+"status": 1,
+"version": 2
+}
+]
+}
+]
