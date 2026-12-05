@@ -2,6 +2,11 @@
 
 Updated: 2026-12-04. Working directly on `Limitless-nexus` (base a49099a) per the Dec 4 directive. Old branch `ccr-aac41f4a-18xij8` is read-only reference. **Internet Archive: REJECTED / EXCLUDED (unstable user-upload retention) — not ported, not counted.** Master/Provider Lab untouched.
 
+## Standing rule: numbering/title audit (owner request 2026-12-05)
+For every provider, before enabling, compare the source's episode numbering and titles against the TMDB episode list Nuvio searches with, and record any quirks in `PROVIDER_NOTES.md`: absolute vs per-season numbering, season*100+episode codes, specials/Season 0, combined or split multi-part episodes, different production vs air order, renamed or alternate titles, differing series editions/years, and sources that merge or split seasons. Match on title AND coordinates; never accept a title-only or number-only hit; add a regression test per quirk found.
+
+- Pluto TV audit: Daria S1 13/13 titles identical to TMDB; Pluto numbers are season*100+episode (101..113). Only S1 exists, later seasons fail closed.
+
 ## Scoreboard
 | Source | State | Notes |
 |---|---|---|
