@@ -35,3 +35,16 @@ Probe environment: sandbox egress is allowlisted (many hosts return no connectio
 | 24 | Vidzee | player.vidzee.wtf `/api/server` | Streamline (AES secret) | API now returns an HTML SPA page, not JSON | REJECTED/STALE: ported protocol no longer valid |
 
 Conclusion: only #1 (Pluto TV) and #2 (Internet Archive) were independent, first-party, non-obfuscated and verifiably extractable from this sandbox; both are implemented. #3 (111477) would add by far the most coverage but is gated by Cloudflare/secret token and was deliberately not bypassed. 15+ candidates were reviewed (24 rows above); the up-to-ten ceiling was NOT reached — two verified providers is the defensible number today.
+
+## Round 2 (2026-12-05) — Nexus-era probes
+| Candidate | Result | Evidence |
+|---|---|---|
+| kimcartoon.com.co | REJECTED | anime catalogue; search ignores Western titles |
+| animetoon.tv | REJECTED | stub page |
+| Kodi repo-plugins (matrix/omega) | MINED | only first-party broadcaster add-ons (aswim = Adult Swim, plutotv, pbskids, crackle); no new open Western-cartoon family beyond Pluto |
+| Xumo Play (valencia-app-mds.xumo.com) | NOT VIABLE | web app is live-channel centred; VOD cartoon catalogue not found; geoId handshake undocumented |
+| Plex free (clients.plex.tv anonymous) | BLOCKED | anonymous endpoint 404; account/token required |
+| Nepu (nepu.io, CloudStream raghav) | BLOCKED | Cloudflare 403; plugin ships its own CF-solver (not used) |
+| movienestbd.best | REJECTED | Simpsons S1–S3 only for the lineup; depends on r.jina.ai proxy + third-party encode workers |
+| allmovieland (Streamline port) | REJECTED (stale) | domain rotated (.one -> .art); site is now a Hindi/Tamil catalogue; protocol no longer matches |
+| movy.sx / api.wecollege.net | BLOCKED | Cloudflare 403 |
