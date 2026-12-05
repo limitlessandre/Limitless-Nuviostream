@@ -18,6 +18,8 @@ Nexus commit log for this effort is appended below as each provider lands.
 
 - `0e359fc` Pluto TV 0.1.1 (manifest 2.3.51). Verified: raw Nexus file SHA-256 == local `ba85b377…`; 11/11 Pluto tests, strict fixture 0 errors, 94/94 standards+diagnostic-safety tests; live Daria S1E1/S1E3 OK, S3E5 NO EPISODE MATCH. Native playback PENDING USER TEST.
 
+- 2026-12-05 round 2: Kodi add-ons mined, Xumo/Plex/Nepu/movienestbd/allmovieland/vaplayer triaged in `candidates.md` — no further accessible, independent, non-token-gated family found from this sandbox (datacenter IP + egress allowlist). Drive rolling doc: 11 CLAUDE ROLLING PROGRESS.
+
 **Resume action:** continue mining Kodi `plugin.video.*`, SkyStream/Hikari plugin lists and Stremio addons returning direct HTTP streams for an unblocked, non-Aoneroom, non-embed-aggregator family; only 1 of the target ≤10 providers exists so far.
 
 ---

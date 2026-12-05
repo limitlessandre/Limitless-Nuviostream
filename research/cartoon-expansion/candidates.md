@@ -48,3 +48,5 @@ Conclusion: only #1 (Pluto TV) and #2 (Internet Archive) were independent, first
 | movienestbd.best | REJECTED | Simpsons S1–S3 only for the lineup; depends on r.jina.ai proxy + third-party encode workers |
 | allmovieland (Streamline port) | REJECTED (stale) | domain rotated (.one -> .art); site is now a Hindi/Tamil catalogue; protocol no longer matches |
 | movy.sx / api.wecollege.net | BLOCKED | Cloudflare 403 |
+| playimdb / vaplayer.ru -> nextgencloudfabric.com (cb-providers `playimdb.js`) | BLOCKED | Embed chain is plain until `streamdata.vaplayer.ru/api.php`, which needs a signed, IP/title-bound `api_token` minted by the embed page; request returned 403 "invalid api token" even in a real browser. Client script is obfuscated (not executed). Token requirement not bypassed |
+| castle (`api.hlowb.com`), movix, redflix.biz (SA7ANI) | NOT PURSUED | castle API root 404 and needs signed requests; movix/redflix catalogues are generic movie/TV mirrors with no verified Western-cartoon coverage |
