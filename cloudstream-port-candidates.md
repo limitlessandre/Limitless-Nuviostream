@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **194**  
-No obvious native overlap: **189**  
+Filtered CloudStream providers: **195**  
+No obvious native overlap: **190**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **5**
 
@@ -131,6 +131,7 @@ Exact/alias overlap: **5**
 - **SonyLIVProvider** (`SonyLIVProvider`) — en; Movie, TvSeries — SonyLIV movies & shows via jio
 - **SoraStream** (`SoraStream`) — en; Movie, TvSeries — The SoraStream source only, powered by the PlavioHD addon.
 - **SpaceDom** (`SpaceDom`) — en; Movie, TvSeries — The SpaceDom source only, powered by the PlavioHD addon.
+- **Stream4Liv** (`Stream4Liv`) — en; Live, Movie — Stream4Liv - Live TV + OTT with landscape cards, portrait OTT Movies, full category picker, Jio STB default, clearkey DASH/HLS
 - **StremioAddon** (`StremioAddon`) — en; TvSeries, Movie, Torrent — [!] Requires Setup  - Allows you to use any Stremio addon by pasting their manifest.json url
 - **StremioX** (`StremioX`) — en; TvSeries, Movie — [!] Requires Setup  - StremioX allows you to use stream addons  - StremioC allows you to use catalog addons
 - **TamilBlasters** (`TamilBlasters`) — en; Movie, TvSeries — The TamilBlasters source only, powered by the PlavioHD addon.

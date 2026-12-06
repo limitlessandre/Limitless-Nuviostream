@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 194,
-  "no_obvious_native_overlap_count": 189,
+  "cloudstream_provider_count": 195,
+  "no_obvious_native_overlap_count": 190,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 5,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -51,7 +51,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 732,
+      "version": 740,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -81,7 +81,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 47,
+      "version": 53,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -111,7 +111,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 35,
+      "version": 37,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -248,7 +248,7 @@
         "TvSeries",
         "Movie"
       ],
-      "version": 19,
+      "version": 25,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -790,7 +790,7 @@
         "Anime",
         "Cartoon"
       ],
-      "version": 25,
+      "version": 27,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -862,7 +862,7 @@
         "Anime",
         "OVA"
       ],
-      "version": 33,
+      "version": 35,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -1077,7 +1077,7 @@
         "Anime",
         "OVA"
       ],
-      "version": 62,
+      "version": 64,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimePahe.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -1405,8 +1405,8 @@
         "AnimeMovie",
         "OVA"
       ],
-      "version": 15,
-      "url": "https://cs.eclipsia.dpdns.org/files/8f9d17b1040e084e/EclipsiaAnime.cs3",
+      "version": 16,
+      "url": "https://cs.eclipsia.dpdns.org/files/4c0ba86c75b12ac9/EclipsiaAnime.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -1569,7 +1569,7 @@
       "tvTypes": [
         "Anime"
       ],
-      "version": 24,
+      "version": 25,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OnePace.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -1940,7 +1940,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 34,
+      "version": 36,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -2055,8 +2055,8 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 24,
-      "url": "https://cs.eclipsia.dpdns.org/files/60cf31760044abd9/Eclipsia.cs3",
+      "version": 25,
+      "url": "https://cs.eclipsia.dpdns.org/files/d506a33a96c68db8/Eclipsia.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -2078,8 +2078,8 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 12,
-      "url": "https://cs.eclipsia.dpdns.org/files/0697ec768bea38eb/EclipsiaBDIX.cs3",
+      "version": 13,
+      "url": "https://cs.eclipsia.dpdns.org/files/962cc07dd2493a28/EclipsiaBDIX.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -2148,7 +2148,7 @@
         "Others",
         "live"
       ],
-      "version": 3,
+      "version": 4,
       "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Replaymatch.cs3",
       "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
       "overlap": {
@@ -2774,6 +2774,29 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.3,
+        "native_matches": []
+      },
+      "priority": "low-priority",
+      "priority_score": 2,
+      "reasons": [
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "Stream4Liv",
+      "name": "Stream4Liv",
+      "description": "Stream4Liv - Live TV + OTT with landscape cards, portrait OTT Movies, full category picker, Jio STB default, clearkey DASH/HLS",
+      "language": "en",
+      "tvTypes": [
+        "Live",
+        "Movie"
+      ],
+      "version": 9,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Stream4Liv-v9.cs3",
+      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.471,
         "native_matches": []
       },
       "priority": "low-priority",
