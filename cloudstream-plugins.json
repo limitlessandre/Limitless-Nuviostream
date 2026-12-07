@@ -705,6 +705,27 @@
     "fileHash": "sha256-c9b73b8516a9689a55bab37782b85ad95b9f91f799dedd74d3340ee961f80d4c"
   },
   {
+    "version": 1,
+    "internalName": "BBLive",
+    "name": "BB Live",
+    "pluginClassName": "com.allforu.BBLivePlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "en",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/BBLive-v1.cs3",
+    "description": "BB Live - Bigg Boss Tamil, Telugu & Malayalam 24x7 live mirrors with landscape cards",
+    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/bblive.png",
+    "fileHash": "sha256-7a1ed156ad486264f2b27b2f475b798b1ab523b5a8aa1aae8831f08cb3efec99",
+    "fileSize": 45663
+  },
+  {
     "version": 9,
     "internalName": "Bilibili",
     "name": "Bilibili",
@@ -1178,30 +1199,30 @@
     "name": "EasyPlayProvider"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/d506a33a96c68db8/Eclipsia.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
     "status": 1,
-    "version": 25,
+    "version": 22,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1136887,
+    "fileSize": 1137680,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://cs.eclipsia.dpdns.org/img/47cdacc9a3f2f869.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d506a33a96c68db8f3f6c6e768c1676df4185e0282917338af411474575b9f10"
+    "fileHash": "sha256-6951aca2350f9d29c19424f96365e6038b0effa029494b1b870c527813fc73b6"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/4c0ba86c75b12ac9/EclipsiaAnime.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
     "status": 1,
-    "version": 16,
+    "version": 14,
     "name": "EclipsiaAnime",
     "internalName": "EclipsiaAnime",
     "authors": [
@@ -1214,16 +1235,18 @@
     "tvTypes": [
       "Anime",
       "AnimeMovie",
-      "OVA"
+      "OVA",
+      "Movie",
+      "TvSeries"
     ],
-    "iconUrl": "https://cs.eclipsia.dpdns.org/img/47cdacc9a3f2f869.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
     "fileHash": "sha256-4c0ba86c75b12ac96f22d9d584b98f0bb7979ae587e481149fec9290829015d4"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/962cc07dd2493a28/EclipsiaBDIX.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
     "status": 1,
-    "version": 13,
+    "version": 10,
     "name": "EclipsiaBDIX",
     "internalName": "EclipsiaBDIX",
     "authors": [
@@ -1237,7 +1260,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://cs.eclipsia.dpdns.org/img/113e041859b58540.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia-bdix.png",
     "apiVersion": 1,
     "fileHash": "sha256-962cc07dd2493a28086baa9577e6eb230d75dd93d261a5f5e1de3314e273edc0"
   },
@@ -1323,14 +1346,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
     "status": 1,
-    "version": 45,
+    "version": 46,
     "name": "FourKHDHub",
     "internalName": "FourKHDHub",
     "authors": [
       "Phisher98"
     ],
     "description": "4K Movies Extension by HDHUB4U",
-    "fileSize": 162014,
+    "fileSize": 163682,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -1339,7 +1362,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d63a62f776350b7ae95ae161b9011ba6a3780592ecf53ac84cf7831f84a6ce54"
+    "fileHash": "sha256-0c0e1e8306b9447a0d5131a3d497d262b00849bc77dec00dce491cbc6e2b7c4a"
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Replaymatch.cs3",
@@ -1742,13 +1765,13 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kickassanime.cs3",
     "status": 1,
-    "version": 29,
+    "version": 30,
     "name": "Kickassanime",
     "internalName": "Kickassanime",
     "authors": [
       "Phisher98,Hexated"
     ],
-    "fileSize": 146682,
+    "fileSize": 147058,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -1758,7 +1781,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/KAA.png",
     "apiVersion": 1,
-    "fileHash": "sha256-a7306f7b78601e68b2cae4412db756f445b78ccc43c82342f1214833e775b0eb"
+    "fileHash": "sha256-5354c8b120213dd7d65adb803a5f8c8341cd9255942f21e8d4e9f5284ec52918"
   },
   {
     "version": 10,
@@ -1930,24 +1953,24 @@
     "fileSize": 4475388
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/5e3edf358b2ceb5a/LiveSports.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
     "status": 1,
-    "version": 12,
+    "version": 9,
     "name": "LiveSports",
     "internalName": "LiveSports",
     "authors": [
       "Eclipsia"
     ],
     "description": "Live Sports Events",
-    "fileSize": 2946463,
+    "fileSize": 2946433,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://cs.eclipsia.dpdns.org/img/1af19da1f4cde7ed.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5e3edf358b2ceb5adc5fbc75a30356f99f2b93f8f800d157652d2112cdc459a1"
+    "fileHash": "sha256-11a1397f1a46258a7cde1799cb01e9e743e7ec04f5fddb38dde120e1bcff3fcd"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LIVETVProvider.cs3",
@@ -2308,7 +2331,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
     "status": 1,
-    "version": 36,
+    "version": 37,
     "name": "Moviesmod",
     "internalName": "Moviesmod",
     "authors": [
@@ -2316,7 +2339,7 @@
       "Phisher98"
     ],
     "description": "Includes TopMovies",
-    "fileSize": 164490,
+    "fileSize": 166281,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -2327,7 +2350,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Moviesmod.png",
     "apiVersion": 1,
-    "fileHash": "sha256-605938872bfff6d3e012bd12596e9dc365e4a0ce4675f3c8687b8ced1d346464"
+    "fileHash": "sha256-953706be16dc7f5f6adff4354af0962e529252ed7ae3349c751ca2f53b8dabb7"
   },
   {
     "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/MoviPK.cs3",
@@ -2440,25 +2463,25 @@
     "fileHash": "sha256-629651e0f80fa1f6c9a5bcf45ed94c7440db12e15508ca30060e6c0879dcc970"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/424351f2d7c40c77/NetMirror.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
     "status": 1,
-    "version": 12,
+    "version": 10,
     "name": "NetMirror",
     "internalName": "NetMirror",
     "authors": [
       "Eclipsia"
     ],
     "description": "Netflix, Prime Video, Disney+ & more",
-    "fileSize": 791763,
+    "fileSize": 790261,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://cs.eclipsia.dpdns.org/img/66620f82ee5045fb.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/soryn.png",
     "apiVersion": 1,
-    "fileHash": "sha256-424351f2d7c40c77c8a6b515a95725b0f9ac7bff570680c067625e8e1a366cf3"
+    "fileHash": "sha256-78e2349874081d5b7da2621bfd046ed8de05b78c2f42f3d148d6cf7bc836263e"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija.cs3",
@@ -3071,14 +3094,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
     "status": 1,
-    "version": 25,
+    "version": 26,
     "name": "ShowBox",
     "internalName": "ShowBox",
     "authors": [
       "Phisher98"
     ],
     "description": "ShowBox (Retrieve the cookie using Login with Google to properly utilize ShowBox.",
-    "fileSize": 252032,
+    "fileSize": 254431,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -3089,7 +3112,7 @@
     ],
     "iconUrl": "https://miro.medium.com/v2/1*DyU8bmnyyEiJbFROEXO2VA.png",
     "apiVersion": 1,
-    "fileHash": "sha256-7a8d23361601fb36d98af1f5d59e40892d75e402034a87ddaaa672c580c93e52"
+    "fileHash": "sha256-1df104516b17edd6dd62d688c667cecb4ebeb38129b2cf5474c87649a8947bcb"
   },
   {
     "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/SimklProvider.cs3",
@@ -3285,7 +3308,7 @@
     "fileHash": "sha256-ea36bb395ca4a9ca1dbe577cc00c1f178f5f6e31d642b39b883fc749c8bdfc56"
   },
   {
-    "version": 9,
+    "version": 10,
     "internalName": "Stream4Liv",
     "name": "Stream4Liv",
     "pluginClassName": "com.allforu.Stream4LivPlugin",
@@ -3300,11 +3323,11 @@
       "Movie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Stream4Liv-v9.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Stream4Liv-v10.cs3",
     "description": "Stream4Liv - Live TV + OTT with landscape cards, portrait OTT Movies, full category picker, Jio STB default, clearkey DASH/HLS",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/stream4liv.png",
-    "fileHash": "sha256-2e99e987501e3479da659e79851f9022d736dac86aa96a9e98891fc110fbdc14",
-    "fileSize": 94753
+    "fileHash": "sha256-0f966c9a7071ee81daf997777e11305c4956ea44d14b418e5c4e874d7dd549f5",
+    "fileSize": 96223
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Streamed.cs3",
@@ -3329,7 +3352,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 740,
+    "version": 741,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -3337,7 +3360,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2467771,
+    "fileSize": 2485045,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -3350,7 +3373,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-da8e356855a70906bc98c5d2b0b52307fb2abb4ee7ccc44efb47753a0cc7bb71"
+    "fileHash": "sha256-b329b5ba730c137b1894b0156520ac6a4d8776eea3ccd2e1422a6ccb4d0cc47b"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
@@ -3692,14 +3715,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
     "status": 1,
-    "version": 49,
+    "version": 50,
     "name": "UHDmoviesProvider",
     "internalName": "UHDmoviesProvider",
     "authors": [
       "Phisher98"
     ],
     "description": "Indian Multi-language 4K Provider",
-    "fileSize": 149780,
+    "fileSize": 151477,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -3708,7 +3731,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/UHDmoviesProvider/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-a97f6674317fe4256bbf26bb7a90dddb3dd18c03b3e7973b5596add09d6354a8"
+    "fileHash": "sha256-01bdd71d4c1504f9c83a140d206d85786e701bef6d51cc6649055c98b8421be5"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",

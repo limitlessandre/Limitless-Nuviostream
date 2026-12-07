@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **195**  
-No obvious native overlap: **190**  
+Filtered CloudStream providers: **196**  
+No obvious native overlap: **191**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **5**
 
@@ -28,6 +28,7 @@ Exact/alias overlap: **5**
 - **SimklProvider** (`SimklProvider`) — en; AnimeMovie, Anime, OVA, TvSeries, Movie, Documentary, Cartoon — No Streaming. This is just to open the info page of a show from the simkl library
 - **AnirexTo** (`AnirexTo`) — en; Movie, TvSeries, Anime, AnimeMovie, OVA, ONA, Special, Others — Anime from anirex.to with sub/dub support. Works on any network.
 - **Chikianimation** (`Chikianimation`) — zh; Movie, Anime — Chikianimation - Donghua (Chinese anime) in multiple subtitles
+- **EclipsiaAnime** (`EclipsiaAnime`) — en; Anime, AnimeMovie, OVA, Movie, TvSeries — AniList & Kitsu Catalog with Anime Providers
 - **JPFilms** (`JPFilms`) — en; AsianDrama — Watch online The Yagyu Code: Secret Scrolls on Japanese Classic Movies and TVSeries (https://jp-films.com) with English Subtitle.
 - **Kdesa** (`Kdesa`) — en; Movie, TvSeries, Anime — KDesa - Movies, TV Shows & Anime Multi-source,Multi-audio in hindi,english etc
 - **MovieBox** (`MovieBox`) — en; Movie, TvSeries — MovieBox - Movies, Series & Anime in Tamil, English, Hindi, Telugu, Malayalam & more
@@ -68,7 +69,6 @@ Exact/alias overlap: **5**
 - **BingeCloud** (`BingeCloud`) — en; Movies, TV Series, Anime — TV Series, Movies, Anime
 - **Comix** (`Comix`) — en; Anime, Others — Comix - Read manhwa, manhua & manga online (premium in-app reader)
 - **Donghuastream** (`Donghuastream`) — zh; Anime — Contains SeaTV (Chinese)
-- **EclipsiaAnime** (`EclipsiaAnime`) — en; Anime, AnimeMovie, OVA — AniList & Kitsu Catalog with Anime Providers
 - **GoTaku** (`GoTaku`) — en; Anime, AnimeMovie, OVA — Hardsub and dub from Gotaku
 - **HiAnime** (`HiAnime`) — en; Anime, OVA
 - **JustAnime** (`JustAnime`) — en; Anime, AnimeMovie, OVA — Watch Sub & Dub Anime in HD from JustAnime
@@ -155,6 +155,7 @@ Exact/alias overlap: **5**
 
 - **Arte** (`Arte`) — en; Documentary — Concerti, documentari, ecc.. in arte.tv
 - **BasketballReplays** (`BasketballReplays`) — en; Live — BA Replay full games online Free . Stream NBA Basketball replays full games. Spoiler Free , No Blackouts. No signup. Free Download High quality video in HD.
+- **BB Live** (`BBLive`) — en; Live — BB Live - Bigg Boss Tamil, Telugu & Malayalam 24x7 live mirrors with landscape cards
 - **DocumentaryArea** (`DocumentaryArea`) — en; Documentary — Watch the best online documentary films.Stunning collection of awesome, eyeopening, interesting, just released, full documentaries.
 - **M3UPlaylistPlayerProvider** (`M3UPlaylistPlayerProvider`) — en; Live — Add your own m3u playlists
 - **Streamed** (`Streamed`) — en; Live — Streamed ile Canlı Spor Yayınlarını İzleyebilirsiniz.

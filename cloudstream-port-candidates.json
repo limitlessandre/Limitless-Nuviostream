@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 195,
-  "no_obvious_native_overlap_count": 190,
+  "cloudstream_provider_count": 196,
+  "no_obvious_native_overlap_count": 191,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 5,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -51,7 +51,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 740,
+      "version": 741,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -194,7 +194,7 @@
         "AsianDrama",
         "Anime"
       ],
-      "version": 36,
+      "version": 37,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -248,7 +248,7 @@
         "TvSeries",
         "Movie"
       ],
-      "version": 25,
+      "version": 26,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -495,6 +495,33 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.4,
+        "native_matches": []
+      },
+      "priority": "high-priority",
+      "priority_score": 6,
+      "reasons": [
+        "Anime coverage",
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "EclipsiaAnime",
+      "name": "EclipsiaAnime",
+      "description": "AniList & Kitsu Catalog with Anime Providers",
+      "language": "en",
+      "tvTypes": [
+        "Anime",
+        "AnimeMovie",
+        "OVA",
+        "Movie",
+        "TvSeries"
+      ],
+      "version": 14,
+      "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
+      "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.6,
         "native_matches": []
       },
       "priority": "high-priority",
@@ -1396,30 +1423,6 @@
       ]
     },
     {
-      "internalName": "EclipsiaAnime",
-      "name": "EclipsiaAnime",
-      "description": "AniList & Kitsu Catalog with Anime Providers",
-      "language": "en",
-      "tvTypes": [
-        "Anime",
-        "AnimeMovie",
-        "OVA"
-      ],
-      "version": 16,
-      "url": "https://cs.eclipsia.dpdns.org/files/4c0ba86c75b12ac9/EclipsiaAnime.cs3",
-      "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.6,
-        "native_matches": []
-      },
-      "priority": "medium-priority",
-      "priority_score": 4,
-      "reasons": [
-        "Anime coverage"
-      ]
-    },
-    {
       "internalName": "GoTaku",
       "name": "GoTaku",
       "description": "Hardsub and dub from Gotaku",
@@ -1500,7 +1503,7 @@
         "Anime",
         "OVA"
       ],
-      "version": 29,
+      "version": 30,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kickassanime.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -2055,8 +2058,8 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 25,
-      "url": "https://cs.eclipsia.dpdns.org/files/d506a33a96c68db8/Eclipsia.cs3",
+      "version": 22,
+      "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -2078,8 +2081,8 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 13,
-      "url": "https://cs.eclipsia.dpdns.org/files/962cc07dd2493a28/EclipsiaBDIX.cs3",
+      "version": 10,
+      "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -2124,7 +2127,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 45,
+      "version": 46,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -2791,8 +2794,8 @@
         "Live",
         "Movie"
       ],
-      "version": 9,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Stream4Liv-v9.cs3",
+      "version": 10,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Stream4Liv-v10.cs3",
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -2953,7 +2956,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 49,
+      "version": 50,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -3252,6 +3255,26 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.32,
+        "native_matches": []
+      },
+      "priority": "utility-or-review",
+      "priority_score": 0,
+      "reasons": []
+    },
+    {
+      "internalName": "BBLive",
+      "name": "BB Live",
+      "description": "BB Live - Bigg Boss Tamil, Telugu & Malayalam 24x7 live mirrors with landscape cards",
+      "language": "en",
+      "tvTypes": [
+        "Live"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/BBLive-v1.cs3",
+      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.4,
         "native_matches": []
       },
       "priority": "utility-or-review",
@@ -3643,8 +3666,8 @@
       "tvTypes": [
         "Live"
       ],
-      "version": 12,
-      "url": "https://cs.eclipsia.dpdns.org/files/5e3edf358b2ceb5a/LiveSports.cs3",
+      "version": 9,
+      "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -4549,8 +4572,8 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 12,
-      "url": "https://cs.eclipsia.dpdns.org/files/424351f2d7c40c77/NetMirror.cs3",
+      "version": 10,
+      "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {
         "status": "exact-or-alias",
