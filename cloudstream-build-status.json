@@ -5,12 +5,12 @@
   "repositories_using_cache": 0,
   "repositories_failed_without_cache": 0,
   "repositories_excluded_as_meta": 1,
-  "raw_plugin_entries": 810,
+  "raw_plugin_entries": 809,
   "eligible_plugin_entries_before_dedupe": 218,
   "unique_plugins": 196,
   "duplicate_groups": 20,
-  "language_filtered_entries": 553,
-  "unknown_language_metadata_entries": 29,
+  "language_filtered_entries": 552,
+  "unknown_language_metadata_entries": 30,
   "inactive_filtered_entries": 39,
   "meta_plugin_entries_filtered": 0,
   "allowed_languages": [
@@ -133,7 +133,7 @@
       "name": "German providers repository",
       "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json",
       "status": "ok",
-      "plugins": 25,
+      "plugins": 24,
       "verified": false
     },
     {

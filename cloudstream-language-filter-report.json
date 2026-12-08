@@ -7,7 +7,7 @@
   ],
   "keep_unknown_language": false,
   "keep_multilingual": true,
-  "excluded_count": 553,
+  "excluded_count": 552,
   "excluded": [
     {
       "internalName": "18+",
@@ -866,20 +866,6 @@
     {
       "internalName": "Aniworld",
       "name": "Aniworld",
-      "source": "German providers repository",
-      "sourceRepo": "https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json",
-      "language": [
-        "de"
-      ],
-      "normalizedLanguages": [
-        "de"
-      ],
-      "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/Aniworld.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "Aniworld",
-      "name": "Aniworld",
       "source": "Phisher Repo",
       "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
       "language": [
@@ -1420,6 +1406,14 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "ByeDPI",
+      "name": "ByeDPI",
+      "source": "Phisher Repo",
+      "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ByeDPI.cs3",
+      "reason": "unknown-language"
+    },
+    {
       "internalName": "C3TV",
       "name": "C3TV",
       "source": "German providers repository",
@@ -1795,6 +1789,20 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CineVoodProvider.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Cizgimax",
+      "name": "Cizgimax",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Cizgimax.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -5772,20 +5780,6 @@
       "reason": "no-allowed-language"
     },
     {
-      "internalName": "SeiCode",
-      "name": "SeiCode",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SeiCode.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
       "internalName": "SelcukFlix",
       "name": "SelcukFlix",
       "source": "BigBullApp",
@@ -6367,20 +6361,6 @@
         "ta"
       ],
       "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/builds/Tamilblasters.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "Tamilblasters",
-      "name": "Tamilblasters",
-      "source": "Phisher Repo",
-      "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-      "language": [
-        "ta"
-      ],
-      "normalizedLanguages": [
-        "ta"
-      ],
-      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Tamilblasters.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -7578,7 +7558,7 @@
       "reason": "no-allowed-language"
     }
   ],
-  "unknown_language_metadata_count": 29,
+  "unknown_language_metadata_count": 30,
   "unknown_language_metadata": [
     {
       "internalName": "AniyomiProvider",
@@ -7600,6 +7580,13 @@
       "source": "Cinephile",
       "sourceRepo": "https://raw.githubusercontent.com/rockhero1234/cinephile/refs/heads/builds/repo.json",
       "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/builds/BingedReview.cs3"
+    },
+    {
+      "internalName": "ByeDPI",
+      "name": "ByeDPI",
+      "source": "Phisher Repo",
+      "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ByeDPI.cs3"
     },
     {
       "internalName": "SyncProvider",
