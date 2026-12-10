@@ -238,46 +238,12 @@
       {
         "internalName": "Chikianimation",
         "name": "Chikianimation",
-        "version": 3,
+        "version": 7,
         "language": "zh",
         "source": "Phisher Repo",
         "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
         "verifiedRepo": false,
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Chikianimation.cs3"
-      }
-    ]
-  },
-  "internal:comix": {
-    "chosen": {
-      "internalName": "Comix",
-      "name": "Comix",
-      "version": 13,
-      "language": "en",
-      "source": "AllForU",
-      "sourceRepo": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-      "verifiedRepo": false,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Comix-v13.cs3"
-    },
-    "candidates": [
-      {
-        "internalName": "Comix",
-        "name": "Comix",
-        "version": 13,
-        "language": "en",
-        "source": "AllForU",
-        "sourceRepo": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-        "verifiedRepo": false,
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Comix-v13.cs3"
-      },
-      {
-        "internalName": "Comix",
-        "name": "Comix",
-        "version": 12,
-        "language": "en",
-        "source": "Phisher Repo",
-        "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-        "verifiedRepo": false,
-        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Comix.cs3"
       }
     ]
   },

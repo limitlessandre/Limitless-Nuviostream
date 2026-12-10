@@ -3510,20 +3510,6 @@
       "reason": "no-allowed-language"
     },
     {
-      "internalName": "HDFilmizle",
-      "name": "HDFilmizle",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizle.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
       "internalName": "HDFilmizleBest",
       "name": "HDFilmizleBest",
       "source": "BigBullApp",
@@ -5287,6 +5273,20 @@
         "it"
       ],
       "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/OnlineSerieTV.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "OpenAnime",
+      "name": "OpenAnime",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OpenAnime.cs3",
       "reason": "no-allowed-language"
     },
     {

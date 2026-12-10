@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 196,
-  "no_obvious_native_overlap_count": 191,
+  "cloudstream_provider_count": 197,
+  "no_obvious_native_overlap_count": 192,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 5,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -817,7 +817,7 @@
         "Anime",
         "Cartoon"
       ],
-      "version": 28,
+      "version": 29,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -1080,7 +1080,7 @@
         "AnimeMovie",
         "Anime"
       ],
-      "version": 14,
+      "version": 15,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -1408,7 +1408,7 @@
       "tvTypes": [
         "Anime"
       ],
-      "version": 24,
+      "version": 25,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Donghuastream.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -3419,6 +3419,31 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.348,
+        "native_matches": []
+      },
+      "priority": "utility-or-review",
+      "priority_score": -1,
+      "reasons": [
+        "Movies / Western TV coverage",
+        "Likely utility/live/special-purpose extension"
+      ]
+    },
+    {
+      "internalName": "Live4U",
+      "name": "Live4U",
+      "description": "Live4U - Stalker IPTV: 110 Live TV genres and 122 VOD categories, language-group providers, per-category rows, Tamil/Telugu/Malayalam/Hindi, HLS playback",
+      "language": "en",
+      "tvTypes": [
+        "Live",
+        "Movie",
+        "TvSeries"
+      ],
+      "version": 4,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Live4U-v4.cs3",
+      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.421,
         "native_matches": []
       },
       "priority": "utility-or-review",
