@@ -7,7 +7,7 @@
   ],
   "keep_unknown_language": false,
   "keep_multilingual": true,
-  "excluded_count": 552,
+  "excluded_count": 553,
   "excluded": [
     {
       "internalName": "18+",
@@ -3608,6 +3608,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "HDPlay4u",
+      "name": "HDPlay4u",
+      "source": "Desi Extensions",
+      "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/HDPlay4u.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "HDrezkaProvider",
       "name": "HDrezkaProvider",
       "source": "CNC Repo(All Language)",
@@ -4602,6 +4616,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Mkvbase",
+      "name": "Mkvbase",
+      "source": "Indflix",
+      "sourceRepo": "https://raw.githubusercontent.com/dipender98/Indflix/main/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/Mkvbase.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "Mlsbd",
       "name": "Mlsbd",
       "source": "Redowan's BDIX repository",
@@ -4937,20 +4965,6 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/Mp4Moviez.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "Multimovies",
-      "name": "Multimovies",
-      "source": "Indflix",
-      "sourceRepo": "https://raw.githubusercontent.com/dipender98/Indflix/main/repo.json",
-      "language": [
-        "hi"
-      ],
-      "normalizedLanguages": [
-        "hi"
-      ],
-      "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/Multimovies.cs3",
       "reason": "no-allowed-language"
     },
     {
