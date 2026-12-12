@@ -88,7 +88,7 @@ Exact/alias overlap: **5**
 
 - **4KHDHub** (`4KHDHub`) — en; Movie, TvSeries — The 4KHDHub source only, powered by the PlavioHD addon.
 - **All4U Rate** (`Rate`) — en; Movie — All4U Rate - Like, dislike & 1-5 star rate every AllForU plugin (live community scores, premium ratings page)
-- **AllOtt** (`AllOtt`) — en; Movie, TvSeries — AllOtt - Netflix, Hotstar, Disney+ & Prime Video in ONE install (Tamil, English, Hindi & more)
+- **AllOtt** (`AllOtt`) — en; Movie, TvSeries — AllOtt - Netflix, Hotstar, Disney+, Prime Video, SonyLIV, Crunchyroll & MX Player in ONE install (multi-audio: Tamil, English, Hindi & more)
 - **AreaDocumentalProvider** (`AreaDocumentalProvider`) — en; Movie, TvSeries
 - **Bilibili** (`Bilibili`) — zh; Others, Movie, TvSeries — Bilibili - 哔哩哔哩 videos: recommendations, popular, ranking, categories & search (720P MP4)
 - **Castle** (`Castle`) — en; Movie, TvSeries — The Castle source only, powered by the PlavioHD addon.
@@ -163,7 +163,6 @@ Exact/alias overlap: **5**
 - **WatchWrestling** (`WatchWrestling`) — en; Live — Watch WWE | WWE Raw | Smackdown Live
 - **JustPlay** (`JustPlay`) — en; Movie, TvSeries — Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support
 - **LibraryOfLadev** (`LibraryOfLadev`) — en; Movie — Library of Ladev - Neuro-sama stream transcript search with YouTube playback
-- **Live4U** (`Live4U`) — en; Live, Movie, TvSeries — Live4U - Stalker IPTV: 110 Live TV genres and 122 VOD categories, language-group providers, per-category rows, Tamil/Telugu/Malayalam/Hindi, HLS playback
 - **M3U Player** (`M3UPlayer`) — en; Movie, TvSeries — M3U Player - Play your own M3U/M3U8 IPTV playlists (add URLs in plugin settings)
 - **NetNaija-box** (`NetNaija-box`) — en; Movie, TvSeries, Live — NetNaija-box - Multi Language Movies, Series and Live Sports. HD streaming with multiple dubs and subtitles.
 - **NextGenTV** (`NextGenTV`) — en; Movie, TvSeries — NextGenTV - Live TV & IPTV: S1 Xtream, JioTV+, India Max, ZEE5, Sun NXT, Dish/Samsung/LG/Tablo/Vizio, Fancode + 71 CRICFY servers (catalog picker, landscape ...
@@ -174,6 +173,7 @@ Exact/alias overlap: **5**
 - **EasyPlayProvider** (`EasyPlayProvider`) — en; Live — EasyPlay IPTV Live TV channels (auto-leased Xtream playlist, no login)
 - **Footballia** (`Footballia`) — en; Live — 1950’lerden günümüze… 40.000’den fazla maç ve 100.000’den fazla oyuncu.
 - **FullRaces** (`FullRaces`) — en; Live, Others — Formula 1 is one of the most popular and dramatic sports in the world. You can watch Formula One races replays videos online and enjoy every moment of this e...
+- **Live4U** (`Live4U`) — en; Live — Live4U - 1,200+ Indian live TV channels: News, Entertainment, Movies, Sports, Kids, Music & more. All sections, landscape posters, infinite scroll, ClearKey ...
 - **LiveSports** (`LiveSports`) — en; Live — Live Sports Events
 - **LIVETVProvider** (`LIVETVProvider`) — en; Live — Watch LIVE TV channels & sports via LIVE TV
 - **NTVProvider** (`NTVProvider`) — en; Live — Live sports from NTV (ntv.st): four servers of live matches and channels

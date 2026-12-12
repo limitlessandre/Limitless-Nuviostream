@@ -1798,14 +1798,14 @@
     {
       "internalName": "AllOtt",
       "name": "AllOtt",
-      "description": "AllOtt - Netflix, Hotstar, Disney+ & Prime Video in ONE install (Tamil, English, Hindi & more)",
+      "description": "AllOtt - Netflix, Hotstar, Disney+, Prime Video, SonyLIV, Crunchyroll & MX Player in ONE install (multi-audio: Tamil, English, Hindi & more)",
       "language": "en",
       "tvTypes": [
         "Movie",
         "TvSeries"
       ],
-      "version": 14,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v14.cs3",
+      "version": 22,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v22.cs3",
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -2127,7 +2127,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 47,
+      "version": 48,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -2956,7 +2956,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 51,
+      "version": 52,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -3429,31 +3429,6 @@
       ]
     },
     {
-      "internalName": "Live4U",
-      "name": "Live4U",
-      "description": "Live4U - Stalker IPTV: 110 Live TV genres and 122 VOD categories, language-group providers, per-category rows, Tamil/Telugu/Malayalam/Hindi, HLS playback",
-      "language": "en",
-      "tvTypes": [
-        "Live",
-        "Movie",
-        "TvSeries"
-      ],
-      "version": 4,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Live4U-v4.cs3",
-      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.421,
-        "native_matches": []
-      },
-      "priority": "utility-or-review",
-      "priority_score": -1,
-      "reasons": [
-        "Movies / Western TV coverage",
-        "Likely utility/live/special-purpose extension"
-      ]
-    },
-    {
       "internalName": "M3UPlayer",
       "name": "M3U Player",
       "description": "M3U Player - Play your own M3U/M3U8 IPTV playlists (add URLs in plugin settings)",
@@ -3675,6 +3650,28 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.381,
+        "native_matches": []
+      },
+      "priority": "utility-or-review",
+      "priority_score": -3,
+      "reasons": [
+        "Likely utility/live/special-purpose extension"
+      ]
+    },
+    {
+      "internalName": "Live4U",
+      "name": "Live4U",
+      "description": "Live4U - 1,200+ Indian live TV channels: News, Entertainment, Movies, Sports, Kids, Music & more. All sections, landscape posters, infinite scroll, ClearKey DASH + HLS",
+      "language": "en",
+      "tvTypes": [
+        "Live"
+      ],
+      "version": 7,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Live4U-v7.cs3",
+      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.421,
         "native_matches": []
       },
       "priority": "utility-or-review",

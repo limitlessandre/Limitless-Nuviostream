@@ -5,11 +5,11 @@
   "repositories_using_cache": 0,
   "repositories_failed_without_cache": 0,
   "repositories_excluded_as_meta": 1,
-  "raw_plugin_entries": 810,
+  "raw_plugin_entries": 811,
   "eligible_plugin_entries_before_dedupe": 218,
   "unique_plugins": 197,
   "duplicate_groups": 19,
-  "language_filtered_entries": 553,
+  "language_filtered_entries": 554,
   "unknown_language_metadata_entries": 30,
   "inactive_filtered_entries": 39,
   "meta_plugin_entries_filtered": 0,
@@ -259,14 +259,14 @@
       "name": "Indflix",
       "url": "https://raw.githubusercontent.com/dipender98/Indflix/main/repo.json",
       "status": "ok",
-      "plugins": 3,
+      "plugins": 2,
       "verified": false
     },
     {
       "name": "BigBullApp",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
       "status": "ok",
-      "plugins": 138,
+      "plugins": 140,
       "verified": false
     },
     {
