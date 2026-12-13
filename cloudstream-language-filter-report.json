@@ -10,20 +10,6 @@
   "excluded_count": 554,
   "excluded": [
     {
-      "internalName": "18+",
-      "name": "18+",
-      "source": "Desi Extensions",
-      "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
-      "language": [
-        "hi"
-      ],
-      "normalizedLanguages": [
-        "hi"
-      ],
-      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/18+.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
       "internalName": "3isk",
       "name": "3isk",
       "source": "3rabi عربي",
@@ -7244,6 +7230,20 @@
       "sourceRepo": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/repo.json",
       "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/Wrapped.cs3",
       "reason": "unknown-language"
+    },
+    {
+      "internalName": "Xcine",
+      "name": "Xcine",
+      "source": "German providers repository",
+      "sourceRepo": "https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json",
+      "language": [
+        "de"
+      ],
+      "normalizedLanguages": [
+        "de"
+      ],
+      "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/Xcine.cs3",
+      "reason": "no-allowed-language"
     },
     {
       "internalName": "XonProvider",
