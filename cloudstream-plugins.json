@@ -42,7 +42,7 @@
     "fileSize": 70210
   },
   {
-    "version": 33,
+    "version": 12,
     "internalName": "AllOtt",
     "name": "AllOtt",
     "pluginClassName": "com.allforu.allott.AllOttPlugin",
@@ -57,11 +57,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v33.cs3",
-    "description": "AllOtt - Netflix, Hotstar, Disney+, Prime Video, SonyLIV, Crunchyroll & MX Player in ONE install (Server 1 + multi-audio playback)",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v12.cs3",
+    "description": "AllOtt - Netflix, Hotstar, Disney+ & Prime Video in ONE install (multi-audio playback)",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/allforu-logo.jpg",
-    "fileHash": "sha256-38991cd5ae44e91200752a8e4cd3b332bc25c052185b9ba1f01a559e293fe343",
-    "fileSize": 104568
+    "fileHash": "sha256-e8c96364ad809eaa96e66ce3fcc1439a3537ed6cb67f7d92057667f662606750",
+    "fileSize": 113561
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniChan.cs3",
@@ -3007,14 +3007,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
     "status": 1,
-    "version": 99,
+    "version": 100,
     "name": "RaghavAnime",
     "internalName": "RaghavAnime",
     "authors": [
       "raghav"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources",
-    "fileSize": 730020,
+    "fileSize": 735738,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -3024,19 +3024,19 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-4cbac9f85f5c62c17a6635f6cebd65d14dc16d106b3b9296f974dde17fa2040f"
+    "fileHash": "sha256-ad693967f00e3d81de237d7e714caab5eaac8d102cdd11778d4283d6a4453164"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
     "status": 1,
-    "version": 50,
+    "version": 51,
     "name": "RaghavAnimeKitsu",
     "internalName": "RaghavAnimeKitsu",
     "authors": [
       "raghav"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog",
-    "fileSize": 716292,
+    "fileSize": 722820,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -3046,7 +3046,7 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-775e9790d218e4de42a2f830e979909ee6447db2f198f0ddca6c48f105a71711"
+    "fileHash": "sha256-7066ef0e2a0853e60352a5dc069afe75b4332736c66e84762cb8e2da9e7f1c28"
   },
   {
     "internalName": "Reanime",
