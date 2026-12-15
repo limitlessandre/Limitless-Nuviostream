@@ -60,8 +60,31 @@
     "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v12.cs3",
     "description": "AllOtt - Netflix, Hotstar, Disney+ & Prime Video in ONE install (multi-audio playback)",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/allforu-logo.jpg",
-    "fileHash": "sha256-e8c96364ad809eaa96e66ce3fcc1439a3537ed6cb67f7d92057667f662606750",
-    "fileSize": 113561
+    "fileHash": "sha256-ff90e2c4aa4ffacbe234a5c6e64a4fafcb285469c094f334d289b3b0ba8433bb",
+    "fileSize": 113869
+  },
+  {
+    "version": 2,
+    "internalName": "AllTV4U",
+    "name": "AllTV4U",
+    "pluginClassName": "com.allforu.AllTv4uPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "en",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v2.cs3",
+    "description": "AllTV4U - Premium Xtream Live TV, Movies & Series with country/language setup, flags, counts, likes & ratings, and separate Home rails",
+    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/alltv4u.png",
+    "fileHash": "sha256-ad5a996b4486e326cc826703658a94bab76e1005d824e9a5610efeef022f200c",
+    "fileSize": 92586
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniChan.cs3",
@@ -3373,7 +3396,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 746,
+    "version": 752,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -3381,7 +3404,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2470718,
+    "fileSize": 2371359,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -3394,7 +3417,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-6d405f1487cc95dc9d0ccebade29637a89fa7111f494ddebe4ebfcd6f74b0751"
+    "fileHash": "sha256-2dfb74535d280b5ec43d84c16202cdb38c52f1ab8cc1e1cca2538077a1396ede"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",

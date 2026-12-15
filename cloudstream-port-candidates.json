@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 197,
-  "no_obvious_native_overlap_count": 192,
+  "cloudstream_provider_count": 198,
+  "no_obvious_native_overlap_count": 193,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 5,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -51,7 +51,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 746,
+      "version": 752,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -1810,6 +1810,30 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.333,
+        "native_matches": []
+      },
+      "priority": "low-priority",
+      "priority_score": 2,
+      "reasons": [
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "AllTV4U",
+      "name": "AllTV4U",
+      "description": "AllTV4U - Premium Xtream Live TV, Movies & Series with country/language setup, flags, counts, likes & ratings, and separate Home rails",
+      "language": "en",
+      "tvTypes": [
+        "Live",
+        "Movie",
+        "TvSeries"
+      ],
+      "version": 2,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v2.cs3",
+      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.4,
         "native_matches": []
       },
       "priority": "low-priority",
