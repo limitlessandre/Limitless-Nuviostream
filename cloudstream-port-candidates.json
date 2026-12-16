@@ -1,9 +1,9 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 198,
+  "cloudstream_provider_count": 199,
   "no_obvious_native_overlap_count": 193,
   "likely_overlap_count": 0,
-  "exact_or_alias_overlap_count": 5,
+  "exact_or_alias_overlap_count": 6,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
   "candidates": [
     {
@@ -4548,6 +4548,37 @@
       "reasons": [
         "Asian drama / K-drama coverage",
         "Anime coverage",
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "AsiaFlix",
+      "name": "AsiaFlix",
+      "description": "Asiaflix - Asian Dramas and Movies",
+      "language": "en",
+      "tvTypes": [
+        "AsianDrama",
+        "TvSeries",
+        "Movie"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AsiaFlix.cs3",
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "overlap": {
+        "status": "exact-or-alias",
+        "score": 1.0,
+        "native_matches": [
+          {
+            "id": "limitless-asiaflix",
+            "name": "AsiaFlix",
+            "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/asiaflix-master.js?rev=053"
+          }
+        ]
+      },
+      "priority": "high-priority",
+      "priority_score": 8,
+      "reasons": [
+        "Asian drama / K-drama coverage",
         "Movies / Western TV coverage"
       ]
     },

@@ -690,6 +690,28 @@
     "fileHash": "sha256-dc18270bf9919e37a2cdd08d313c433a7f54382f4523c0f9a37e6e68756319ae"
   },
   {
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AsiaFlix.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "AsiaFlix",
+    "internalName": "AsiaFlix",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "Asiaflix - Asian Dramas and Movies",
+    "fileSize": 49402,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "en",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://asiaflix.net/assets/apple-touch-icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-04c9f723bbee318dddc3375d20a4a9d18ee2342f3aad2ed8ed04e8d73a0b4ba4"
+  },
+  {
     "name": "AvatarAirbender",
     "internalName": "AvatarAirbender",
     "description": "Play Avatar Airbender.",

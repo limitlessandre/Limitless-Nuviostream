@@ -7,7 +7,7 @@
   ],
   "keep_unknown_language": false,
   "keep_multilingual": true,
-  "excluded_count": 555,
+  "excluded_count": 556,
   "excluded": [
     {
       "internalName": "3isk",
@@ -3023,6 +3023,20 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmEkseni.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "FilmFly",
+      "name": "FilmFly",
+      "source": "Desi Extensions",
+      "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/FilmFly.cs3",
       "reason": "no-allowed-language"
     },
     {

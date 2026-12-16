@@ -1,10 +1,10 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **198**  
+Filtered CloudStream providers: **199**  
 No obvious native overlap: **193**  
 Likely overlap requiring review: **0**  
-Exact/alias overlap: **5**
+Exact/alias overlap: **6**
 
 > This is a coverage audit, not an automatic-conversion guarantee. Portability must be checked against each extension's Kotlin source and its CloudStream API dependencies.
 
@@ -220,6 +220,7 @@ None.
 ## Exact or alias overlaps
 
 - **KisskhProvider** (`KisskhProvider`) — en; AsianDrama, TvSeries, Anime, Movie — native match: KissKH
+- **AsiaFlix** (`AsiaFlix`) — en; AsianDrama, TvSeries, Movie — Asiaflix - Asian Dramas and Movies — native match: AsiaFlix
 - **KissKH** (`KissKH`) — en; AsianDrama — Watch drama online in high quality. Free download high quality drama. Various formats from 240p to 720p HD (or even 1080p). Feel Free To Watch! — native match: KissKH
 - **Re:ANIME** (`Reanime`) — en; AnimeMovie, Anime, OVA — Re:ANIME - Stream anime free online (sub & dub, multi-quality) — native match: Re:ANIME
 - **NetMirror** (`NetMirror`) — en; Movie, TvSeries — Netflix, Prime Video, Disney+ & more — native match: NetMirror
