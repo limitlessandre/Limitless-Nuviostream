@@ -1821,15 +1821,15 @@
     {
       "internalName": "AllTV4U",
       "name": "AllTV4U",
-      "description": "AllTV4U - Premium Xtream Live TV, Movies & Series with country/language setup, flags, counts, likes & ratings, and separate Home rails",
+      "description": "AllTV4U - Multi-server Xtream Live TV, Movies & Series with country/language setup, flags, counts, likes & ratings, and separate Home rails",
       "language": "en",
       "tvTypes": [
         "Live",
         "Movie",
         "TvSeries"
       ],
-      "version": 2,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v2.cs3",
+      "version": 9,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v9.cs3",
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
       "overlap": {
         "status": "no-obvious-overlap",
