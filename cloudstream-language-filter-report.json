@@ -26,7 +26,7 @@
     {
       "internalName": "4khdHub",
       "name": "4khdHub",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -362,7 +362,7 @@
     {
       "internalName": "AnimeDubHindi",
       "name": "AnimeDubHindi",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -488,7 +488,7 @@
     {
       "internalName": "AnimePlay",
       "name": "AnimePlay",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -600,7 +600,7 @@
     {
       "internalName": "AnimeSky",
       "name": "AnimeSky",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -698,7 +698,7 @@
     {
       "internalName": "AnimeVilla",
       "name": "AnimeVilla",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -777,20 +777,6 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeWorldIndia.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "Animexe",
-      "name": "Animexe",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animexe.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -1023,20 +1009,6 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Asyadizileriizle.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "AsyaFanatikleri",
-      "name": "AsyaFanatikleri",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFanatikleri.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -1648,7 +1620,7 @@
       "normalizedLanguages": [
         "es"
       ],
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v4.cs3",
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v12.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -1668,7 +1640,7 @@
     {
       "internalName": "Cinedoz",
       "name": "Cinedoz",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "bn"
@@ -1987,6 +1959,20 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "DesireMovies",
+      "name": "DesireMovies",
+      "source": "Desi Repo",
+      "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/DesireMovies.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -3028,7 +3014,7 @@
     {
       "internalName": "FilmFly",
       "name": "FilmFly",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -3294,7 +3280,7 @@
     {
       "internalName": "FloxAnimeIndia",
       "name": "FloxAnimeIndia",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -3568,7 +3554,7 @@
     {
       "internalName": "Hdhub4u",
       "name": "Hdhub4u",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -3638,7 +3624,7 @@
     {
       "internalName": "HDPlay4u",
       "name": "HDPlay4u",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -3772,7 +3758,7 @@
     {
       "internalName": "India4Movies",
       "name": "India4Movies",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -3974,7 +3960,7 @@
     {
       "internalName": "Joya9",
       "name": "Joya9",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "bn"
@@ -4142,7 +4128,7 @@
     {
       "internalName": "KmMovies",
       "name": "KmMovies",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -4434,20 +4420,6 @@
       "reason": "no-allowed-language"
     },
     {
-      "internalName": "LiderFilm",
-      "name": "LiderFilm",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LiderFilm.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
       "internalName": "LiveTGTV + M3U PLAYER",
       "name": "LiveTGTV + M3U PLAYER",
       "source": "raghav repo",
@@ -4724,7 +4696,7 @@
     {
       "internalName": "MovieBox",
       "name": "MovieBox",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -4836,7 +4808,7 @@
     {
       "internalName": "Movies4u",
       "name": "Movies4u",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -4864,7 +4836,7 @@
     {
       "internalName": "MoviesDrive",
       "name": "MoviesDrive",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -4906,7 +4878,7 @@
     {
       "internalName": "MoviesHunt",
       "name": "MoviesHunt",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -4915,6 +4887,20 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MoviesHunt.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "MoviesMod",
+      "name": "MoviesMod",
+      "source": "Desi Repo",
+      "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MoviesMod.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -5110,7 +5096,7 @@
     {
       "internalName": "NetMovie",
       "name": "NetMovie",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -5194,7 +5180,7 @@
     {
       "internalName": "North",
       "name": "North",
-      "source": "North (Account API Key Required)",
+      "source": "North",
       "sourceRepo": "https://raw.githubusercontent.com/sealinwater/north/builds/repo.json",
       "language": [
         "da"
@@ -5202,7 +5188,7 @@
       "normalizedLanguages": [
         "da"
       ],
-      "url": "https://raw.githubusercontent.com/sealinwater/north/builds/North.cs3?v=55",
+      "url": "https://raw.githubusercontent.com/sealinwater/north/builds/North.cs3?v=56",
       "reason": "no-allowed-language"
     },
     {
@@ -5346,6 +5332,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "OscarTv",
+      "name": "OscarTv",
+      "source": "3rabi عربي",
+      "sourceRepo": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
+      "language": [
+        "ar"
+      ],
+      "normalizedLanguages": [
+        "ar"
+      ],
+      "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/OscarTv.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "Otakudesu",
       "name": "Otakudesu",
       "source": "Indostream Repo",
@@ -5362,7 +5362,7 @@
     {
       "internalName": "OttSource",
       "name": "OttSource",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -5782,7 +5782,7 @@
     {
       "internalName": "SDmovies",
       "name": "SDmovies",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -6224,7 +6224,7 @@
     {
       "internalName": "StreamHubOne",
       "name": "StreamHubOne",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -6366,7 +6366,7 @@
     {
       "internalName": "TamilBlaster",
       "name": "TamilBlaster",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "ta"
@@ -6436,7 +6436,7 @@
     {
       "internalName": "TamilToon",
       "name": "TamilToon",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -6478,7 +6478,7 @@
     {
       "internalName": "The Movie Flix",
       "name": "The Movie Flix",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -6562,7 +6562,7 @@
     {
       "internalName": "ToonPlay",
       "name": "ToonPlay",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -7014,7 +7014,7 @@
     {
       "internalName": "vegamovies",
       "name": "vegamovies",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -7468,7 +7468,7 @@
     {
       "internalName": "ZeeFliz",
       "name": "ZeeFliz",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"
@@ -7482,7 +7482,7 @@
     {
       "internalName": "ZeeFliz4k",
       "name": "ZeeFliz4k",
-      "source": "Desi Extensions",
+      "source": "Desi Repo",
       "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "language": [
         "hi"

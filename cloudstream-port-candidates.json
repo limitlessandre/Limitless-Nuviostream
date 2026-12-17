@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 199,
-  "no_obvious_native_overlap_count": 193,
+  "cloudstream_provider_count": 200,
+  "no_obvious_native_overlap_count": 194,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 6,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -51,7 +51,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 752,
+      "version": 760,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -289,6 +289,31 @@
       "reasons": [
         "Asian drama / K-drama coverage",
         "Anime coverage",
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "DramaCool",
+      "name": "DramaCool",
+      "description": "Dramacool - Asian Dramas, Movies & K-Shows",
+      "language": "en",
+      "tvTypes": [
+        "AsianDrama",
+        "TvSeries",
+        "Movie"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/DramaCool.cs3",
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.375,
+        "native_matches": []
+      },
+      "priority": "high-priority",
+      "priority_score": 8,
+      "reasons": [
+        "Asian drama / K-drama coverage",
         "Movies / Western TV coverage"
       ]
     },

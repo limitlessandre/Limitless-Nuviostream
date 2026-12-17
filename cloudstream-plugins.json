@@ -291,7 +291,7 @@
       "Phisher98"
     ],
     "description": "Anime and Movies includes (Donghuaword)",
-    "fileSize": 196417,
+    "fileSize": 200482,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "zh",
     "tvTypes": [
@@ -300,7 +300,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animekhor.org&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-8c39532a12c4469bbd3649fc2462f68e0a16839f3ef5875c0c7d50a6014c1675"
+    "fileHash": "sha256-53ed29ed5511a4ae45b653625ae37d6e0dbf59cec2457e8b0981841611897a62"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
@@ -1201,6 +1201,28 @@
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Doom%20%28USA%2C%20Europe%29.png",
     "fileSize": 3276326
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/DramaCool.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "DramaCool",
+    "internalName": "DramaCool",
+    "authors": [
+      "Faisal0786"
+    ],
+    "description": "Dramacool - Asian Dramas, Movies & K-Shows",
+    "fileSize": 35832,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "en",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://dramacool9.com.ro/wp-content/themes/dramacool/favicon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-18ed218157830b4041e32b4cb82c29699685d9d90054f3f4d652de3d241f0119"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Dulo.png",
@@ -3418,7 +3440,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 752,
+    "version": 760,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -3426,7 +3448,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2371359,
+    "fileSize": 2415020,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -3439,7 +3461,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-2dfb74535d280b5ec43d84c16202cdb38c52f1ab8cc1e1cca2538077a1396ede"
+    "fileHash": "sha256-1ab0f02e6fe73de9dc08eaeb8420658d823ec350e621e1549746e529028a6ccc"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
