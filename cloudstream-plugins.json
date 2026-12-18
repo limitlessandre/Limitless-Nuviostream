@@ -240,7 +240,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anilight.cs3",
     "status": 1,
-    "version": 5,
+    "version": 6,
     "name": "Anilight",
     "internalName": "Anilight",
     "authors": [
@@ -257,7 +257,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/anilight.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5a34e908cfcab82cd2f786595c4b5c1816e8280f2e8c045e93d849176762462b"
+    "fileHash": "sha256-6b88703c462197c5523467f486c39392fdc5649148e02eba9d963b9a65ef8bde"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeGG.cs3",
@@ -305,14 +305,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
     "status": 1,
-    "version": 14,
+    "version": 15,
     "name": "Animenosub",
     "internalName": "Animenosub",
     "authors": [
       "Phisher98"
     ],
     "description": "Anime and Movies",
-    "fileSize": 227782,
+    "fileSize": 227862,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -322,7 +322,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animenosub.to&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-9952d590548d138059ffedf155ed189385d83cfcfe62980d4b04d679438e8dd7"
+    "fileHash": "sha256-40aec7a000db6153bd203406c1c538e6899f1a32b6aba2265dcd0e48f0df4e3b"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimePahe.cs3",
@@ -345,6 +345,30 @@
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/animepahe.png",
     "apiVersion": 1,
     "fileHash": "sha256-1af6ef8c1339487cc164800027c36defa40d18147c15ef1b6722eb57c47c2d69"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "AnimeSubs",
+    "internalName": "AnimeSubs",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Auto-loads styled soft ASS anime subtitles across CloudStream extensions.",
+    "fileSize": 263151,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/animesubs.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-b3a19f1a4440276ece8763fb9e207348a5be71f0c532306a0f69b904fcb9df5e"
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animesuge.cz&size=64",
@@ -1275,7 +1299,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1144389,
+    "fileSize": 1147677,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1284,7 +1308,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-7d1cbc6581fe70d999c411907fe7109923ee7d79596cc77b41980ebb6659ea2a"
+    "fileHash": "sha256-143e367a70b4aa46cdb0c49f1e03e22d897394dfb62aeeba5404ada8a22e421d"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
@@ -1413,14 +1437,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
     "status": 1,
-    "version": 48,
+    "version": 49,
     "name": "FourKHDHub",
     "internalName": "FourKHDHub",
     "authors": [
       "Phisher98"
     ],
     "description": "4K Movies Extension by HDHUB4U",
-    "fileSize": 238211,
+    "fileSize": 238258,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -1429,7 +1453,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-27a71c86374571265f389c3dd27f332471ae04618fa55b58e92537bb8793ad4c"
+    "fileHash": "sha256-8f9d9d83c307cfffd0a5fbb1e1dd6b1df1acf20e26501e4dbeda18f75bd5c91e"
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Replaymatch.cs3",
@@ -1537,14 +1561,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Goojara.cs3",
     "status": 1,
-    "version": 8,
+    "version": 9,
     "name": "Goojara",
     "internalName": "Goojara",
     "authors": [
       "Phisher98"
     ],
     "description": "Movies and Series (Mostly 720p)",
-    "fileSize": 219459,
+    "fileSize": 219530,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -1553,7 +1577,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=goojara.to/&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-1a522f0cd69841ea2e87e520cce482836a4339fddf084962bb53fa34ca587d23"
+    "fileHash": "sha256-a4d5e78ea446cee2eb32597a2d5689bedaf2e824f559129504bc0435f4041a2d"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/GoTaku.cs3",
@@ -1896,13 +1920,13 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
     "status": 1,
-    "version": 28,
+    "version": 29,
     "name": "KisskhProvider",
     "internalName": "KisskhProvider",
     "authors": [
       "Phisher98,Hexated,Peerless"
     ],
-    "fileSize": 219433,
+    "fileSize": 219577,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -1913,7 +1937,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=kisskh.co&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-9f72db0f1e4512ad13806cb83da61a66c7b93f1b3ca965926fa5365d6d881e80"
+    "fileHash": "sha256-6093c41574bdefdcbd410d63f10bd65b79f248a9e4654f6297d43a71edf9c3d2"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/KmMovies.png",
@@ -2018,27 +2042,6 @@
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Little%20Mermaid%2C%20The%20-%20Magic%20in%20Two%20Kingdoms%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "fileSize": 4475388
-  },
-  {
-    "version": 7,
-    "internalName": "Live4U",
-    "name": "Live4U",
-    "pluginClassName": "com.allforu.Live4UPlugin",
-    "status": 1,
-    "apiVersion": 1,
-    "language": "en",
-    "authors": [
-      "AllForU"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Live4U-v7.cs3",
-    "description": "Live4U - 1,200+ Indian live TV channels: News, Entertainment, Movies, Sports, Kids, Music & more. All sections, landscape posters, infinite scroll, ClearKey DASH + HLS",
-    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/live4u.png",
-    "fileHash": "sha256-134d1567d591ea649fbd0de5d36a769e50978f485ac8dd2d84b3e39cbde2c548",
-    "fileSize": 55422
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
@@ -2419,7 +2422,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
     "status": 1,
-    "version": 38,
+    "version": 39,
     "name": "Moviesmod",
     "internalName": "Moviesmod",
     "authors": [
@@ -2427,7 +2430,7 @@
       "Phisher98"
     ],
     "description": "Includes TopMovies",
-    "fileSize": 243849,
+    "fileSize": 243903,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -2438,7 +2441,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Moviesmod.png",
     "apiVersion": 1,
-    "fileHash": "sha256-1445817a8eae540111257c648999107e879df80ff8451236d835e5efe126e3d2"
+    "fileHash": "sha256-c46d138d60e36bc1d76b274ee63d826efa532a7dbf046a56d2898ae48e9aec78"
   },
   {
     "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/MoviPK.cs3",
@@ -2746,31 +2749,6 @@
     "name": "Obejrzyj"
   },
   {
-    "version": 9,
-    "internalName": "OFC",
-    "name": "OFC Movies",
-    "pluginClassName": "com.allforu.OfcPlugin",
-    "status": 1,
-    "apiVersion": 1,
-    "language": "en",
-    "authors": [
-      "AllForU"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie",
-      "Live"
-    ],
-    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/OFC-v9.cs3",
-    "description": "OFC Movies - Movies, web series, anime & Bollywood, plus an optional separate OFC Live source (1,200+ channels) with multi-audio and subtitles",
-    "iconUrl": "https://ofcmovies.com/apple-touch-icon.png",
-    "fileHash": "sha256-47db1634c45c69421d045d029a660fd55ad6cfd19401d9fc1cfdbdeb7784fa76",
-    "fileSize": 82071
-  },
-  {
     "version": 18,
     "internalName": "OHLI24",
     "name": "OHLI24",
@@ -2854,14 +2832,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OneTouchTV.cs3",
     "status": 1,
-    "version": 8,
+    "version": 9,
     "name": "OneTouchTV",
     "internalName": "OneTouchTV",
     "authors": [
       "Phisher98"
     ],
     "description": "Asian Dramas",
-    "fileSize": 239815,
+    "fileSize": 239952,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -2870,7 +2848,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=onetouchtv.xyz/&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-c9f2d44b6f0b17843e8d5ee87b1478729cf4a3d13f66c573bf8eac785da43ab0"
+    "fileHash": "sha256-6ae6526cd6ccfb41f5113252146a640e08c51cf227b8ed5cb8cdb587661056f3"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/OnShort.cs3",
@@ -3396,28 +3374,6 @@
     "fileHash": "sha256-ea36bb395ca4a9ca1dbe577cc00c1f178f5f6e31d642b39b883fc749c8bdfc56"
   },
   {
-    "version": 10,
-    "internalName": "Stream4Liv",
-    "name": "Stream4Liv",
-    "pluginClassName": "com.allforu.Stream4LivPlugin",
-    "status": 1,
-    "apiVersion": 1,
-    "language": "en",
-    "authors": [
-      "AllForU"
-    ],
-    "tvTypes": [
-      "Live",
-      "Movie"
-    ],
-    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Stream4Liv-v10.cs3",
-    "description": "Stream4Liv - Live TV + OTT with landscape cards, portrait OTT Movies, full category picker, Jio STB default, clearkey DASH/HLS",
-    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/stream4liv.png",
-    "fileHash": "sha256-0f966c9a7071ee81daf997777e11305c4956ea44d14b418e5c4e874d7dd549f5",
-    "fileSize": 96223
-  },
-  {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Streamed.cs3",
     "status": 1,
     "version": 31,
@@ -3440,7 +3396,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 760,
+    "version": 762,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -3448,7 +3404,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2415020,
+    "fileSize": 2445531,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -3461,7 +3417,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-1ab0f02e6fe73de9dc08eaeb8420658d823ec350e621e1549746e529028a6ccc"
+    "fileHash": "sha256-7f08110414ad65c4ed33a937b1e64e5ad39876167e3a309d84f5c52b58687edc"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
@@ -3529,14 +3485,14 @@
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Supercartoons.cs3",
     "status": 1,
-    "version": 2,
+    "version": 3,
     "name": "Supercartoons",
     "internalName": "Supercartoons",
     "authors": [
       "ByAyzen"
     ],
     "description": "Watch Cartoons Online. Here you can Watch old Classical Cartoons like Bugs Bunny, Mickey Mouse, Pink Panther, Tom and Jerry and Many Many More!",
-    "fileSize": 11416,
+    "fileSize": 11117,
     "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "en",
     "tvTypes": [
@@ -3544,7 +3500,7 @@
     ],
     "iconUrl": "https://i.imgur.com/LBfX2k3.png",
     "apiVersion": 1,
-    "fileHash": "sha256-70b55d491bf7b012a9f0ba46161a3696314c52126a792b191c35eee7e5c1848b"
+    "fileHash": "sha256-96df09fc24f9f3bce77ebb1e1752395501b09a95b90b521ef0d249284c05e564"
   },
   {
     "name": "SuperMario",
@@ -4056,14 +4012,14 @@
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/WatchWrestling.cs3",
     "status": 1,
-    "version": 20,
+    "version": 21,
     "name": "WatchWrestling",
     "internalName": "WatchWrestling",
     "authors": [
       "kraptor"
     ],
     "description": "Watch WWE | WWE Raw | Smackdown Live",
-    "fileSize": 20303,
+    "fileSize": 23315,
     "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "en",
     "tvTypes": [
@@ -4071,7 +4027,7 @@
     ],
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://instapro.ac&size=32",
     "apiVersion": 1,
-    "fileHash": "sha256-a7f3f870017e1dec183dad3d75cdde2706312d5d3686f7089ae7ab930d250666"
+    "fileHash": "sha256-94584b7194eef5cadb768011e7f0f8a29f1e629a6f4b4934473084e31c5c8693"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Way2Movies.png",

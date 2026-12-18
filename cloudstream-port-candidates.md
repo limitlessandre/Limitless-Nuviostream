@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **200**  
-No obvious native overlap: **194**  
+Filtered CloudStream providers: **198**  
+No obvious native overlap: **192**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **6**
 
@@ -27,6 +27,7 @@ Exact/alias overlap: **6**
 - **Jellyfin** (`Jellyfin`) — en; TvSeries, Anime, Movie, Cartoon — Jellyfin is a Free Software Media System that puts you in control of managing and streaming your media
 - **Nepu** (`Nepu`) — en; Movie, TvSeries, Anime, AnimeMovie, Cartoon — Movies, shows, cartoons and anime in HD
 - **SimklProvider** (`SimklProvider`) — en; AnimeMovie, Anime, OVA, TvSeries, Movie, Documentary, Cartoon — No Streaming. This is just to open the info page of a show from the simkl library
+- **AnimeSubs** (`AnimeSubs`) — en; Anime, AnimeMovie, OVA, TvSeries, Movie — Auto-loads styled soft ASS anime subtitles across CloudStream extensions.
 - **AnirexTo** (`AnirexTo`) — en; Movie, TvSeries, Anime, AnimeMovie, OVA, ONA, Special, Others — Anime from anirex.to with sub/dub support. Works on any network.
 - **Chikianimation** (`Chikianimation`) — zh; Movie, Anime — Chikianimation - Donghua (Chinese anime) in multiple subtitles
 - **EclipsiaAnime** (`EclipsiaAnime`) — en; Anime, AnimeMovie, OVA, Movie, TvSeries — AniList & Kitsu Catalog with Anime Providers
@@ -36,7 +37,6 @@ Exact/alias overlap: **6**
 - **Movy** (`Movy`) — en; Movie, TvSeries, Anime, AnimeMovie — Movy - Movies and TV shows with multi-language audio (English, German, French, Hindi, Spanish, Tamil and more)
 - **Multimovies** (`Multimovies`) — en; Movie, TvSeries, Anime — Multimovies - Movies, TV Shows & Anime
 - **NetNaija** (`NetNaija`) — en; Movie, TvSeries, Anime, AnimeMovie, OVA — NetNaija - Watch Movies, TV Series, Anime, bollywood, Korean & Hollywood. HD streaming with multi-language.
-- **OFC Movies** (`OFC`) — en; Movie, TvSeries, Anime, AnimeMovie, Live — OFC Movies - Movies, web series, anime & Bollywood, plus an optional separate OFC Live source (1,200+ channels) with multi-audio and subtitles
 - **OnShort** (`OnShort`) — en; AsianDrama — Discover dubbed and subtitled short dramas from multiple platforms and open every available episode on ONShort.
 - **TorrentsV1** (`TorrentsV1`) — en; Anime, AnimeMovie, OVA, Movie, TvSeries, Torrent — Torrent support for Anime, Movies and TV via Torrentio, TorrentsDB, Animetosho and custom Stremio addons
 - **WatchDrama** (`WatchDrama`) — en; TvSeries, Anime, Movie — WatchDrama — Free Short Drama Streaming
@@ -133,7 +133,6 @@ Exact/alias overlap: **6**
 - **SonyLIVProvider** (`SonyLIVProvider`) — en; Movie, TvSeries — SonyLIV movies & shows via jio
 - **SoraStream** (`SoraStream`) — en; Movie, TvSeries — The SoraStream source only, powered by the PlavioHD addon.
 - **SpaceDom** (`SpaceDom`) — en; Movie, TvSeries — The SpaceDom source only, powered by the PlavioHD addon.
-- **Stream4Liv** (`Stream4Liv`) — en; Live, Movie — Stream4Liv - Live TV + OTT with landscape cards, portrait OTT Movies, full category picker, Jio STB default, clearkey DASH/HLS
 - **StremioAddon** (`StremioAddon`) — en; TvSeries, Movie, Torrent — [!] Requires Setup  - Allows you to use any Stremio addon by pasting their manifest.json url
 - **StremioX** (`StremioX`) — en; TvSeries, Movie — [!] Requires Setup  - StremioX allows you to use stream addons  - StremioC allows you to use catalog addons
 - **TamilBlasters** (`TamilBlasters`) — en; Movie, TvSeries — The TamilBlasters source only, powered by the PlavioHD addon.
@@ -175,7 +174,6 @@ Exact/alias overlap: **6**
 - **EasyPlayProvider** (`EasyPlayProvider`) — en; Live — EasyPlay IPTV Live TV channels (auto-leased Xtream playlist, no login)
 - **Footballia** (`Footballia`) — en; Live — 1950’lerden günümüze… 40.000’den fazla maç ve 100.000’den fazla oyuncu.
 - **FullRaces** (`FullRaces`) — en; Live, Others — Formula 1 is one of the most popular and dramatic sports in the world. You can watch Formula One races replays videos online and enjoy every moment of this e...
-- **Live4U** (`Live4U`) — en; Live — Live4U - 1,200+ Indian live TV channels: News, Entertainment, Movies, Sports, Kids, Music & more. All sections, landscape posters, infinite scroll, ClearKey ...
 - **LiveSports** (`LiveSports`) — en; Live — Live Sports Events
 - **LIVETVProvider** (`LIVETVProvider`) — en; Live — Watch LIVE TV channels & sports via LIVE TV
 - **NTVProvider** (`NTVProvider`) — en; Live — Live sports from NTV (ntv.st): four servers of live matches and channels

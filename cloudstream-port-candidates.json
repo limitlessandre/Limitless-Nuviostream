@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 200,
-  "no_obvious_native_overlap_count": 194,
+  "cloudstream_provider_count": 198,
+  "no_obvious_native_overlap_count": 192,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 6,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -51,7 +51,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 760,
+      "version": 762,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -194,7 +194,7 @@
         "AsianDrama",
         "Anime"
       ],
-      "version": 38,
+      "version": 39,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -375,7 +375,7 @@
         "AsianDrama",
         "TvSeries"
       ],
-      "version": 8,
+      "version": 9,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OneTouchTV.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -473,6 +473,33 @@
         "Anime coverage",
         "Movies / Western TV coverage",
         "Cartoon coverage"
+      ]
+    },
+    {
+      "internalName": "AnimeSubs",
+      "name": "AnimeSubs",
+      "description": "Auto-loads styled soft ASS anime subtitles across CloudStream extensions.",
+      "language": "en",
+      "tvTypes": [
+        "Anime",
+        "AnimeMovie",
+        "OVA",
+        "TvSeries",
+        "Movie"
+      ],
+      "version": 3,
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
+      "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.625,
+        "native_matches": []
+      },
+      "priority": "high-priority",
+      "priority_score": 6,
+      "reasons": [
+        "Anime coverage",
+        "Movies / Western TV coverage"
       ]
     },
     {
@@ -706,33 +733,6 @@
       ]
     },
     {
-      "internalName": "OFC",
-      "name": "OFC Movies",
-      "description": "OFC Movies - Movies, web series, anime & Bollywood, plus an optional separate OFC Live source (1,200+ channels) with multi-audio and subtitles",
-      "language": "en",
-      "tvTypes": [
-        "Movie",
-        "TvSeries",
-        "Anime",
-        "AnimeMovie",
-        "Live"
-      ],
-      "version": 9,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/OFC-v9.cs3",
-      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.381,
-        "native_matches": []
-      },
-      "priority": "high-priority",
-      "priority_score": 6,
-      "reasons": [
-        "Anime coverage",
-        "Movies / Western TV coverage"
-      ]
-    },
-    {
       "internalName": "OnShort",
       "name": "OnShort",
       "description": "Discover dubbed and subtitled short dramas from multiple platforms and open every available episode on ONShort.",
@@ -817,7 +817,7 @@
         "Anime",
         "Cartoon"
       ],
-      "version": 14,
+      "version": 15,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -1058,7 +1058,7 @@
         "Anime",
         "OVA"
       ],
-      "version": 5,
+      "version": 6,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anilight.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -2176,7 +2176,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 48,
+      "version": 49,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -2223,7 +2223,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 8,
+      "version": 9,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Goojara.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -2835,29 +2835,6 @@
       ]
     },
     {
-      "internalName": "Stream4Liv",
-      "name": "Stream4Liv",
-      "description": "Stream4Liv - Live TV + OTT with landscape cards, portrait OTT Movies, full category picker, Jio STB default, clearkey DASH/HLS",
-      "language": "en",
-      "tvTypes": [
-        "Live",
-        "Movie"
-      ],
-      "version": 10,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Stream4Liv-v10.cs3",
-      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.471,
-        "native_matches": []
-      },
-      "priority": "low-priority",
-      "priority_score": 2,
-      "reasons": [
-        "Movies / Western TV coverage"
-      ]
-    },
-    {
       "internalName": "StremioAddon",
       "name": "StremioAddon",
       "description": "[!] Requires Setup \n- Allows you to use any Stremio addon by pasting their manifest.json url",
@@ -3256,7 +3233,7 @@
       "tvTypes": [
         "Cartoon"
       ],
-      "version": 2,
+      "version": 3,
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Supercartoons.cs3",
       "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
       "overlap": {
@@ -3418,7 +3395,7 @@
       "tvTypes": [
         "Live"
       ],
-      "version": 20,
+      "version": 21,
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/WatchWrestling.cs3",
       "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
       "overlap": {
@@ -3699,28 +3676,6 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.381,
-        "native_matches": []
-      },
-      "priority": "utility-or-review",
-      "priority_score": -3,
-      "reasons": [
-        "Likely utility/live/special-purpose extension"
-      ]
-    },
-    {
-      "internalName": "Live4U",
-      "name": "Live4U",
-      "description": "Live4U - 1,200+ Indian live TV channels: News, Entertainment, Movies, Sports, Kids, Music & more. All sections, landscape posters, infinite scroll, ClearKey DASH + HLS",
-      "language": "en",
-      "tvTypes": [
-        "Live"
-      ],
-      "version": 7,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Live4U-v7.cs3",
-      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.421,
         "native_matches": []
       },
       "priority": "utility-or-review",
@@ -4554,7 +4509,7 @@
         "Anime",
         "Movie"
       ],
-      "version": 28,
+      "version": 29,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {

@@ -7,7 +7,7 @@
   ],
   "keep_unknown_language": false,
   "keep_multilingual": true,
-  "excluded_count": 556,
+  "excluded_count": 559,
   "excluded": [
     {
       "internalName": "3isk",
@@ -63,6 +63,20 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/9kMovies.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "9xFlix",
+      "name": "9xFlix",
+      "source": "Desi Repo",
+      "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/9xFlix.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -175,6 +189,20 @@
         "mx"
       ],
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AngulismoTvProvider.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "AniArsiv",
+      "name": "AniArsiv",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AniArsiv.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -777,6 +805,20 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeWorldIndia.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Animexe",
+      "name": "Animexe",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animexe.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -1620,7 +1662,7 @@
       "normalizedLanguages": [
         "es"
       ],
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v12.cs3",
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v13.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -3082,20 +3124,6 @@
       "reason": "no-allowed-language"
     },
     {
-      "internalName": "FilmizleCH",
-      "name": "FilmizleCH",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleCH.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
       "internalName": "FilmizleHell",
       "name": "FilmizleHell",
       "source": "BigBullApp",
@@ -3493,20 +3521,6 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmDelisi.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "HDFilmDiziIzle",
-      "name": "HDFilmDiziIzle",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmDiziIzle.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -6194,6 +6208,14 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "StreamBoost",
+      "name": "StreamBoost",
+      "source": "Phisher Repo",
+      "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamBoost.cs3",
+      "reason": "unknown-language"
+    },
+    {
       "internalName": "StreamCenter",
       "name": "StreamCenter",
       "source": "doGior's Had Enough",
@@ -6312,6 +6334,20 @@
       "sourceRepo": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json",
       "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/StremioProvider.cs3",
       "reason": "unknown-language"
+    },
+    {
+      "internalName": "SubDubAnime",
+      "name": "SubDubAnime",
+      "source": "Desi Repo",
+      "sourceRepo": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SubDubAnime.cs3",
+      "reason": "no-allowed-language"
     },
     {
       "internalName": "SubscriptionManager",
@@ -7614,7 +7650,7 @@
       "reason": "no-allowed-language"
     }
   ],
-  "unknown_language_metadata_count": 30,
+  "unknown_language_metadata_count": 31,
   "unknown_language_metadata": [
     {
       "internalName": "AniyomiProvider",
@@ -7734,6 +7770,13 @@
       "source": "DieGon Repository",
       "sourceRepo": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/repo.json",
       "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/SleepGuard.cs3"
+    },
+    {
+      "internalName": "StreamBoost",
+      "name": "StreamBoost",
+      "source": "Phisher Repo",
+      "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamBoost.cs3"
     },
     {
       "internalName": "StremioProvider",
