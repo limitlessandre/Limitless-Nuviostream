@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 198,
-  "no_obvious_native_overlap_count": 192,
+  "cloudstream_provider_count": 200,
+  "no_obvious_native_overlap_count": 194,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 6,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -51,7 +51,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 762,
+      "version": 765,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -194,7 +194,7 @@
         "AsianDrama",
         "Anime"
       ],
-      "version": 39,
+      "version": 40,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -320,15 +320,15 @@
     {
       "internalName": "HindiDrama",
       "name": "HindiDrama",
-      "description": "HindiDrama - Hindi-dubbed Korean, Chinese, Japanese & Indian dramas: Top 10, latest episodes, latest added, categories, search & HLS playback",
+      "description": "HindiDrama - Hindi-dubbed Korean, Chinese, Japanese & Indian dramas: Top 10, latest episodes, latest added, categories, search & HLS playback (v10 fixed poster URLs and server-source regex)",
       "language": "en",
       "tvTypes": [
         "AsianDrama",
         "TvSeries",
         "Movie"
       ],
-      "version": 8,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HindiDrama-v8.cs3",
+      "version": 10,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HindiDrama-v10.cs3",
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -353,6 +353,30 @@
       ],
       "version": 10,
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/KissAsian-v10.cs3",
+      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.538,
+        "native_matches": []
+      },
+      "priority": "high-priority",
+      "priority_score": 8,
+      "reasons": [
+        "Asian drama / K-drama coverage",
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "KissAsianTV",
+      "name": "KissAsianTV",
+      "description": "KissAsianTV - Asian dramas & movies with direct HLS",
+      "language": "zh",
+      "tvTypes": [
+        "TvSeries",
+        "Movie"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/KissAsianTV-v1.cs3",
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -487,7 +511,7 @@
         "TvSeries",
         "Movie"
       ],
-      "version": 3,
+      "version": 4,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -615,7 +639,7 @@
         "TvSeries",
         "Anime"
       ],
-      "version": 12,
+      "version": 15,
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
       "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
       "overlap": {
@@ -1144,6 +1168,29 @@
       ]
     },
     {
+      "internalName": "AnimeStream",
+      "name": "AnimeStream",
+      "description": "anime with sub and dub and also multi audio and Donghua",
+      "language": "en",
+      "tvTypes": [
+        "Anime",
+        "AnimeMovie"
+      ],
+      "version": 2,
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeStream.cs3",
+      "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.833,
+        "native_matches": []
+      },
+      "priority": "medium-priority",
+      "priority_score": 4,
+      "reasons": [
+        "Anime coverage"
+      ]
+    },
+    {
       "internalName": "AnimeSuge",
       "name": "AnimeSuge",
       "description": null,
@@ -1411,8 +1458,8 @@
         "Anime",
         "Others"
       ],
-      "version": 13,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Comix-v13.cs3",
+      "version": 15,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Comix-v15.cs3",
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -2982,7 +3029,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 52,
+      "version": 53,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {

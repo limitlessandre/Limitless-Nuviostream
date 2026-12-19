@@ -5,9 +5,9 @@
   "repositories_using_cache": 0,
   "repositories_failed_without_cache": 0,
   "repositories_excluded_as_meta": 1,
-  "raw_plugin_entries": 817,
-  "eligible_plugin_entries_before_dedupe": 219,
-  "unique_plugins": 198,
+  "raw_plugin_entries": 819,
+  "eligible_plugin_entries_before_dedupe": 221,
+  "unique_plugins": 200,
   "duplicate_groups": 19,
   "language_filtered_entries": 559,
   "unknown_language_metadata_entries": 31,
@@ -189,7 +189,7 @@
       "name": "raghav repo",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
       "status": "ok",
-      "plugins": 38,
+      "plugins": 39,
       "verified": false
     },
     {
@@ -210,7 +210,7 @@
       "name": "AllForU",
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
       "status": "ok",
-      "plugins": 47,
+      "plugins": 48,
       "verified": false
     },
     {

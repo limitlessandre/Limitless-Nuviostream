@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **198**  
-No obvious native overlap: **192**  
+Filtered CloudStream providers: **200**  
+No obvious native overlap: **194**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **6**
 
@@ -21,8 +21,9 @@ Exact/alias overlap: **6**
 - **ShowBox** (`ShowBox`) — en; AsianDrama, Anime, TvSeries, Movie — ShowBox (Retrieve the cookie using Login with Google to properly utilize ShowBox.
 - **TorraStream** (`TorraStream`) — en; Movie, Torrent, AsianDrama, TvSeries, Anime — #1 Best Extension – MultiAPI-Based with 4K Torrent Support (Debian) Use Extension Settings
 - **DramaCool** (`DramaCool`) — en; AsianDrama, TvSeries, Movie — Dramacool - Asian Dramas, Movies & K-Shows
-- **HindiDrama** (`HindiDrama`) — en; AsianDrama, TvSeries, Movie — HindiDrama - Hindi-dubbed Korean, Chinese, Japanese & Indian dramas: Top 10, latest episodes, latest added, categories, search & HLS playback
+- **HindiDrama** (`HindiDrama`) — en; AsianDrama, TvSeries, Movie — HindiDrama - Hindi-dubbed Korean, Chinese, Japanese & Indian dramas: Top 10, latest episodes, latest added, categories, search & HLS playback (v10 fixed post...
 - **KissAsian** (`KissAsian`) — zh; TvSeries, Movie — KissAsian - Asian dramas & movies with direct HLS
+- **KissAsianTV** (`KissAsianTV`) — zh; TvSeries, Movie — KissAsianTV - Asian dramas & movies with direct HLS
 - **OneTouchTV** (`OneTouchTV`) — en; AsianDrama, TvSeries — Asian Dramas
 - **Jellyfin** (`Jellyfin`) — en; TvSeries, Anime, Movie, Cartoon — Jellyfin is a Free Software Media System that puts you in control of managing and streaming your media
 - **Nepu** (`Nepu`) — en; Movie, TvSeries, Anime, AnimeMovie, Cartoon — Movies, shows, cartoons and anime in HD
@@ -57,6 +58,7 @@ Exact/alias overlap: **6**
 - **AnimeGG** (`AnimeGG`) — en; Anime, AnimeMovie, OVA — Extracts Anime from Animegg (Subbed & Dubbed)
 - **Animekhor** (`Animekhor`) — zh; AnimeMovie, Anime — Anime and Movies includes (Donghuaword)
 - **AnimePahe** (`AnimePahe`) — en; AnimeMovie, Anime, OVA — Animes (SUB/DUB)
+- **AnimeStream** (`AnimeStream`) — en; Anime, AnimeMovie — anime with sub and dub and also multi audio and Donghua
 - **AnimeSuge** (`AnimeSuge`) — en; Anime, AnimeMovie, OVA
 - **Animetsu** (`Animetsu`) — en; Anime, AnimeMovie — Animetsu - AniList anime catalogue with the site's Home rails, infinite scroll, sub & dub HLS playback
 - **AnimeVillage** (`AnimeVillage`) — en; Anime, AnimeMovie — AnimeVillage - Anime series, movies & OVAs with English subs and dubs (multi-quality HLS)
