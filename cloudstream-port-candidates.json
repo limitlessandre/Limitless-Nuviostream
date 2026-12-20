@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 200,
-  "no_obvious_native_overlap_count": 194,
+  "cloudstream_provider_count": 201,
+  "no_obvious_native_overlap_count": 195,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 6,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -51,7 +51,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 765,
+      "version": 766,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -111,7 +111,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 40,
+      "version": 41,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -194,7 +194,7 @@
         "AsianDrama",
         "Anime"
       ],
-      "version": 40,
+      "version": 41,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -351,8 +351,8 @@
         "TvSeries",
         "Movie"
       ],
-      "version": 10,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/KissAsian-v10.cs3",
+      "version": 11,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/KissAsian-v11.cs3",
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -375,8 +375,8 @@
         "TvSeries",
         "Movie"
       ],
-      "version": 1,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/KissAsianTV-v1.cs3",
+      "version": 2,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/KissAsianTV-v2.cs3",
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -497,6 +497,30 @@
         "Anime coverage",
         "Movies / Western TV coverage",
         "Cartoon coverage"
+      ]
+    },
+    {
+      "internalName": "OneWaves",
+      "name": "1Waves",
+      "description": "1Waves - Movies, TV shows & anime free in HD (multi-server, multi-language, subtitles)",
+      "language": "en",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "version": 3,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/OneWaves-v3.cs3",
+      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.308,
+        "native_matches": []
+      },
+      "priority": "high-priority",
+      "priority_score": 6,
+      "reasons": [
+        "Anime coverage",
+        "Movies / Western TV coverage"
       ]
     },
     {
@@ -663,8 +687,8 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 96,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MovieBox-v96.cs3",
+      "version": 97,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MovieBox-v97.cs3",
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -841,7 +865,7 @@
         "Anime",
         "Cartoon"
       ],
-      "version": 15,
+      "version": 16,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -1223,8 +1247,8 @@
         "Anime",
         "AnimeMovie"
       ],
-      "version": 2,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v2.cs3",
+      "version": 3,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v3.cs3",
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -1246,8 +1270,8 @@
         "Anime",
         "AnimeMovie"
       ],
-      "version": 7,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AnimeVillage-v7.cs3",
+      "version": 8,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AnimeVillage-v8.cs3",
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -2223,7 +2247,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 49,
+      "version": 50,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -3029,7 +3053,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 53,
+      "version": 54,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {

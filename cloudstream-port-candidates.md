@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **200**  
-No obvious native overlap: **194**  
+Filtered CloudStream providers: **201**  
+No obvious native overlap: **195**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **6**
 
@@ -28,6 +28,7 @@ Exact/alias overlap: **6**
 - **Jellyfin** (`Jellyfin`) — en; TvSeries, Anime, Movie, Cartoon — Jellyfin is a Free Software Media System that puts you in control of managing and streaming your media
 - **Nepu** (`Nepu`) — en; Movie, TvSeries, Anime, AnimeMovie, Cartoon — Movies, shows, cartoons and anime in HD
 - **SimklProvider** (`SimklProvider`) — en; AnimeMovie, Anime, OVA, TvSeries, Movie, Documentary, Cartoon — No Streaming. This is just to open the info page of a show from the simkl library
+- **1Waves** (`OneWaves`) — en; Movie, TvSeries — 1Waves - Movies, TV shows & anime free in HD (multi-server, multi-language, subtitles)
 - **AnimeSubs** (`AnimeSubs`) — en; Anime, AnimeMovie, OVA, TvSeries, Movie — Auto-loads styled soft ASS anime subtitles across CloudStream extensions.
 - **AnirexTo** (`AnirexTo`) — en; Movie, TvSeries, Anime, AnimeMovie, OVA, ONA, Special, Others — Anime from anirex.to with sub/dub support. Works on any network.
 - **Chikianimation** (`Chikianimation`) — zh; Movie, Anime — Chikianimation - Donghua (Chinese anime) in multiple subtitles
