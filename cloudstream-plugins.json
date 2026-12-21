@@ -1342,7 +1342,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1158881,
+    "fileSize": 1161044,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1351,19 +1351,19 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3b179a7e420fc5a566b84af57c1a66ce83b9b2aea16105cb42f15db7a7f54a69"
+    "fileHash": "sha256-39262555036a51610526f6084a68ab852ab3f70e1a0402d7331fd824d14e79c6"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
     "status": 1,
-    "version": 14,
+    "version": 15,
     "name": "EclipsiaAnime",
     "internalName": "EclipsiaAnime",
     "authors": [
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 1062978,
+    "fileSize": 1086624,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1375,19 +1375,19 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-f773a3005f6b14958da6183ca0d12cb3299fb9a265db4c8a5dffdb492173a6d3"
+    "fileHash": "sha256-b7d1bd37d9bf981ec27cd9a330dd3dcc43513c5fe266729a0d74ef3241a47eb7"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
     "status": 1,
-    "version": 10,
+    "version": 13,
     "name": "EclipsiaBDIX",
     "internalName": "EclipsiaBDIX",
     "authors": [
       "Eclipsia"
     ],
     "description": "Bangladesh Only",
-    "fileSize": 902758,
+    "fileSize": 921133,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1396,7 +1396,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia-bdix.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0bd33a9d583a9eeb4a0e80bcbf81c141bc873a17ab3d34a8e2f8655027458ca6"
+    "fileHash": "sha256-3b5cb7254301cd15c9646a19d092aad78e3867e20e7cf1af2ea3c7ac77691ea8"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
@@ -2111,14 +2111,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
     "status": 1,
-    "version": 9,
+    "version": 10,
     "name": "LiveSports",
     "internalName": "LiveSports",
     "authors": [
       "Eclipsia"
     ],
     "description": "Live Sports Events",
-    "fileSize": 2983887,
+    "fileSize": 2999375,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2126,7 +2126,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
     "apiVersion": 1,
-    "fileHash": "sha256-301831721755fc54c84cf7608518d5e633843880dad6d85285ff213587e17fe0"
+    "fileHash": "sha256-f422ce90bd94af40dad84ada6de11879d261692e3bd7215a7506c910249fc127"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LIVETVProvider.cs3",
@@ -2628,7 +2628,7 @@
       "Eclipsia"
     ],
     "description": "Netflix, Prime Video, Disney+ & more",
-    "fileSize": 790862,
+    "fileSize": 791258,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2637,7 +2637,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/soryn.png",
     "apiVersion": 1,
-    "fileHash": "sha256-2399e13aed34eeb172609ed5c911994c6d6759b563d398746566015f6080d7b4"
+    "fileHash": "sha256-5ea704f2d56de75e4a00ef21efb2f6d89f64360a7821d46a83e6f4af99bb401c"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija.cs3",
@@ -2730,7 +2730,7 @@
     "fileHash": "sha256-f47f20dd87d25af0231633ef71e393fb0f007d321efa527991a3309b06fc53c0"
   },
   {
-    "version": 12,
+    "version": 15,
     "internalName": "NoirX",
     "name": "NoirX",
     "pluginClassName": "com.allforu.NoirXPlugin",
@@ -2745,11 +2745,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NoirX-v12.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NoirX-v15.cs3",
     "description": "NoirX - Movies & TV shows in HD (multi-language, multi-quality, subtitles)",
     "iconUrl": "https://noirx.me/apple-touch-icon.png",
-    "fileHash": "sha256-802c71ff883f025ce1bc02fc09b1f6adee2db66d80267924299bf65d9fd87b39",
-    "fileSize": 77428
+    "fileHash": "sha256-aae14d643746b7a6b6d38bdcf132f3dddc9e3891ab6d397ef09b2fe5b9b6675b",
+    "fileSize": 80724
   },
   {
     "iconUrl": "https://ntv.st/assets/img/icons/favicon-96x96.png",
@@ -3841,6 +3841,28 @@
     "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/UHDmoviesProvider/icon.png",
     "apiVersion": 1,
     "fileHash": "sha256-325612d9665596faf1d6b48b93d0ceb627e336e9a34874c9744eeff87ea9bbf0"
+  },
+  {
+    "version": 3,
+    "internalName": "UniqueStream",
+    "name": "UniqueStream",
+    "pluginClassName": "com.allforu.UniqueStreamPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "ko",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/UniqueStream-v3.cs3",
+    "description": "UniqueStream - Korean dramas, movies & TV shows in HD (multi-audio, subtitles)",
+    "iconUrl": "https://uniquestream.net/wp-content/uploads/2025/02/cropped-png-192x192.png",
+    "fileHash": "sha256-a0ae3f15aefb92ed28fa412d145e7f61298013503296feb07c61b95a2bc4bda5",
+    "fileSize": 75229
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",

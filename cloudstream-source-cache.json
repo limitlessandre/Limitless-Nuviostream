@@ -191,10 +191,10 @@
     "plugins": [
       {
         "iconUrl": "https://animeon.club/assets/images/short-logo.png",
-        "fileHash": "sha256-fa46689cc0988a0d3e591171a4dea79737fba68858bcdcc477f0fe12936ee780",
+        "fileHash": "sha256-5c3e8a3db53f974002bfea773d0e7ba1fd99927706926908664547b8ac6a08ad",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
-        "fileSize": 144897,
+        "fileSize": 145486,
         "status": 1,
         "language": "uk",
         "authors": [
@@ -206,7 +206,7 @@
           "AnimeMovie",
           "OVA"
         ],
-        "version": 50,
+        "version": 51,
         "internalName": "AnimeONProvider",
         "description": "AnimeON - Дивитися аніме україньскою",
         "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/AnimeONProvider.cs3",
@@ -2012,16 +2012,37 @@
         "fileHash": "sha256-d23c8365b83e0d9cad8655566a65a78ae78d7a10a410ce9fc1de73fe29cba34d"
       },
       {
-        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Motchill.cs3",
         "status": 1,
         "version": 1,
+        "name": "Motchill",
+        "internalName": "Motchill",
+        "authors": [
+          "Phisher98"
+        ],
+        "description": "Motchill - Vietnamese movies & TV series (Vietsub, Thuyết Minh)",
+        "fileSize": 232068,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "vi",
+        "tvTypes": [
+          "Movie",
+          "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=motchilly.shop&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-f80cb5fd3d99eb8c01c1b20f8d5ce64ec91da8e2405004990b2d5f3a9461b7f1"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
+        "status": 1,
+        "version": 2,
         "name": "MovieBlast",
         "internalName": "MovieBlast",
         "authors": [
           "Phisher98"
         ],
         "description": "MovieBlast App",
-        "fileSize": 196245,
+        "fileSize": 197307,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "te",
         "tvTypes": [
@@ -2030,7 +2051,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movieblast.png",
         "apiVersion": 1,
-        "fileHash": "sha256-8998a1534ff986421493691e243c7123607634c4281014109ed8e885540be936"
+        "fileHash": "sha256-22a69b89ff3a87773594e1debd3554e78933a3383ff48b2757364dbab24a9ad3"
       },
       {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
@@ -2438,6 +2459,27 @@
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Ringz.png",
         "apiVersion": 1,
         "fileHash": "sha256-9e4e31be10ae35bc65245382653460f89cc2766a9fa6d2b13e867eb4d33772be"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RoPhim.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "RoPhim",
+        "internalName": "RoPhim",
+        "authors": [
+          "Phisher98"
+        ],
+        "description": "RoPhim - Vietnamese movies & TV series (Vietsub, Thuyết Minh)",
+        "fileSize": 218699,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "vi",
+        "tvTypes": [
+          "Movie",
+          "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=rophim.net&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-1700c2a8ca032e6d1a81beea5207719b60c1783ece13e49a09a8e42794dcb6a0"
       },
       {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
@@ -2946,6 +2988,26 @@
     "description": "All Language Contents",
     "plugins": [
       {
+        "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/AK47SportsProvider/logo.png",
+        "fileHash": "sha256-0289e1489ed34f9f7b0d76956ab65eec36bcc95b4d5af6d57ff7cbfa3edadae5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 119744,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+          "NivinCNC"
+        ],
+        "tvTypes": [
+          "Live"
+        ],
+        "version": 3,
+        "internalName": "AK47SportsProvider",
+        "description": "Watch Live TV channels & sports via AK47Sports",
+        "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/AK47SportsProvider.cs3",
+        "name": "AK47SportsProvider"
+      },
+      {
         "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
         "fileHash": "sha256-5ce4df1afde0bff6ebb41926c9ef1b70293117d1b50e9045315ef23d2cfebc03",
         "apiVersion": 1,
@@ -3157,6 +3219,26 @@
         "name": "CNC Verse Mobile"
       },
       {
+        "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/CrexiFyProvider/logo.png",
+        "fileHash": "sha256-d15f1bfaf1dbaa52430199f8964d94abdc090d92e1981948e9fd3b7c6b50abd0",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 121836,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+          "NivinCNC"
+        ],
+        "tvTypes": [
+          "Live"
+        ],
+        "version": 2,
+        "internalName": "CrexiFyProvider",
+        "description": "Watch Live TV channels & sports via CrexiFy TV",
+        "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CrexiFyProvider.cs3",
+        "name": "CrexiFyProvider"
+      },
+      {
         "iconUrl": "https://cricfy.pro/wp-content/uploads/2024/11/cropped-cricfytv-2.png",
         "fileHash": "sha256-422c6458a196043b6816496b7bb30da90ffc3f7f3b7ed1d8d087cc91d48b336d",
         "apiVersion": 1,
@@ -3276,6 +3358,26 @@
         "description": "Indian Multi-language HD Provider",
         "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/EinthusanProvider.cs3",
         "name": "EinthusanProvider"
+      },
+      {
+        "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/GeeSportsProvider/logo.png",
+        "fileHash": "sha256-3476964d95936d4998748afd41edc6a8b7bec144bf47833dbb220b9d94773351",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 119464,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+          "NivinCNC"
+        ],
+        "tvTypes": [
+          "Live"
+        ],
+        "version": 2,
+        "internalName": "GeeSportsProvider",
+        "description": "Watch Live TV channels & sports via GeeSports",
+        "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/GeeSportsProvider.cs3",
+        "name": "GeeSportsProvider"
       },
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=goldenaudiobook.com/&sz=%size%",
@@ -3612,10 +3714,10 @@
       },
       {
         "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/PlayZTVProvider/logo.jpg",
-        "fileHash": "sha256-d86ed58c984a19128a5d4e138b039b870ac4e1b760b3aa1b8499f1a0fe1eb10b",
+        "fileHash": "sha256-c0c54adcfc1b90671377acec89a155a01b4c314316479e00f60cf721f96a934f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-        "fileSize": 118938,
+        "fileSize": 121444,
         "status": 1,
         "language": "ta",
         "authors": [
@@ -3624,7 +3726,7 @@
         "tvTypes": [
           "Live"
         ],
-        "version": 50,
+        "version": 52,
         "internalName": "PlayZTVProvider",
         "description": "Watch Live TV channels & sports via PlayZTV",
         "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
@@ -3737,10 +3839,10 @@
       },
       {
         "iconUrl": "https://sportzxlive.com/wp-content/uploads/2026/04/cropped-logo-1-2048x1611-1-1024x806.png",
-        "fileHash": "sha256-814950e65834e929d8d3eb66fa4c50223bbd9c3c786188a3ba934d4e185d6ab4",
+        "fileHash": "sha256-0491ac9ab8d8e0e2dd2af458ce24ab648734d1b2fe1e95c4270e9c7fa14151f9",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-        "fileSize": 123794,
+        "fileSize": 125077,
         "status": 1,
         "language": "ta",
         "authors": [
@@ -3749,7 +3851,7 @@
         "tvTypes": [
           "Live"
         ],
-        "version": 33,
+        "version": 35,
         "internalName": "SportzxProvider",
         "description": "Watch Live Sports Events via SportzX",
         "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SportzxProvider.cs3",
@@ -5087,14 +5189,14 @@
       {
         "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/TukTukcima.cs3",
         "status": 1,
-        "version": 2,
+        "version": 3,
         "name": "Tuktukcima",
         "internalName": "TukTukcima",
         "authors": [
           "Abodabodd"
         ],
         "description": "",
-        "fileSize": 42931,
+        "fileSize": 43654,
         "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
         "language": "ar",
         "tvTypes": [
@@ -5103,7 +5205,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ10TEG3tTtkEF9_g3IslEP3xs0wx9EVhBs7b_H5M1gpg&s=10",
         "apiVersion": 1,
-        "fileHash": "sha256-c3269d7f149e53773adb026be70248cb9f88581f1eb9a7df8d670057e7bd1a31"
+        "fileHash": "sha256-2ed068ac49c7f2c7d524f9732b151aaff2472caf9379d19ac2b61d47a2d845f6"
       },
       {
         "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/TuniflexBlog.cs3",
@@ -10620,10 +10722,10 @@
       },
       {
         "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkAnimeSama.png",
-        "fileHash": "sha256-7fce343bd8ca86a7352dea24420dad1d0dd65740bb6b642dd167ee21b1a451f4",
+        "fileHash": "sha256-9b670ca2d62c6ff0323d872c9db1baa78d5cbc485bcb447b45d3a9f569714bab",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-        "fileSize": 154762,
+        "fileSize": 163970,
         "status": 3,
         "language": "fr",
         "authors": [
@@ -10633,7 +10735,7 @@
           "Anime",
           "AnimeMovie"
         ],
-        "version": 26,
+        "version": 32,
         "internalName": "AnimeSama",
         "description": "Anime-Sama · séries, films, OAV et séries dérivées en VF et VOSTFR",
         "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AnimeSama.cs3",
@@ -10641,10 +10743,10 @@
       },
       {
         "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkFlemmix.png",
-        "fileHash": "sha256-64df167145affea30f6082c9af297051c5d5432c6cb60c950e57396a8291b1c2",
+        "fileHash": "sha256-05e966362b61706e942399a7a51731b1079cb0b7c70d764d508b274fc2a14bfe",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-        "fileSize": 205371,
+        "fileSize": 206316,
         "status": 3,
         "language": "fr",
         "authors": [
@@ -10654,7 +10756,7 @@
           "Movie",
           "TvSeries"
         ],
-        "version": 67,
+        "version": 68,
         "internalName": "Flemmix",
         "description": "Flemmix/Wiflix · WebView : appui Android neutre avant dézoom automatique, repli par scroll, masquée/non interactive au choix, épisodes VF/VOSTFR, sources VF et VOSTFR séparées, priorité VF, WebView fiche uniquement pour découvrir les adresses, extraction HTTP native parallèle et unique, aucune source WebView, lecture native",
         "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/Flemmix.cs3",
@@ -10730,7 +10832,7 @@
         "fileSize": 70210
       },
       {
-        "version": 12,
+        "version": 15,
         "internalName": "NoirX",
         "name": "NoirX",
         "pluginClassName": "com.allforu.NoirXPlugin",
@@ -10745,11 +10847,11 @@
           "TvSeries"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NoirX-v12.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NoirX-v15.cs3",
         "description": "NoirX - Movies & TV shows in HD (multi-language, multi-quality, subtitles)",
         "iconUrl": "https://noirx.me/apple-touch-icon.png",
-        "fileHash": "sha256-802c71ff883f025ce1bc02fc09b1f6adee2db66d80267924299bf65d9fd87b39",
-        "fileSize": 77428
+        "fileHash": "sha256-aae14d643746b7a6b6d38bdcf132f3dddc9e3891ab6d397ef09b2fe5b9b6675b",
+        "fileSize": 80724
       },
       {
         "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/moviebox.png",
@@ -11420,6 +11522,28 @@
         "fileSize": 73416
       },
       {
+        "version": 3,
+        "internalName": "UniqueStream",
+        "name": "UniqueStream",
+        "pluginClassName": "com.allforu.UniqueStreamPlugin",
+        "status": 1,
+        "apiVersion": 1,
+        "language": "ko",
+        "authors": [
+          "AllForU"
+        ],
+        "tvTypes": [
+          "Movie",
+          "TvSeries"
+        ],
+        "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/UniqueStream-v3.cs3",
+        "description": "UniqueStream - Korean dramas, movies & TV shows in HD (multi-audio, subtitles)",
+        "iconUrl": "https://uniquestream.net/wp-content/uploads/2025/02/cropped-png-192x192.png",
+        "fileHash": "sha256-a0ae3f15aefb92ed28fa412d145e7f61298013503296feb07c61b95a2bc4bda5",
+        "fileSize": 75229
+      },
+      {
         "version": 11,
         "internalName": "TamilTvToons",
         "name": "TamilTvToons",
@@ -11536,7 +11660,7 @@
         "fileSize": 85670
       },
       {
-        "version": 13,
+        "version": 19,
         "internalName": "Cinebetix",
         "name": "Cinebetix",
         "pluginClassName": "com.allforu.CinebetixPlugin",
@@ -11554,11 +11678,11 @@
           "Live"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v13.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v19.cs3",
         "description": "Cinebetix - Peliculas, series, anime y TV en vivo (Latino). Incluye verificacion Cloudflare con raton virtual para Android TV y control remoto.",
         "iconUrl": "https://www.cinebetix.com/icon-512.png",
-        "fileHash": "sha256-8779556ae9756c5f8f3c506af78e0c55363e6c9bd0fb671f93a9198480c90f8a",
-        "fileSize": 95199
+        "fileHash": "sha256-3d7b314caa18cb6e9c27fd5f2185a1c9508e023cc531080ccf4b3a58cdd45a5a",
+        "fileSize": 137378
       },
       {
         "version": 9,
@@ -12826,14 +12950,14 @@
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MoviesMod.cs3",
         "status": 1,
-        "version": 2,
+        "version": 3,
         "name": "MoviesMod",
         "internalName": "MoviesMod",
         "authors": [
           "Faisal"
         ],
         "description": "MoviesMod Plugin Includes TopMovies From UhdMovies Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 4K —",
-        "fileSize": 55682,
+        "fileSize": 58211,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -12842,7 +12966,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/moviesmod.png",
         "apiVersion": 1,
-        "fileHash": "sha256-24a72dfda6ca60e4acd4687a6fe1167b60079cd30c436d04fda7612bb9e8548d"
+        "fileHash": "sha256-d2361ce81633e1ae7ac520e933fe5c7efed24996c2cd2ed5cfe9205a3188795e"
       },
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/NetMovie.cs3",
@@ -12937,14 +13061,14 @@
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
         "status": 1,
-        "version": 105,
+        "version": 107,
         "name": "StreamHubOne",
         "internalName": "StreamHubOne",
         "authors": [
           "Faisal"
         ],
         "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-        "fileSize": 1792391,
+        "fileSize": 1808751,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -12956,7 +13080,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-31cfd495a3f756131dfb133372abbb11768234ef29a79b14bedd68da564c26a9"
+        "fileHash": "sha256-80044a5a44df52cd28f30c655e2c1f4ed539ae263802e990a9848129ab9176e3"
       },
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SubDubAnime.cs3",
@@ -13070,6 +13194,28 @@
         "fileHash": "sha256-9d594b8a0d4480c7b0654b7eaaf40636f3cf0461dbc80b72f4a8da1b6f0d983a"
       },
       {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ToonWorldForAll.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "ToonWorldForAll",
+        "internalName": "ToonWorldForAll",
+        "authors": [
+          "Faisal"
+        ],
+        "description": "ToonWorld4All:- Biggest Collection of Dubbed Anime",
+        "fileSize": 89558,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "hi",
+        "tvTypes": [
+          "Movie",
+          "TvSeries",
+          "Anime"
+        ],
+        "iconUrl": "https://toonworld4all.me/wp-content/uploads/2025/08/cropped-Toon-World-New-Logo-Image-Aug-15-2025-12_52_45-AM-192x192.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-a6437ba966e6d040f9ac1fa5a3597e6666cf410f4211e167648bad70f85aa25d"
+      },
+      {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/vegamovies.cs3",
         "status": 1,
         "version": 21,
@@ -13116,14 +13262,14 @@
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz.cs3",
         "status": 1,
-        "version": 2,
+        "version": 3,
         "name": "ZeeFliz",
         "internalName": "ZeeFliz",
         "authors": [
           "Faisal"
         ],
         "description": "ZeeFliz: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p",
-        "fileSize": 83333,
+        "fileSize": 83547,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -13132,7 +13278,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/zeefliz.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-023ca5f0780f3fa692a8232ad152ca5ce321c260843c39210039b0ce046cf193"
+        "fileHash": "sha256-8858271d5471b0732d1508dc81064623f85a42ccf0f13316565fd1adec88563f"
       },
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz4k.cs3",
@@ -13171,7 +13317,7 @@
           "Eclipsia"
         ],
         "description": "Curated collection of Providers",
-        "fileSize": 1158881,
+        "fileSize": 1161044,
         "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
         "language": "en",
         "tvTypes": [
@@ -13180,19 +13326,19 @@
         ],
         "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
         "apiVersion": 1,
-        "fileHash": "sha256-3b179a7e420fc5a566b84af57c1a66ce83b9b2aea16105cb42f15db7a7f54a69"
+        "fileHash": "sha256-39262555036a51610526f6084a68ab852ab3f70e1a0402d7331fd824d14e79c6"
       },
       {
         "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
         "status": 1,
-        "version": 14,
+        "version": 15,
         "name": "EclipsiaAnime",
         "internalName": "EclipsiaAnime",
         "authors": [
           "Eclipsia"
         ],
         "description": "AniList & Kitsu Catalog with Anime Providers",
-        "fileSize": 1062978,
+        "fileSize": 1086624,
         "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
         "language": "en",
         "tvTypes": [
@@ -13204,19 +13350,19 @@
         ],
         "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
         "apiVersion": 1,
-        "fileHash": "sha256-f773a3005f6b14958da6183ca0d12cb3299fb9a265db4c8a5dffdb492173a6d3"
+        "fileHash": "sha256-b7d1bd37d9bf981ec27cd9a330dd3dcc43513c5fe266729a0d74ef3241a47eb7"
       },
       {
         "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
         "status": 1,
-        "version": 10,
+        "version": 13,
         "name": "EclipsiaBDIX",
         "internalName": "EclipsiaBDIX",
         "authors": [
           "Eclipsia"
         ],
         "description": "Bangladesh Only",
-        "fileSize": 902758,
+        "fileSize": 921133,
         "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
         "language": "en",
         "tvTypes": [
@@ -13225,19 +13371,19 @@
         ],
         "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia-bdix.png",
         "apiVersion": 1,
-        "fileHash": "sha256-0bd33a9d583a9eeb4a0e80bcbf81c141bc873a17ab3d34a8e2f8655027458ca6"
+        "fileHash": "sha256-3b5cb7254301cd15c9646a19d092aad78e3867e20e7cf1af2ea3c7ac77691ea8"
       },
       {
         "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
         "status": 1,
-        "version": 9,
+        "version": 10,
         "name": "LiveSports",
         "internalName": "LiveSports",
         "authors": [
           "Eclipsia"
         ],
         "description": "Live Sports Events",
-        "fileSize": 2983887,
+        "fileSize": 2999375,
         "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
         "language": "en",
         "tvTypes": [
@@ -13245,7 +13391,7 @@
         ],
         "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
         "apiVersion": 1,
-        "fileHash": "sha256-301831721755fc54c84cf7608518d5e633843880dad6d85285ff213587e17fe0"
+        "fileHash": "sha256-f422ce90bd94af40dad84ada6de11879d261692e3bd7215a7506c910249fc127"
       },
       {
         "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
@@ -13257,7 +13403,7 @@
           "Eclipsia"
         ],
         "description": "Netflix, Prime Video, Disney+ & more",
-        "fileSize": 790862,
+        "fileSize": 791258,
         "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
         "language": "en",
         "tvTypes": [
@@ -13266,7 +13412,7 @@
         ],
         "iconUrl": "https://cs.eclipsia.dpdns.org/icons/soryn.png",
         "apiVersion": 1,
-        "fileHash": "sha256-2399e13aed34eeb172609ed5c911994c6d6759b563d398746566015f6080d7b4"
+        "fileHash": "sha256-5ea704f2d56de75e4a00ef21efb2f6d89f64360a7821d46a83e6f4af99bb401c"
       }
     ]
   },
@@ -13818,10 +13964,30 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-8a1242dc3b5c2de5f7f1b4b16c12fa7c9ee3eff9456ebc224349e4302c6e8070",
+        "fileHash": "sha256-e2133e1628d0198fbf3ec81fe37793c68f2eeea10134ed785ec439f9c2c5ecea",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 198016,
+        "fileSize": 209147,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+          "F0Rextasy"
+        ],
+        "tvTypes": [
+          "AsianDrama"
+        ],
+        "version": 20,
+        "internalName": "AsyaFanatikleri",
+        "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
+        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFanatikleri.cs3",
+        "name": "AsyaFanatikleri"
+      },
+      {
+        "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "fileHash": "sha256-4d1884a4b15788eece5accff757f3d204e0cad20a2f9be4855dfd0d23543edda",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+        "fileSize": 198761,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -13831,7 +13997,7 @@
           "AsianDrama",
           "Movie"
         ],
-        "version": 10,
+        "version": 11,
         "internalName": "AsyaFilmIzle",
         "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFilmIzle.cs3",
@@ -14020,10 +14186,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-b0c692bba81ecf459147d131b85a550e886c50271d5ede6e68dcf48414568e41",
+        "fileHash": "sha256-304d9484910b82a13dbb6a693bd7cdbaf9ce5cb7f03104638750500f27adaa48",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 323829,
+        "fileSize": 323843,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -14032,7 +14198,7 @@
         "tvTypes": [
           "Live"
         ],
-        "version": 37,
+        "version": 38,
         "internalName": "CanliTV",
         "description": "Türkiye canlı TV kanalları.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3",
@@ -14078,6 +14244,26 @@
         "description": "Türkçe çizgi dizi, anime ve film arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiVeDizi.cs3",
         "name": "CizgiVeDizi"
+      },
+      {
+        "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "fileHash": "sha256-e99a08b2531a1f5929a6d00316200797b960a4b63e52ba9e4744ec2817c8cf74",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+        "fileSize": 222248,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+          "F0Rextasy"
+        ],
+        "tvTypes": [
+          "Cartoon"
+        ],
+        "version": 30,
+        "internalName": "Cizgimax",
+        "description": "Türkçe çizgi film, anime ve dizi arşivi.",
+        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Cizgimax.cs3",
+        "name": "Cizgimax"
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -14163,10 +14349,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-43350f42b107b0143a70c5bd798c2505ed8b96a9a2715e2a64cb21c5d0012a18",
+        "fileHash": "sha256-0613e18ca82866283b9b113d3570d26582a5a19d2f89711a5578d31ebb971387",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 207135,
+        "fileSize": 209805,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -14175,7 +14361,7 @@
         "tvTypes": [
           "TvSeries"
         ],
-        "version": 15,
+        "version": 16,
         "internalName": "DiziAbi",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziAbi.cs3",
@@ -14431,10 +14617,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-d2ce6c185c2ff70130c09227546f3dc2972e07f56e3e9e22596db407b1981481",
+        "fileHash": "sha256-01073c7cb2e6f63ba7560b3f28690091f20d20a941648f6a897784e7e0ce3dc9",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 205266,
+        "fileSize": 207369,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -14444,7 +14630,7 @@
           "Movie",
           "TvSeries"
         ],
-        "version": 7,
+        "version": 8,
         "internalName": "DiziSol",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziSol.cs3",
@@ -14512,10 +14698,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-cddfd05071650bd584e27770163382ddc829ad911ee2e1c10069f4578224d600",
+        "fileHash": "sha256-018daf9fe6d0e986870e0c47a553e9d88a3a12fc847f5b4ffe88935f3ed1502d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 194232,
+        "fileSize": 194234,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -14524,7 +14710,7 @@
         "tvTypes": [
           "Movie"
         ],
-        "version": 15,
+        "version": 16,
         "internalName": "Dizibaba",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibaba.cs3",
@@ -14673,7 +14859,7 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-ba4bffc1d0fc477869ab0da9a0e6ebc15a09db755374632acbe62ffe4eaaa974",
+        "fileHash": "sha256-95889db590f060a9bc5b76f53366f3b2d64389a762f005a240997b6db0578115",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
         "fileSize": 213852,
@@ -14685,7 +14871,7 @@
         "tvTypes": [
           "TvSeries"
         ],
-        "version": 27,
+        "version": 28,
         "internalName": "Dizilla",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilla.cs3",
@@ -14937,10 +15123,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-760f2cfa72e98bf994ae1e79da5b2ef6bdb71978c033f9f846c2b5fe022980ed",
+        "fileHash": "sha256-84ad78c24bdae0853ea62c7135616f74815e1c1943dec7321f462818102cacbe",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 194870,
+        "fileSize": 194880,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -14949,7 +15135,7 @@
         "tvTypes": [
           "Movie"
         ],
-        "version": 15,
+        "version": 16,
         "internalName": "FilmModu",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmModu.cs3",
@@ -15163,10 +15349,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-deabd7b1f3afb556d6736ee11dbc919b02661c189ae8e81d9ea010d66540069e",
+        "fileHash": "sha256-4fdc37bc2b44281377978e9e6df63ad5a78d423cdc1a23df67cf78870796dcee",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 263026,
+        "fileSize": 265103,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -15176,7 +15362,7 @@
           "Movie",
           "TvSeries"
         ],
-        "version": 37,
+        "version": 38,
         "internalName": "HDFilmCehennemi",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi.cs3",
@@ -15223,6 +15409,27 @@
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmDelisi.cs3",
         "name": "HDFilmDelisi"
+      },
+      {
+        "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "fileHash": "sha256-32bfbd258d2ae7f9f89295ad94609128757e75ea4d129de523a42b07af5518d5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+        "fileSize": 230891,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+          "F0Rextasy"
+        ],
+        "tvTypes": [
+          "Movie",
+          "TvSeries"
+        ],
+        "version": 24,
+        "internalName": "HDFilmDiziIzle",
+        "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmDiziIzle.cs3",
+        "name": "HDFilmDiziIzle"
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -15309,10 +15516,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-0efc20f8041a68a460c991f5dd62bdd040513ca2a05f9242b5d39c20a0947255",
+        "fileHash": "sha256-95dba60f99794fde43e9c1d4a85efee15fdb3fb080624142fcdae530a5e28ac9",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 214091,
+        "fileSize": 215169,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -15321,7 +15528,7 @@
         "tvTypes": [
           "Movie"
         ],
-        "version": 19,
+        "version": 20,
         "internalName": "JetFilmizle",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/JetFilmizle.cs3",
@@ -15407,6 +15614,27 @@
         "description": "Türkçe dublaj ve altyazılı kült film arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kultfilmler.cs3",
         "name": "Kultfilmler"
+      },
+      {
+        "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "fileHash": "sha256-0c2b8cb8f9c486908c9afda62f2795d474b45a9d05aca4ace770b5b8891b9a13",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+        "fileSize": 205206,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+          "F0Rextasy"
+        ],
+        "tvTypes": [
+          "Movie",
+          "TvSeries"
+        ],
+        "version": 13,
+        "internalName": "LiderFilm",
+        "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LiderFilm.cs3",
+        "name": "LiderFilm"
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -15798,10 +16026,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-d8102b9bd4837c330a7053f899143c147792093e6ac7c2c564356d8d2cdfff83",
+        "fileHash": "sha256-d35fc3c67b339215cb6ad4af79d92e86ae4169f701883484bdd6cb2578af179b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 197680,
+        "fileSize": 197710,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -15810,7 +16038,7 @@
         "tvTypes": [
           "Movie"
         ],
-        "version": 12,
+        "version": 13,
         "internalName": "SinemaCX",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SinemaCX.cs3",

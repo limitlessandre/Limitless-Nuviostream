@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 201,
-  "no_obvious_native_overlap_count": 195,
+  "cloudstream_provider_count": 202,
+  "no_obvious_native_overlap_count": 196,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 6,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -415,6 +415,30 @@
       ]
     },
     {
+      "internalName": "UniqueStream",
+      "name": "UniqueStream",
+      "description": "UniqueStream - Korean dramas, movies & TV shows in HD (multi-audio, subtitles)",
+      "language": "ko",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "version": 3,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/UniqueStream-v3.cs3",
+      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.5,
+        "native_matches": []
+      },
+      "priority": "high-priority",
+      "priority_score": 8,
+      "reasons": [
+        "Asian drama / K-drama coverage",
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
       "internalName": "Jellyfin",
       "name": "Jellyfin",
       "description": "Jellyfin is a Free Software Media System that puts you in control of managing and streaming your media",
@@ -616,7 +640,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 14,
+      "version": 15,
       "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {
@@ -2201,7 +2225,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 10,
+      "version": 13,
       "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {
@@ -2661,8 +2685,8 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 12,
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NoirX-v12.cs3",
+      "version": 15,
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NoirX-v15.cs3",
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -3763,7 +3787,7 @@
       "tvTypes": [
         "Live"
       ],
-      "version": 9,
+      "version": 10,
       "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {

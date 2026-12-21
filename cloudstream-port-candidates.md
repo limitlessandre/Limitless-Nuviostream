@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **201**  
-No obvious native overlap: **195**  
+Filtered CloudStream providers: **202**  
+No obvious native overlap: **196**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **6**
 
@@ -25,6 +25,7 @@ Exact/alias overlap: **6**
 - **KissAsian** (`KissAsian`) — zh; TvSeries, Movie — KissAsian - Asian dramas & movies with direct HLS
 - **KissAsianTV** (`KissAsianTV`) — zh; TvSeries, Movie — KissAsianTV - Asian dramas & movies with direct HLS
 - **OneTouchTV** (`OneTouchTV`) — en; AsianDrama, TvSeries — Asian Dramas
+- **UniqueStream** (`UniqueStream`) — ko; Movie, TvSeries — UniqueStream - Korean dramas, movies & TV shows in HD (multi-audio, subtitles)
 - **Jellyfin** (`Jellyfin`) — en; TvSeries, Anime, Movie, Cartoon — Jellyfin is a Free Software Media System that puts you in control of managing and streaming your media
 - **Nepu** (`Nepu`) — en; Movie, TvSeries, Anime, AnimeMovie, Cartoon — Movies, shows, cartoons and anime in HD
 - **SimklProvider** (`SimklProvider`) — en; AnimeMovie, Anime, OVA, TvSeries, Movie, Documentary, Cartoon — No Streaming. This is just to open the info page of a show from the simkl library
