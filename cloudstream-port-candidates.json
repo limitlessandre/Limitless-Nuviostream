@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 202,
-  "no_obvious_native_overlap_count": 196,
+  "cloudstream_provider_count": 211,
+  "no_obvious_native_overlap_count": 205,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 6,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -629,6 +629,32 @@
       ]
     },
     {
+      "internalName": "Cno",
+      "name": "Cno",
+      "description": "Cno - Movies and TV shows with stream and download support",
+      "language": "en",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime",
+        "AnimeMovie"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Cno.cs3",
+      "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.0,
+        "native_matches": []
+      },
+      "priority": "high-priority",
+      "priority_score": 6,
+      "reasons": [
+        "Anime coverage",
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
       "internalName": "EclipsiaAnime",
       "name": "EclipsiaAnime",
       "description": "AniList & Kitsu Catalog with Anime Providers",
@@ -687,12 +713,36 @@
         "TvSeries",
         "Anime"
       ],
-      "version": 18,
+      "version": 19,
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
       "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.364,
+        "native_matches": []
+      },
+      "priority": "high-priority",
+      "priority_score": 6,
+      "reasons": [
+        "Anime coverage",
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "Kototv",
+      "name": "Kototv",
+      "description": "Anime dizileri ve bölümleri — Koto (İngilizce altyazı/dublaj).",
+      "language": "en",
+      "tvTypes": [
+        "Anime",
+        "TvSeries"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
+      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.211,
         "native_matches": []
       },
       "priority": "high-priority",
@@ -1177,7 +1227,7 @@
         "AnimeMovie",
         "Anime"
       ],
-      "version": 17,
+      "version": 18,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -1963,6 +2013,29 @@
       ]
     },
     {
+      "internalName": "Arc018",
+      "name": "Arc018",
+      "description": "Yabancı film ve dizi arşivi (arc018).",
+      "language": "en",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
+      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.154,
+        "native_matches": []
+      },
+      "priority": "low-priority",
+      "priority_score": 2,
+      "reasons": [
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
       "internalName": "AreaDocumentalProvider",
       "name": "AreaDocumentalProvider",
       "description": null,
@@ -1977,6 +2050,52 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.476,
+        "native_matches": []
+      },
+      "priority": "low-priority",
+      "priority_score": 2,
+      "reasons": [
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "Atlantic",
+      "name": "Atlantic",
+      "description": "Atlantic — TMDB kataloğu ve vixsrc oynatıcısıyla İngilizce film ve diziler.",
+      "language": "en",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
+      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.417,
+        "native_matches": []
+      },
+      "priority": "low-priority",
+      "priority_score": 2,
+      "reasons": [
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "B98tv",
+      "name": "B98tv",
+      "description": "klasik çizgi film arşivi (doğrudan MP4 akışları).",
+      "language": "en",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/B98tv.cs3",
+      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.222,
         "native_matches": []
       },
       "priority": "low-priority",
@@ -2185,6 +2304,28 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.364,
+        "native_matches": []
+      },
+      "priority": "low-priority",
+      "priority_score": 2,
+      "reasons": [
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "Easterneuropeanmovies",
+      "name": "Easterneuropeanmovies",
+      "description": "Doğu Avrupa sineması film arşivi (İngilizce altyazılı).",
+      "language": "en",
+      "tvTypes": [
+        "Movie"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Easterneuropeanmovies.cs3",
+      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.432,
         "native_matches": []
       },
       "priority": "low-priority",
@@ -2539,6 +2680,29 @@
       ]
     },
     {
+      "internalName": "Movie4",
+      "name": "Movie4",
+      "description": "4Movie İngilizce film ve dizi arşivi.",
+      "language": "en",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
+      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.316,
+        "native_matches": []
+      },
+      "priority": "low-priority",
+      "priority_score": 2,
+      "reasons": [
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
       "internalName": "MovieLinkBD",
       "name": "MovieLinkBD",
       "description": "The MovieLinkBD source only, powered by the PlavioHD addon.",
@@ -2769,6 +2933,28 @@
       ]
     },
     {
+      "internalName": "Pinoymoviepedia",
+      "name": "Pinoymoviepedia",
+      "description": "Filipin film arşivi — Tagalog dublajlı filmler.",
+      "language": "en",
+      "tvTypes": [
+        "Movie"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Pinoymoviepedia.cs3",
+      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.375,
+        "native_matches": []
+      },
+      "priority": "low-priority",
+      "priority_score": 2,
+      "reasons": [
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
       "internalName": "Play4u",
       "name": "Play4u",
       "description": "Play4u - Movies and series with multi-language audio and quality options",
@@ -2828,6 +3014,28 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.308,
+        "native_matches": []
+      },
+      "priority": "low-priority",
+      "priority_score": 2,
+      "reasons": [
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "Retroflix",
+      "name": "Retroflix",
+      "description": "Kamu malı eski filmler, çizgi filmler ve belgeseller arşivi.",
+      "language": "en",
+      "tvTypes": [
+        "Movie"
+      ],
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
+      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.471,
         "native_matches": []
       },
       "priority": "low-priority",
@@ -3443,26 +3651,6 @@
       "reasons": []
     },
     {
-      "internalName": "Streamed",
-      "name": "Streamed",
-      "description": "Streamed ile Canlı Spor Yayınlarını İzleyebilirsiniz.",
-      "language": "en",
-      "tvTypes": [
-        "Live"
-      ],
-      "version": 31,
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Streamed.cs3",
-      "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.667,
-        "native_matches": []
-      },
-      "priority": "utility-or-review",
-      "priority_score": 0,
-      "reasons": []
-    },
-    {
       "internalName": "TVGarden",
       "name": "TVGarden",
       "description": "With TVGarden, you can watch the local and legal channels you are looking for from both domestic and international sources.",
@@ -3511,7 +3699,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 62,
+      "version": 64,
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
       "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
       "overlap": {
@@ -3737,7 +3925,7 @@
     {
       "internalName": "Footballia",
       "name": "Footballia",
-      "description": "1950’lerden günümüze… 40.000’den fazla maç ve 100.000’den fazla oyuncu.",
+      "description": "From the 1950s to today… over 40,000 matches and 100,000 players.",
       "language": "en",
       "tvTypes": [
         "Live"
@@ -3947,6 +4135,28 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.429,
+        "native_matches": []
+      },
+      "priority": "utility-or-review",
+      "priority_score": -3,
+      "reasons": [
+        "Likely utility/live/special-purpose extension"
+      ]
+    },
+    {
+      "internalName": "Streamed",
+      "name": "Streamed",
+      "description": "Watch live sports broadcasts with Streamed.",
+      "language": "en",
+      "tvTypes": [
+        "Live"
+      ],
+      "version": 31,
+      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Streamed.cs3",
+      "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.667,
         "native_matches": []
       },
       "priority": "utility-or-review",
@@ -4724,7 +4934,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 10,
+      "version": 11,
       "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {

@@ -7,7 +7,7 @@
   ],
   "keep_unknown_language": false,
   "keep_multilingual": true,
-  "excluded_count": 573,
+  "excluded_count": 639,
   "excluded": [
     {
       "internalName": "3isk",
@@ -222,6 +222,20 @@
     {
       "internalName": "Anichin",
       "name": "Anichin",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anichin.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Anichin",
+      "name": "Anichin",
       "source": "Indostream Repo",
       "sourceRepo": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/repo.json",
       "language": [
@@ -231,6 +245,48 @@
         "id"
       ],
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Anichin.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "AniHQ",
+      "name": "AniHQ",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AniHQ.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Anikage",
+      "name": "Anikage",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anikage.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "AniKare",
+      "name": "AniKare",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AniKare.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -301,6 +357,20 @@
         "ar"
       ],
       "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Anime4up.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Anime9",
+      "name": "Anime9",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anime9.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -427,6 +497,20 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Animeflv",
+      "name": "Animeflv",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animeflv.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -836,6 +920,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Animexin",
+      "name": "Animexin",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animexin.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "AnimeYTX",
       "name": "AnimeYTX",
       "source": "cs-karma",
@@ -911,6 +1009,20 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anizm.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Anizume",
+      "name": "Anizume",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anizume.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -1286,6 +1398,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "BelgeselIzlesene",
+      "name": "BelgeselIzlesene",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BelgeselIzlesene.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "BelgeselX",
       "name": "BelgeselX",
       "source": "BigBullApp",
@@ -1325,6 +1451,20 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BigBullPremium.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "BiluTV",
+      "name": "BiluTV",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BiluTV.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -1680,6 +1820,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Cimaclub",
+      "name": "Cimaclub",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Cimaclub.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "Cimalight",
       "name": "Cimalight",
       "source": "3rabi عربي",
@@ -2004,6 +2158,20 @@
       "reason": "unknown-language"
     },
     {
+      "internalName": "Daoban",
+      "name": "Daoban",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Daoban.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "Ddizi",
       "name": "Ddizi",
       "source": "BigBullApp",
@@ -2043,6 +2211,20 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Desicinemas",
+      "name": "Desicinemas",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Desicinemas.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -2127,6 +2309,20 @@
         "mx"
       ],
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DisneyPlusProvider.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Divxfilmeonline",
+      "name": "Divxfilmeonline",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Divxfilmeonline.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -2466,6 +2662,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "DiziPalOrijinal",
+      "name": "DiziPalOrijinal",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPalOrijinal.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "DiziPod",
       "name": "DiziPod",
       "source": "BigBullApp",
@@ -2606,6 +2816,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Donghive",
+      "name": "Donghive",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Donghive.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "DonghuaNoSekai",
       "name": "DonghuaNoSekai",
       "source": "saimuel repo",
@@ -2617,6 +2841,20 @@
         "pt-br"
       ],
       "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/DonghuaNoSekai.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Dongphimhay",
+      "name": "Dongphimhay",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dongphimhay.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -2732,6 +2970,34 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Dramahq",
+      "name": "Dramahq",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dramahq.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Dramanice",
+      "name": "Dramanice",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dramanice.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "DramaQu",
       "name": "DramaQu",
       "source": "Indostream Repo",
@@ -2771,6 +3037,20 @@
         "ar"
       ],
       "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/DriveM3UProvider.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Dubbindo",
+      "name": "Dubbindo",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dubbindo.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -3110,6 +3390,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Filmeserialeonline",
+      "name": "Filmeserialeonline",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "ro"
+      ],
+      "normalizedLanguages": [
+        "ro"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmeserialeonline.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "FilmFly",
       "name": "FilmFly",
       "source": "Desi Repo",
@@ -3208,6 +3502,34 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Filmizles",
+      "name": "Filmizles",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizles.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Filmizleyim",
+      "name": "Filmizleyim",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizleyim.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "Filmizyon",
       "name": "Filmizyon",
       "source": "BigBullApp",
@@ -3219,6 +3541,20 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizyon.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "FilmKafasi",
+      "name": "FilmKafasi",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmKafasi.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -3412,6 +3748,20 @@
       "reason": "unknown-language"
     },
     {
+      "internalName": "Fsonlinehd",
+      "name": "Fsonlinehd",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Fsonlinehd.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "FStream",
       "name": "FStream",
       "source": "FStream",
@@ -3423,6 +3773,20 @@
         "fr"
       ],
       "url": "https://git.disroot.org/ayza/FStream/raw/branch/main/FStream.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "FullFilmizlede",
+      "name": "FullFilmizlede",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullFilmizlede.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -3468,6 +3832,34 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Fusionmovies",
+      "name": "Fusionmovies",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Fusionmovies.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Gamatotv",
+      "name": "Gamatotv",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Gamatotv.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "GeeSportsProvider",
       "name": "GeeSportsProvider",
       "source": "CNC Repo(All Language)",
@@ -3507,6 +3899,20 @@
         "id"
       ],
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Gomunime.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "GoodMovie2",
+      "name": "GoodMovie2",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/GoodMovie2.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -3577,6 +3983,20 @@
         "ar"
       ],
       "url": "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/HayyaShoot.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "HDCehennemi",
+      "name": "HDCehennemi",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDCehennemi.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -3661,6 +4081,34 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizleBest.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "HDFilmIzleseneNet",
+      "name": "HDFilmIzleseneNet",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmIzleseneNet.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "HDFilmizlet",
+      "name": "HDFilmizlet",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizlet.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -3759,6 +4207,20 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/HDPlay4u.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "HDrezka",
+      "name": "HDrezka",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDrezka.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -4000,6 +4462,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Itasha",
+      "name": "Itasha",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Itasha.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "Izle7",
       "name": "Izle7",
       "source": "BigBullApp",
@@ -4095,6 +4571,20 @@
         "bn"
       ],
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/Joya9.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Kaizoku",
+      "name": "Kaizoku",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kaizoku.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -4266,6 +4756,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Kodasusaka",
+      "name": "Kodasusaka",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kodasusaka.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "KoreanTurk",
       "name": "KoreanTurk",
       "source": "BigBullApp",
@@ -4277,6 +4781,20 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KoreanTurk.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Koredizi",
+      "name": "Koredizi",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Koredizi.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -4588,6 +5106,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "LookMovie",
+      "name": "LookMovie",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LookMovie.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "LoveFilm",
       "name": "LoveFilm",
       "source": "BigBullApp",
@@ -4655,6 +5187,20 @@
         "de"
       ],
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Megakino.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Meoo",
+      "name": "Meoo",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "ro"
+      ],
+      "normalizedLanguages": [
+        "ro"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Meoo.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -4784,6 +5330,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "MonosChinos",
+      "name": "MonosChinos",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MonosChinos.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "MonoschinosProvider",
       "name": "MonoschinosProvider",
       "source": "Storm-ext Fork by redblacker8",
@@ -4817,6 +5377,62 @@
         "vi"
       ],
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Motchill.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Motchillyy",
+      "name": "Motchillyy",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "vi"
+      ],
+      "normalizedLanguages": [
+        "vi"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Motchillyy.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "MotPhim",
+      "name": "MotPhim",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MotPhim.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Movi47",
+      "name": "Movi47",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movi47.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Movie089",
+      "name": "Movie089",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie089.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -5041,6 +5657,20 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MoviesHunt.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Moviesjoy",
+      "name": "Moviesjoy",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Moviesjoy.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -5570,6 +6200,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Pelisflix",
+      "name": "Pelisflix",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Pelisflix.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "PelishaxPro",
       "name": "PelishaxPro",
       "source": "AllForU",
@@ -5665,6 +6309,20 @@
         "ta"
       ],
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PikashowProvider.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Pinoymoviehubs",
+      "name": "Pinoymoviehubs",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tl"
+      ],
+      "normalizedLanguages": [
+        "tl"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Pinoymoviehubs.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -5794,6 +6452,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Pressplayz",
+      "name": "Pressplayz",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Pressplayz.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "PuhuTV",
       "name": "PuhuTV",
       "source": "BigBullApp",
@@ -5892,6 +6564,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "RoketFilm",
+      "name": "RoketFilm",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/RoketFilm.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "RoPhim",
       "name": "RoPhim",
       "source": "Phisher Repo",
@@ -5931,6 +6617,20 @@
         "id"
       ],
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Samehadaku-v10.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Samehadaku",
+      "name": "Samehadaku",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Samehadaku.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -6015,6 +6715,20 @@
         "de"
       ],
       "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/Serienstream.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Seriesdays",
+      "name": "Seriesdays",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "th"
+      ],
+      "normalizedLanguages": [
+        "th"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Seriesdays.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -6130,6 +6844,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Shonen",
+      "name": "Shonen",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Shonen.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "Shortizle",
       "name": "Shortizle",
       "source": "BigBullApp",
@@ -6155,6 +6883,20 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ShowTV.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Silverscrin",
+      "name": "Silverscrin",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Silverscrin.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -6468,6 +7210,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Streamingunity",
+      "name": "Streamingunity",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Streamingunity.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "StreamUnity",
       "name": "StreamUnity",
       "source": "AllForU",
@@ -6524,6 +7280,34 @@
       "sourceRepo": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SubscriptionManager.cs3",
       "reason": "unknown-language"
+    },
+    {
+      "internalName": "Supercartoons",
+      "name": "Supercartoons",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Supercartoons.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Superfilmizle",
+      "name": "Superfilmizle",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Superfilmizle.cs3",
+      "reason": "no-allowed-language"
     },
     {
       "internalName": "SyncPlugin",
@@ -6705,6 +7489,20 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/TheMoviesFlix.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Thugtv",
+      "name": "Thugtv",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Thugtv.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -6988,6 +7786,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Turkanimelist",
+      "name": "Turkanimelist",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Turkanimelist.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "TurkAnimeTV",
       "name": "TurkAnimeTV",
       "source": "BigBullApp",
@@ -7027,6 +7839,20 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceDizi.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "TurkceFilmIzleHD",
+      "name": "TurkceFilmIzleHD",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceFilmIzleHD.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -7314,6 +8140,34 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Vezifilmehd",
+      "name": "Vezifilmehd",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "ro"
+      ],
+      "normalizedLanguages": [
+        "ro"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Vezifilmehd.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Veziseriale",
+      "name": "Veziseriale",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "ro"
+      ],
+      "normalizedLanguages": [
+        "ro"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Veziseriale.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "Vistaar",
       "name": "Vistaar",
       "source": "Phisher Repo",
@@ -7361,6 +8215,20 @@
         "ar"
       ],
       "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Vodu.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Watchdocumentaries",
+      "name": "Watchdocumentaries",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Watchdocumentaries.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -7442,6 +8310,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "WedoTv",
+      "name": "WedoTv",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WedoTv.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "Welt",
       "name": "Welt",
       "source": "German providers repository",
@@ -7453,6 +8335,20 @@
         "de"
       ],
       "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/Welt.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Wiflix",
+      "name": "Wiflix",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Wiflix.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -7612,6 +8508,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Youplex",
+      "name": "Youplex",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Youplex.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "Youtube",
       "name": "YouTube",
       "source": "3rabi عربي",
@@ -7723,6 +8633,20 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz4k.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "Zetflix",
+      "name": "Zetflix",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Zetflix.cs3",
       "reason": "no-allowed-language"
     },
     {

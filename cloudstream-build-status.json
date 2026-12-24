@@ -5,13 +5,13 @@
   "repositories_using_cache": 1,
   "repositories_failed_without_cache": 0,
   "repositories_excluded_as_meta": 1,
-  "raw_plugin_entries": 835,
-  "eligible_plugin_entries_before_dedupe": 223,
-  "unique_plugins": 202,
+  "raw_plugin_entries": 911,
+  "eligible_plugin_entries_before_dedupe": 232,
+  "unique_plugins": 211,
   "duplicate_groups": 19,
-  "language_filtered_entries": 573,
+  "language_filtered_entries": 639,
   "unknown_language_metadata_entries": 31,
-  "inactive_filtered_entries": 39,
+  "inactive_filtered_entries": 40,
   "meta_plugin_entries_filtered": 0,
   "allowed_languages": [
     "en",
@@ -190,7 +190,7 @@
       "name": "raghav repo",
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
       "status": "ok",
-      "plugins": 39,
+      "plugins": 40,
       "verified": false
     },
     {
@@ -267,7 +267,7 @@
       "name": "BigBullApp",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
       "status": "ok",
-      "plugins": 141,
+      "plugins": 216,
       "verified": false
     },
     {

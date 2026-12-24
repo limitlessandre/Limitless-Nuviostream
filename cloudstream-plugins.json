@@ -291,7 +291,7 @@
       "Faisal"
     ],
     "description": "Extracts Anime from Animegg (Subbed & Dubbed)",
-    "fileSize": 62016,
+    "fileSize": 62409,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
@@ -301,19 +301,19 @@
     ],
     "iconUrl": "https://www.animegg.org/images/anime.png",
     "apiVersion": 1,
-    "fileHash": "sha256-81e1e810c63f73b0b643c33868619ff558cb0b1e3108053f59a219c70ef417cf"
+    "fileHash": "sha256-78afd93e16513c2e7854850ee05b48d6a1887de6b88326872b19e4ed87b158a9"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
     "status": 1,
-    "version": 17,
+    "version": 18,
     "name": "Animekhor",
     "internalName": "Animekhor",
     "authors": [
       "Phisher98"
     ],
     "description": "Anime and Movies includes (Donghuaword)",
-    "fileSize": 196790,
+    "fileSize": 200428,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "zh",
     "tvTypes": [
@@ -322,7 +322,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animekhor.org&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-34386a91e5250a3700aca13a95ad29c92f337909f023d6f312de3d21a3fea493"
+    "fileHash": "sha256-ba0b8d5217e7cc82c523ff347ba47794f49589bf30b357ca12e67b567187d7a0"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
@@ -581,7 +581,7 @@
       "Faisal"
     ],
     "description": "Watch anime in HD with English Sub and Dub from AniStream",
-    "fileSize": 69000,
+    "fileSize": 60087,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
@@ -590,7 +590,7 @@
     ],
     "iconUrl": "https://anistream.one/og.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ee8bf486296b4424ca38888012a4899d14c0c3a4614676b2e6b21eca5f4dbee5"
+    "fileHash": "sha256-a042cd7ab06ea830f425f0a5b6e85eb5b5c1778af7c18cca6a7a4567f32c2a28"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniSuge.cs3",
@@ -679,6 +679,27 @@
     "fileHash": "sha256-282c43012d0677ae8f88427a71508d311d05bb0b51cb9ec5912a3c3ab9917fda"
   },
   {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-ff99c2c53fdaa695da624acc977a60f391feb50370566b303ced9ec3472786f9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 208132,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Arc018",
+    "description": "Yabancı film ve dizi arşivi (arc018).",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
+    "name": "Arc018"
+  },
+  {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AreaDocumentalProvider.cs3",
     "status": 1,
     "version": 1,
@@ -746,7 +767,7 @@
       "decodede"
     ],
     "description": "Free PW batches, lectures, OTT videos.",
-    "fileSize": 85841,
+    "fileSize": 86286,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
@@ -754,7 +775,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/decodede/cs-repo/main/icons/AryaVidya.png",
     "apiVersion": 1,
-    "fileHash": "sha256-61a0300070855d16e7e2090319d7a7d5bb1d549eee7a7dc60649a66de313b985"
+    "fileHash": "sha256-e98ef8bb334859c698f6484387ab705a154473ba4085fbd0107c8629644531d8"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AsiaFlix.cs3",
@@ -766,7 +787,7 @@
       "Faisal"
     ],
     "description": "Asiaflix - Asian Dramas and Movies",
-    "fileSize": 77014,
+    "fileSize": 77356,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
@@ -776,7 +797,28 @@
     ],
     "iconUrl": "https://asiaflix.net/assets/apple-touch-icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-63aac05854c8ac8a3b60d0541d1e7b793cff27cc1889d3b8fd28a80f62d847f6"
+    "fileHash": "sha256-b3d558be0385ab3210aed21a232cf60eaa4a40ceacb94ef2fa69a0004b9f5d3f"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-7f65887dc1e59c6b1615e3f5fc97c6a74a17c6a0fffe0f597fb0062c803cc684",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 214279,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Atlantic",
+    "description": "Atlantic — TMDB kataloğu ve vixsrc oynatıcısıyla İngilizce film ve diziler.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
+    "name": "Atlantic"
   },
   {
     "name": "AvatarAirbender",
@@ -795,6 +837,27 @@
     "language": "en",
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Avatar%20-%20The%20Last%20Airbender%20(USA).png",
     "fileSize": 3111325
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-bbe0e774cdbbc675d4387b7de24eef5ee0361d4e394f0d1d93b81387f4de3760",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 212113,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "B98tv",
+    "description": "klasik çizgi film arşivi (doğrudan MP4 akışları).",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/B98tv.cs3",
+    "name": "B98tv"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/BasketballReplays.cs3",
@@ -1071,6 +1134,29 @@
     "name": "ClownIPTVProvider"
   },
   {
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Cno.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Cno",
+    "internalName": "Cno",
+    "authors": [
+      "KSHITIJ8473"
+    ],
+    "description": "Cno - Movies and TV shows with stream and download support",
+    "fileSize": 77407,
+    "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://cno.to/icons/icon-512.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-de624bd98365000902ca6580c41b06c4ffb56e6743a1e919508f33bbf39f941d"
+  },
+  {
     "version": 15,
     "internalName": "Comix",
     "name": "Comix",
@@ -1279,7 +1365,7 @@
       "Faisal0786"
     ],
     "description": "Dramacool - Asian Dramas, Movies & K-Shows",
-    "fileSize": 63364,
+    "fileSize": 63731,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
@@ -1289,7 +1375,7 @@
     ],
     "iconUrl": "https://dramacool9.com.ro/wp-content/themes/dramacool/favicon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5c964f64ced826d2358f08b57b805927558ffe4f6c603ace0cba1f207e981081"
+    "fileHash": "sha256-212786c49351dd9a8cfbb745f5281391b958084ac5d27b06f71439d1cc357d92"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Dulo.png",
@@ -1311,6 +1397,26 @@
     "description": "The Dulo source only, powered by the PlavioHD addon.",
     "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/Dulo.cs3",
     "name": "Dulo"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-f6a9462e92dd150eab6f4deff5c13fb9e5d6f8aabaac168f302720592c45f55b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 206461,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "Easterneuropeanmovies",
+    "description": "Doğu Avrupa sineması film arşivi (İngilizce altyazılı).",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Easterneuropeanmovies.cs3",
+    "name": "Easterneuropeanmovies"
   },
   {
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/EasyPlayProvider/icon.png",
@@ -1342,7 +1448,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1164631,
+    "fileSize": 1166099,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1351,7 +1457,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9af42d6a2f20eccb924c37607c37eeaab2e3145a964ff59a6a1234cd75866889"
+    "fileHash": "sha256-9105d0945e76923fa7ff9242f2e7185df8635b746cd1408e63c201d01b241afd"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
@@ -1447,7 +1553,7 @@
       "kraptor",
       "ByAyzen"
     ],
-    "description": "1950’lerden günümüze… 40.000’den fazla maç ve 100.000’den fazla oyuncu.",
+    "description": "From the 1950s to today… over 40,000 matches and 100,000 players.",
     "fileSize": 43402,
     "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "en",
@@ -1841,7 +1947,7 @@
       "Faisal"
     ],
     "description": "Watch Sub & Dub Anime in HD from JustAnime",
-    "fileSize": 64777,
+    "fileSize": 65117,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
@@ -1851,19 +1957,19 @@
     ],
     "iconUrl": "https://justanime.to/icon-192.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b8c78bf4d47204af79cecc89d78f81dce185f8051e9abdba8446e4676237cc02"
+    "fileHash": "sha256-38ee541d57a31660715b5a435740c6554f5decda6c97f7c154d375c66a4cdf08"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
     "status": 1,
-    "version": 62,
+    "version": 64,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 727545,
+    "fileSize": 745828,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -1872,19 +1978,19 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-b95081591b52371a69942d820a19085ff536fdea166ca0f4d8eb0b197cac0983"
+    "fileHash": "sha256-32d43076f543788859aba65aaf659b8787f180a8fe910f340ad27e57654b7b2d"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
     "status": 1,
-    "version": 18,
+    "version": 19,
     "name": "Kdesa",
     "internalName": "Kdesa",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "KDesa - Movies, TV Shows & Anime Multi-source,Multi-audio in hindi,english etc",
-    "fileSize": 92161,
+    "fileSize": 92222,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -1894,7 +2000,7 @@
     ],
     "iconUrl": "https://kdesa.stream/android-chrome-192x192.png?v=6",
     "apiVersion": 1,
-    "fileHash": "sha256-587fa23ee4c8d92bba50767d7389c4725d1a36ca37d35d96a0eefa0f3a56da27"
+    "fileHash": "sha256-2b5162026afd5cb467b4f4f9c92a930838146a62902c19a01de5c73bbdb34c14"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kickassanime.cs3",
@@ -2024,6 +2130,27 @@
     "description": "The KmMovies source only, powered by the PlavioHD addon.",
     "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/KmMovies.cs3",
     "name": "KmMovies"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-ee99256228de240794f0abb8116767018bc09d5b0e6a9b75dee7e19bdd49edc6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 207426,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Kototv",
+    "description": "Anime dizileri ve bölümleri — Koto (İngilizce altyazı/dublaj).",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
+    "name": "Kototv"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
@@ -2317,7 +2444,7 @@
       "Faisal"
     ],
     "description": "",
-    "fileSize": 75778,
+    "fileSize": 76106,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
@@ -2328,7 +2455,28 @@
     ],
     "iconUrl": "",
     "apiVersion": 1,
-    "fileHash": "sha256-1711bccfe202aa8260c6d231ac41d8a7fbada1b7f471164150d4d1eb5fd21043"
+    "fileHash": "sha256-6b77ed8cf7954de7498d2bfe6a644d113b77f6d80ddd7a4372706bb516b97d16"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-ea3637e4f41ea3c99352af71c209fb88d6c21103e4c2e2d9ba28844f03b03657",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 215476,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Movie4",
+    "description": "4Movie İngilizce film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
+    "name": "Movie4"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/moviebox.png",
@@ -2621,14 +2769,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "NetMirror",
     "internalName": "NetMirror",
     "authors": [
       "Eclipsia"
     ],
     "description": "Netflix, Prime Video, Disney+ & more",
-    "fileSize": 794584,
+    "fileSize": 795425,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2637,7 +2785,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/soryn.png",
     "apiVersion": 1,
-    "fileHash": "sha256-bbcd877293b648b26b671bf43176a8baa7bac42972fe3fc218f60be2fa4283ca"
+    "fileHash": "sha256-7e6b87d9ffc2be6e17bcdc4a772ce736c595dd29af508ce0febf3392b7ddfa8b"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija.cs3",
@@ -2956,6 +3104,26 @@
     "name": "Otakutsu"
   },
   {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-28a747f9015e4e862ce702e8e0fab3c040b8a5bbedc23f58f3675f9cfcb27323",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 206307,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "Pinoymoviepedia",
+    "description": "Filipin film arşivi — Tagalog dublajlı filmler.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Pinoymoviepedia.cs3",
+    "name": "Pinoymoviepedia"
+  },
+  {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Play4u.cs3",
     "status": 1,
     "version": 2,
@@ -3191,7 +3359,7 @@
       "Faisal"
     ],
     "description": "ReelFren Provide Shorts Videos From Various Providers",
-    "fileSize": 71671,
+    "fileSize": 71967,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
@@ -3202,7 +3370,27 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/ReelFren.png",
     "apiVersion": 1,
-    "fileHash": "sha256-f6774933165f7b20832361720e8d902987ec4b9f204b1d0dac08fe38e45783b7"
+    "fileHash": "sha256-f3ffdecca2ad625109996fe3ac4a145b32a91487ea2022d15568862b3330da5b"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-ea6b6e55082b31a625beec7735f54bc1f7bc9a5d3eef57d6275dada65ce6c503",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 205537,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "Retroflix",
+    "description": "Kamu malı eski filmler, çizgi filmler ve belgeseller arşivi.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
+    "name": "Retroflix"
   },
   {
     "name": "SeriousSam",
@@ -3447,7 +3635,7 @@
     "authors": [
       "kraptor"
     ],
-    "description": "Streamed ile Canlı Spor Yayınlarını İzleyebilirsiniz.",
+    "description": "Watch live sports broadcasts with Streamed.",
     "fileSize": 33987,
     "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "en",
@@ -4064,7 +4252,7 @@
       "Faisal"
     ],
     "description": "WatchDrama — Free Short Drama Streaming",
-    "fileSize": 60896,
+    "fileSize": 61204,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
@@ -4074,7 +4262,7 @@
     ],
     "iconUrl": "https://watchdrama.app/icon.png?utm_source=chatgpt.com",
     "apiVersion": 1,
-    "fileHash": "sha256-2461b8ad5f97bf08be5878ce0a4fe5da83949dc52020aba2adec5a9117025d04"
+    "fileHash": "sha256-fe7469eef18b7f41f1e3b5065da06962af3cf3b31ed3028defe2e7a44946bdb3"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/WatchParty.cs3",
