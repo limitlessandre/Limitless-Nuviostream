@@ -77,18 +77,35 @@ function classification(row) {
   return "[UNK]";
 }
 
-function mirrorLabel(row) {
-  const m = String(row && row.name || "").match(/\bmirror\s*(\d+)\b/i);
-  return m ? `Mirror ${m[1]}` : "";
+// Error rows have no verified non-playable form, so none is returned; the reason is logged.
+function isDiagnostic(row) {
+  return String(row && row.quality || "").toUpperCase() === "DIAG" || /\b(?:DIAG|INFO)\b/i.test(String(row && row.name || ""));
+}
+
+// A second CDN host is not a mirror. Keep one row per quality and audio, preferring
+// a copy whose playlist loaded, and at most the two highest qualities per audio.
+function selectRows(entries) {
+  const best = new Map();
+  for (const entry of entries) {
+    const height = qualityNumber(entry.row);
+    const key = height ? `${classification(entry.row)}|${entry.row.language || ""}|${height}` : String(entry.row.url);
+    const held = best.get(key);
+    if (!held || (!held.loaded && entry.loaded)) best.set(key, entry);
+  }
+  const counts = {};
+  return [...best.values()].map(entry => entry.row).sort((a, b) => qualityNumber(b) - qualityNumber(a)).filter(row => {
+    if (!qualityNumber(row)) return true;
+    const group = `${classification(row)}|${row.language || ""}`;
+    counts[group] = (counts[group] || 0) + 1;
+    return counts[group] <= 2;
+  });
 }
 
 function normalizeRow(row) {
   if (!row || typeof row !== "object") return row;
-  if (String(row.quality || "").toUpperCase() === "DIAG" || /\bDIAG\b/i.test(String(row.name || ""))) return row;
   const height = qualityNumber(row);
   if (!row.url && !height) return row;
-  const mirror = mirrorLabel(row);
-  return { ...row, name: `${PROVIDER_NAME} • ${qualityLabel(height)} • ${classification(row)}${mirror ? ` • ${mirror}` : ""}` };
+  return { ...row, name: `${PROVIDER_NAME} • ${qualityLabel(height)} • ${classification(row)}` };
 }
 
 // Tubi's extractor assumes English. The playlist is the evidence: use its declared
@@ -98,12 +115,12 @@ async function playlistAudio(row) {
   let timer;
   const work = (async function() {
     const response = await fetch(row.url, { headers: row.headers || {}, skipSizeCheck: true });
-    if (!response || !response.ok) return [];
+    if (!response || !response.ok) return null;
     const lines = String(await response.text() || "").match(/#EXT-X-MEDIA:[^\r\n]*TYPE=AUDIO[^\r\n]*/g) || [];
     return [...new Set(lines.map(line => (line.match(/[:,]NAME="([^"]+)"/) || [])[1]).filter(Boolean))];
-  })().catch(() => []);
+  })().catch(() => null);
   if (typeof setTimeout !== "function") return work;
-  try { return await Promise.race([work, new Promise(resolve => { timer = setTimeout(() => resolve([]), 3000); })]); }
+  try { return await Promise.race([work, new Promise(resolve => { timer = setTimeout(() => resolve(null), 3000); })]); }
   finally { clearTimeout(timer); }
 }
 
@@ -135,16 +152,18 @@ async function englishOriginal(inputId, mediaType) {
 }
 
 async function applyAudioEvidence(rows, inputId, mediaType) {
-  const tracks = await Promise.all(rows.map(playlistAudio));
+  const loaded = await Promise.all(rows.map(playlistAudio));
+  const tracks = loaded.map(value => value || []);
   const foreign = new Set(rows.filter((row, i) => tracks[i].length && !tracks[i].some(name => /english/i.test(name))).map(assetKey).filter(Boolean));
   const unproven = rows.some((row, i) => !tracks[i].length && row && row.language === "English");
   const english = unproven && await englishOriginal(inputId, mediaType);
-  return rows.map((row, i) => {
+  const labelled = rows.map((row, i) => {
     if (tracks[i].length > 1) return { ...row, language: tracks[i].join(", "), audioTracks: tracks[i] };
     if (tracks[i].length === 1) return { ...row, language: tracks[i][0] };
     if (!row || row.language !== "English") return row;
     return english && !foreign.has(assetKey(row)) ? row : { ...row, language: "Unknown" };
   });
+  return labelled.map((row, i) => ({ row, loaded: loaded[i] !== null }));
 }
 
 async function getStreams(inputId, mediaType, season, episode) {
@@ -152,7 +171,12 @@ async function getStreams(inputId, mediaType, season, episode) {
   if (!base) return [];
   try {
     const rows = await base.getStreams(inputId, mediaType, season, episode);
-    return Array.isArray(rows) ? (await applyAudioEvidence(rows, inputId, mediaType)).map(normalizeRow) : [];
+    if (!Array.isArray(rows)) return [];
+    const media = rows.filter(row => row && !isDiagnostic(row));
+    if (!media.length && rows.length && typeof console !== "undefined") {
+      console.log("[Tubi] no stream: " + String(rows[0] && rows[0].name || "").replace(/^Tubi • /, "").slice(0, 80));
+    }
+    return selectRows(await applyAudioEvidence(media, inputId, mediaType)).map(normalizeRow);
   } catch (_) { return []; }
 }
 

@@ -40,3 +40,16 @@ test('an English-original work keeps English as the documented fallback', async 
 test('two declared audio tracks are DUAL', async () => {
   assert.match((await run('ja', { [url('a')]: audio('English', 'Japanese') }))[0].name, /\[DUAL\]/);
 });
+
+test('two CDN copies of one quality give one row, without a Mirror label', async () => {
+  const rows = await run('en', { 'https://a.invalid/asset/x.m3u8': muxed, 'https://b.invalid/asset/x.m3u8': muxed });
+  assert.equal(rows.length, 1);
+  assert.doesNotMatch(rows[0].name, /Mirror/);
+});
+
+test('an error row is never returned as a stream', async () => {
+  const module = { exports: {} };
+  const row = { name: 'Tubi • DIAG NO SOURCE FOUND', url: 'https://tubitv.com/favicon.ico', quality: 'DIAG' };
+  new Function('module', 'fetch', source)(module, async () => new Response(`module.exports={getStreams:async()=>([${JSON.stringify(row)}])}`));
+  assert.deepEqual(await module.exports.getStreams('1', 'tv', 1, 1), []);
+});
