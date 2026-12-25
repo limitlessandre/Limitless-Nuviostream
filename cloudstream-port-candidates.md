@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **211**  
-No obvious native overlap: **205**  
+Filtered CloudStream providers: **209**  
+No obvious native overlap: **203**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **6**
 
@@ -100,7 +100,6 @@ Exact/alias overlap: **6**
 - **Arc018** (`Arc018`) — en; Movie, TvSeries — Yabancı film ve dizi arşivi (arc018).
 - **AreaDocumentalProvider** (`AreaDocumentalProvider`) — en; Movie, TvSeries
 - **Atlantic** (`Atlantic`) — en; Movie, TvSeries — Atlantic — TMDB kataloğu ve vixsrc oynatıcısıyla İngilizce film ve diziler.
-- **B98tv** (`B98tv`) — en; Movie, TvSeries — klasik çizgi film arşivi (doğrudan MP4 akışları).
 - **Bilibili** (`Bilibili`) — zh; Others, Movie, TvSeries — Bilibili - 哔哩哔哩 videos: recommendations, popular, ranking, categories & search (720P MP4)
 - **Castle** (`Castle`) — en; Movie, TvSeries — The Castle source only, powered by the PlavioHD addon.
 - **CineCalidad** (`CineCalidad`) — en; Movie, TvSeries — The CineCalidad source only, powered by the PlavioHD addon.
@@ -137,7 +136,6 @@ Exact/alias overlap: **6**
 - **Nxsha** (`Nxsha`) — en; Movie, TvSeries — The Nxsha source only, powered by the PlavioHD addon.
 - **Obejrzyj** (`Obejrzyj`) — en; Movie, TvSeries — The Obejrzyj source only, powered by the PlavioHD addon.
 - **OndaSpanish** (`OndaSpanish`) — en; Movie, TvSeries — The OndaSpanish source only, powered by the PlavioHD addon.
-- **Pinoymoviepedia** (`Pinoymoviepedia`) — en; Movie — Filipin film arşivi — Tagalog dublajlı filmler.
 - **Play4u** (`Play4u`) — en; Movie, TvSeries — Play4u - Movies and series with multi-language audio and quality options
 - **PremiumSmart** (`PremiumSmart`) — en; Movie, TvSeries — The PremiumSmart source only, powered by the PlavioHD addon.
 - **QuickPlay** (`QuickPlay`) — en; TvSeries — QuickPlay - 52 short-drama OTTs in one plugin (pick platforms in settings; per-OTT Home rows, search, subtitles & HLS/MP4 playback)

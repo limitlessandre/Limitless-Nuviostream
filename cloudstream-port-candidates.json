@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 211,
-  "no_obvious_native_overlap_count": 205,
+  "cloudstream_provider_count": 209,
+  "no_obvious_native_overlap_count": 203,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 6,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -51,7 +51,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 774,
+      "version": 777,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -81,7 +81,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 60,
+      "version": 62,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -111,7 +111,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 41,
+      "version": 43,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -194,7 +194,7 @@
         "AsianDrama",
         "Anime"
       ],
-      "version": 41,
+      "version": 43,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -248,7 +248,7 @@
         "TvSeries",
         "Movie"
       ],
-      "version": 30,
+      "version": 32,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -276,7 +276,7 @@
         "TvSeries",
         "Anime"
       ],
-      "version": 105,
+      "version": 107,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TorraStream.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -399,7 +399,7 @@
         "AsianDrama",
         "TvSeries"
       ],
-      "version": 9,
+      "version": 11,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OneTouchTV.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -639,7 +639,7 @@
         "Anime",
         "AnimeMovie"
       ],
-      "version": 1,
+      "version": 2,
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Cno.cs3",
       "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
       "overlap": {
@@ -737,7 +737,7 @@
         "Anime",
         "TvSeries"
       ],
-      "version": 1,
+      "version": 2,
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
       "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
       "overlap": {
@@ -1602,7 +1602,7 @@
         "AnimeMovie",
         "OVA"
       ],
-      "version": 14,
+      "version": 15,
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/GoTaku.cs3",
       "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
       "overlap": {
@@ -1789,7 +1789,7 @@
         "AnimeMovie",
         "OVA"
       ],
-      "version": 101,
+      "version": 105,
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
       "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
       "overlap": {
@@ -1813,7 +1813,7 @@
         "AnimeMovie",
         "OVA"
       ],
-      "version": 52,
+      "version": 56,
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
       "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
       "overlap": {
@@ -2021,7 +2021,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 1,
+      "version": 2,
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
       "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
       "overlap": {
@@ -2067,35 +2067,12 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 1,
+      "version": 2,
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
       "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.417,
-        "native_matches": []
-      },
-      "priority": "low-priority",
-      "priority_score": 2,
-      "reasons": [
-        "Movies / Western TV coverage"
-      ]
-    },
-    {
-      "internalName": "B98tv",
-      "name": "B98tv",
-      "description": "klasik çizgi film arşivi (doğrudan MP4 akışları).",
-      "language": "en",
-      "tvTypes": [
-        "Movie",
-        "TvSeries"
-      ],
-      "version": 1,
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/B98tv.cs3",
-      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.222,
         "native_matches": []
       },
       "priority": "low-priority",
@@ -2206,7 +2183,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 38,
+      "version": 40,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -2320,7 +2297,7 @@
       "tvTypes": [
         "Movie"
       ],
-      "version": 1,
+      "version": 2,
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Easterneuropeanmovies.cs3",
       "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
       "overlap": {
@@ -2412,7 +2389,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 50,
+      "version": 52,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -2688,7 +2665,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 1,
+      "version": 2,
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
       "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
       "overlap": {
@@ -2933,28 +2910,6 @@
       ]
     },
     {
-      "internalName": "Pinoymoviepedia",
-      "name": "Pinoymoviepedia",
-      "description": "Filipin film arşivi — Tagalog dublajlı filmler.",
-      "language": "en",
-      "tvTypes": [
-        "Movie"
-      ],
-      "version": 1,
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Pinoymoviepedia.cs3",
-      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.375,
-        "native_matches": []
-      },
-      "priority": "low-priority",
-      "priority_score": 2,
-      "reasons": [
-        "Movies / Western TV coverage"
-      ]
-    },
-    {
       "internalName": "Play4u",
       "name": "Play4u",
       "description": "Play4u - Movies and series with multi-language audio and quality options",
@@ -3030,7 +2985,7 @@
       "tvTypes": [
         "Movie"
       ],
-      "version": 1,
+      "version": 2,
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
       "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
       "overlap": {
@@ -3147,7 +3102,7 @@
         "Movie",
         "Torrent"
       ],
-      "version": 22,
+      "version": 24,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -3285,7 +3240,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 54,
+      "version": 56,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -3699,7 +3654,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 64,
+      "version": 65,
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
       "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
       "overlap": {
@@ -4814,7 +4769,7 @@
         "Anime",
         "Movie"
       ],
-      "version": 29,
+      "version": 31,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -4824,7 +4779,7 @@
           {
             "id": "limitless-kisskh",
             "name": "KissKH",
-            "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/kisskh-master.js?rev=111"
+            "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/kisskh-master.js?rev=112"
           }
         ]
       },
@@ -4885,7 +4840,7 @@
           {
             "id": "limitless-kisskh",
             "name": "KissKH",
-            "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/kisskh-master.js?rev=111"
+            "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/kisskh-master.js?rev=112"
           }
         ]
       },
@@ -4915,7 +4870,7 @@
           {
             "id": "limitless-reanime",
             "name": "Re:ANIME",
-            "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/reanime-master.js?rev=180"
+            "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/reanime-master.js?rev=182"
           }
         ]
       },
