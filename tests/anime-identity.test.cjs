@@ -21,17 +21,18 @@ async function run(jikan, anime = true, media) {
   finally { global.fetch = real; }
 }
 
-test('a stalled Jikan costs one bounded attempt, then AniList supplies the identity', async () => {
+test('an AniList match never waits on Jikan', async () => {
   const r = await run(() => new Promise(() => {}));
-  assert.equal(r.calls.filter(u => u.includes('jikan')).length, 1);
+  assert.equal(r.calls.some(u => u.includes('jikan')), false);
   assert.equal(r.identity.anilistId, 20);
-  assert.ok(r.ms < 4000, `took ${r.ms}ms`);
+  assert.equal(r.identity.malId, 20);
 });
 
-test('a failing Jikan is not retried for every alias', async () => {
-  const r = await run(() => Promise.resolve(new Response('', { status: 503 })));
+test('when AniList finds nothing, a stalled Jikan costs one bounded attempt', async () => {
+  const r = await run(() => new Promise(() => {}), true, [{ id: 9, title: { romaji: 'Unrelated' } }]);
   assert.equal(r.calls.filter(u => u.includes('jikan')).length, 1);
-  assert.equal(r.identity.anilistId, 20);
+  assert.equal(r.identity.anilistId, null);
+  assert.ok(r.ms < 4000, `took ${r.ms}ms`);
 });
 
 test('non-anime never calls anime databases', async () => {

@@ -296,11 +296,13 @@ async function resolveCoreIdentity(inputId, mediaType, season, episode, tmdbApiK
     return { ...meta, aliases:meta.fallbackAliases.slice(), animeAliases:[], malId:null, anilistId:null, mappedEpisode:null, identitySource:"tmdb" };
   }
 
-  const mal = await malPath(meta, season, episode);
-  let ani = { anilistId:null, malId:null, aliases:[] };
-  const usableMalAliases = usableLatinAliases(mal.aliases || []);
-  if (!mal.malId || usableMalAliases.length < 2) {
-    ani = await anilistPath(meta, mal.malId || null);
+  // AniList first. Jikan is asked only when AniList finds nothing, so a Jikan
+  // outage no longer delays every lookup.
+  let mal = { malId:null, aliases:[] };
+  let ani = await anilistPath(meta, null);
+  if (!ani.anilistId) {
+    mal = await malPath(meta, season, episode);
+    if (mal.malId) ani = await anilistPath(meta, mal.malId);
   }
 
   const animeAliases = uniq([].concat(mal.aliases || []).concat(ani.aliases || []));
