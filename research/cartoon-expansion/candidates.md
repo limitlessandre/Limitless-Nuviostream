@@ -50,3 +50,17 @@ Conclusion: only #1 (Pluto TV) and #2 (Internet Archive) were independent, first
 | movy.sx / api.wecollege.net | BLOCKED | Cloudflare 403 |
 | playimdb / vaplayer.ru -> nextgencloudfabric.com (cb-providers `playimdb.js`) | BLOCKED | Embed chain is plain until `streamdata.vaplayer.ru/api.php`, which needs a signed, IP/title-bound `api_token` minted by the embed page; request returned 403 "invalid api token" even in a real browser. Client script is obfuscated (not executed). Token requirement not bypassed |
 | castle (`api.hlowb.com`), movix, redflix.biz (SA7ANI) | NOT PURSUED | castle API root 404 and needs signed requests; movix/redflix catalogues are generic movie/TV mirrors with no verified Western-cartoon coverage |
+
+## Round 3 (2026-12-25) — Stremio / SkyStream / Hikari / Nuvio manifest repos
+Mined manifests: A2R14N, Abinanthankv, D3adlyRocket All-in-One (66 providers), JaredJomar, arifbutitv, bebokurd, Gowaru (French), KennethJYS (Latino). Almost all are either the already-blocked embed families, anime/Indian/Arabic/French/Latino catalogues, or wrappers of Aoneroom/111477/vidrock.
+| Candidate | Result | Evidence |
+|---|---|---|
+| Stremio addons (Torrentio, MediaFusion, Comet-style) | NOT VIABLE | P2P/debrid (user credentials) — no direct-HTTP independent family; WebStreamr deprecated |
+| xpass (play.xpass.top) | REJECTED | page issues a signed dataUrl but the payload is encrypted and decrypted by an obfuscated client script (same class as vidrock) |
+| mapple.fun | BLOCKED | request-token + proof-of-work + encrypt handshake (site challenge) |
+| moonflix | DEAD | all three railway backends return "Application not found" |
+| movieblast (app.cloud-mb.xyz) | REJECTED | needs the Android app's embedded token, spoofed app headers and URL signing secret (impersonates app client) |
+| goated.cx, fibwatch, cinemacity, vixsrc.to, peachify | BLOCKED | Cloudflare 403/522 |
+| 1shows, cinefreak, vidking/videasy, vidlove, yflix, dooflix | UNREACHABLE | host not reachable via egress proxy / not resolvable |
+| Hikari / SkyStream | MINED | app source only lists third-party repos (same CloudStream/Nuvio repos above); no new first-party source |
+| Classics (Looney Tunes, Tom and Jerry) | DEFERRED | see `CLASSICS-TMDB-MAPPING.md` |

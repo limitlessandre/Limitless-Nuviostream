@@ -25,6 +25,8 @@ Nexus commit log for this effort is appended below as each provider lands.
 
 - 2026-12-05 round 2: Kodi add-ons mined, Xumo/Plex/Nepu/movienestbd/allmovieland/vaplayer triaged in `candidates.md` — no further accessible, independent, non-token-gated family found from this sandbox (datacenter IP + egress allowlist). Drive rolling doc: 11 CLAUDE ROLLING PROGRESS.
 
+- 2026-12-25 round 3: Stremio, SkyStream, Hikari and 8 Nuvio manifest repos mined (see `candidates.md` Round 3); no unblocked independent family found. Classics mapping documented in `CLASSICS-TMDB-MAPPING.md` (deferred).
+
 **Resume action:** continue mining Kodi `plugin.video.*`, SkyStream/Hikari plugin lists and Stremio addons returning direct HTTP streams for an unblocked, non-Aoneroom, non-embed-aggregator family; only 1 of the target ≤10 providers exists so far.
 
 ---
