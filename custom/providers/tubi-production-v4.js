@@ -68,7 +68,9 @@ function classification(row) {
     .filter(Boolean).join(" ").toLowerCase();
   const dual = hasMultipleAudio(row) || /dual\s*audio|\[dual\]|\bdual\b/.test(text);
   const selectable = hasSelectableSubs(row);
-  const dub = /\[dub(?:\+sub)?\]|english\s*dub|\bdubbed\b|\bdub\b/.test(text);
+  // row.language is "English" only after applyAudioEvidence confirmed it.
+  const english = /^(?:english|eng|en)\b/i.test(String(row && row.language || ""));
+  const dub = english || /\[dub(?:\+sub)?\]|english\s*dub|\bdubbed\b|\bdub\b/.test(text);
   const hsub = /\[hsub\]|hard[\s-]*subs?|hardsub/.test(text);
   if (dual) return "[DUAL]";
   if (selectable) return dub ? "[DUB+SUB]" : "[SUB]";
@@ -93,7 +95,9 @@ function selectRows(entries) {
     if (!held || (!held.loaded && entry.loaded)) best.set(key, entry);
   }
   const counts = {};
-  return [...best.values()].map(entry => entry.row).sort((a, b) => qualityNumber(b) - qualityNumber(a)).filter(row => {
+  // A copy whose playlist failed adds nothing beside a loaded one of the same quality.
+  const loadedHeights = new Set([...best.values()].filter(entry => entry.loaded).map(entry => qualityNumber(entry.row)));
+  return [...best.values()].filter(entry => entry.loaded || !loadedHeights.has(qualityNumber(entry.row))).map(entry => entry.row).sort((a, b) => qualityNumber(b) - qualityNumber(a)).filter(row => {
     if (!qualityNumber(row)) return true;
     const group = `${classification(row)}|${row.language || ""}`;
     counts[group] = (counts[group] || 0) + 1;

@@ -9,7 +9,7 @@ async function run(originalLanguage, playlists) {
     url = String(url);
     if (url.includes('tubi-production-v3')) return new Response(`module.exports={getStreams:async()=>(${JSON.stringify(rows)})}`);
     if (url.includes('themoviedb')) return originalLanguage ? new Response(JSON.stringify({ original_language: originalLanguage })) : new Response('', { status: 503 });
-    return new Response(playlists[url]);
+    return playlists[url] === null ? new Response('', { status: 500 }) : new Response(playlists[url]);
   };
   const module = { exports: {} };
   new Function('module', 'fetch', source)(module, fetch);
@@ -57,4 +57,16 @@ test('an error row is never returned as a stream', async () => {
 test('a placeholder track name is not a language', async () => {
   const rows = await run('ja', { [url('a')]: audio('stream_1') });
   assert.equal(rows[0].language, 'Unknown');
+});
+
+test('a declared English track on a Japanese work is tagged DUB', async () => {
+  const rows = await run('ja', { [url('a')]: audio('English') });
+  assert.match(rows[0].name, /\[DUB\]/);
+});
+
+test('a copy whose playlist fails is not listed beside a working one of the same quality', async () => {
+  const good = 'https://a.invalid/asset/x.m3u8', bad = 'https://b.invalid/asset/y.m3u8';
+  const rows = await run('ja', { [good]: audio('English'), [bad]: null });
+  assert.equal(rows.length, 1);
+  assert.match(rows[0].name, /\[DUB\]/);
 });
