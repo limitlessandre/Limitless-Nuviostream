@@ -1,0 +1,7 @@
+[
+  {
+    "path": "custom/providers/wco-unified-production-v1.js",
+    "sha256": "bc4f6224a3b92871198b53954f820436e5ca544a5899965a4ed4217ad8e2ac0a",
+    "reason": "Self-contained bundle: its old Nexus URLs are lookup keys for embedded source (localFetch) and are never requested; unknown code URLs throw. Verified by tests/master-isolation.test.js."
+  }
+]

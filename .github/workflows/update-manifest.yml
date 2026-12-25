@@ -27,6 +27,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -41,6 +43,11 @@ jobs:
             echo "Checking $file"
             node --check "$file"
           done
+
+      - name: Check branch isolation
+        run: |
+          node scripts/check-branch-isolation.js --role=master
+          node scripts/build-bundles.js --check
 
       - name: Validate canonical root Nuvio manifest
         shell: bash

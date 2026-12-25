@@ -1,0 +1,25 @@
+name: Branch isolation
+
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches:
+      - Limitless-Master-Nexus
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/check-branch-isolation.js --role=master
+      - run: node scripts/build-bundles.js --check
+      - run: node --test tests/branch-isolation.test.js tests/master-isolation.test.js
