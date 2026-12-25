@@ -29,3 +29,14 @@
 ## Exceptions
 
 `branch-isolation.allow.json` lists reviewed files with a content hash. Any edit to such a file voids the exception.
+
+## Legacy WCO Power Rangers differences
+
+`wco-power-rangers-nexus.js` and `wco-power-rangers-nexus-v2.js` differ between the release branches. Neither is in the manifest. Before isolation, loaders that used them on Master downloaded the Nexus copies; they now use Master's older copies, which lack these Nexus fixes:
+
+| File | Nexus has, Master does not |
+|---|---|
+| `wco-power-rangers-nexus.js` | Ignores search results whose title and address name neither "Power Rangers" nor "Mighty Morphin"; accepts only episode links belonging to the chosen series page; adds part-number name normalisation; its `CORE_URL` points to `wco-verification-core-v1.js` instead of `wco.js` |
+| `wco-power-rangers-nexus-v2.js` | Requires an exact normalised episode-name match instead of the looser title score |
+
+Impact: only someone loading `wco-power-rangers-nexus-v2/v3.js` or `wco-production-v2/v3/v4.js` directly from Master could see looser Power Rangers matching. The shipped `wco-unified-production-v1.js` embeds its own sources and is unaffected. Transferring these fixes is a provider change and needs the normal Nexus-first approval.
