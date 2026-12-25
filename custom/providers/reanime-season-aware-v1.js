@@ -146,6 +146,8 @@ function seasonCandidateScore(media, context) {
   const titles = candidateTitles(media);
   if (!titles.length) return -1;
   const joined = titles.join(" ");
+  // A TMDB season starts at its first cour, never at a later part of one.
+  if (/\b(?:part|cour) (?:[2-9]|ii|iii|iv)\b/.test(normalize(joined))) return -1;
   const hints = seasonHints(joined);
   if (hints.length && !hints.includes(context.seasonNumber)) return -1;
 
@@ -219,6 +221,7 @@ async function seasonContext(inputId, season, identity) {
     tmdbId,
     seasonNumber:Number(season),
     seasonYear,
+    firstEpisodeNumber:Number(data.episodes && data.episodes[0] && data.episodes[0].episode_number || 1),
     seasonName:String(data.name || `Season ${season}`),
     baseAliases,
     baseAniListId:Number(identity && identity.anilistId || 0) || 0
@@ -243,6 +246,9 @@ async function anilistPage(search, year) {
 async function resolveSeasonTarget(inputId, season, identity) {
   const context = await seasonContext(inputId, season, identity);
   if (!context) return null;
+  // Continuous numbering (season 2 opening at episode 26) cannot be applied to a
+  // season entry that counts from 1.
+  if (context.firstEpisodeNumber > 1) return null;
 
   const searchTerms = [];
   for (const alias of context.baseAliases.slice(0, 10)) {
@@ -266,6 +272,9 @@ async function resolveSeasonTarget(inputId, season, identity) {
       const score = seasonCandidateScore(media, context);
       if (score >= 0) seen.set(id, { media, score });
     }
+    // Full overlap plus an exact "<title> Season N" cannot be beaten. Stop here:
+    // AniList rate-limits at about 30 requests a minute.
+    if ([...seen.values()].some(item => item.score >= 150)) break;
   }
 
   const ranked = [...seen.values()].sort((a,b) => b.score - a.score || Number(a.media.id) - Number(b.media.id));
@@ -280,7 +289,7 @@ async function resolveSeasonTarget(inputId, season, identity) {
 
   const best = ranked[0].media;
   const title = candidateTitles(best)[0] || context.seasonName;
-  return { anilistId:Number(best.id), title, source:"anilist-season", seasonYear:context.seasonYear };
+  return { anilistId:Number(best.id), malId:Number(best.idMal || 0) || null, title, aliases:candidateTitles(best), source:"anilist-season", seasonYear:context.seasonYear };
 }
 
 function audioTag(dataType) {
@@ -423,6 +432,7 @@ async function getStreams(inputId, mediaType, season, episode) {
 if (typeof module !== "undefined" && module.exports) {
   module.exports = {
     getStreams,
+    resolveSeasonTarget,
     __test:{ ordinal, stripSeasonSuffix, seasonHints, seasonCandidateScore, baseOverlap }
   };
 } else globalThis.getStreams = getStreams;

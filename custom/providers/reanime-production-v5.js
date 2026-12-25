@@ -4,7 +4,7 @@
 // Extraction/playback stays in the validated season-aware provider; this file
 // only normalizes quality and evidence-based audio/subtitle tags.
 const PROVIDER_NAME = "Re:ANIME";
-const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/reanime-season-aware-v1.js?rev=180";
+const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/reanime-season-aware-v1.js?rev=181";
 let cached = null;
 
 async function loadBase() {

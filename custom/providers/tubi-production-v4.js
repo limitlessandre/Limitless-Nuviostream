@@ -91,12 +91,68 @@ function normalizeRow(row) {
   return { ...row, name: `${PROVIDER_NAME} • ${qualityLabel(height)} • ${classification(row)}${mirror ? ` • ${mirror}` : ""}` };
 }
 
+// Tubi's extractor assumes English. The playlist is the evidence: use its declared
+// audio tracks, and drop the assumption where a sibling rendition disproves it.
+async function playlistAudio(row) {
+  if (!row || !/\.m3u8(?:$|\?)/i.test(String(row.url || ""))) return [];
+  let timer;
+  const work = (async function() {
+    const response = await fetch(row.url, { headers: row.headers || {}, skipSizeCheck: true });
+    if (!response || !response.ok) return [];
+    const lines = String(await response.text() || "").match(/#EXT-X-MEDIA:[^\r\n]*TYPE=AUDIO[^\r\n]*/g) || [];
+    return [...new Set(lines.map(line => (line.match(/[:,]NAME="([^"]+)"/) || [])[1]).filter(Boolean))];
+  })().catch(() => []);
+  if (typeof setTimeout !== "function") return work;
+  try { return await Promise.race([work, new Promise(resolve => { timer = setTimeout(() => resolve([]), 3000); })]); }
+  finally { clearTimeout(timer); }
+}
+
+// Renditions of one asset share their directory; only the file name differs.
+function assetKey(row) {
+  return (String(row && row.url || "").match(/^https?:\/\/[^/]+\/([^/?]+)\//) || [])[1] || "";
+}
+
+// Last-resort evidence for a playlist that declares no audio: an English-original
+// work. Anything else, including a failed lookup, stays Unknown.
+async function englishOriginal(inputId, mediaType) {
+  const key = "1c29a5198ee1854bd5eb45dbe8d17d92";
+  const type = String(mediaType || "tv").toLowerCase() === "movie" ? "movie" : "tv";
+  const id = String(inputId || "").replace(/^(?:tmdb|imdb):/i, "");
+  let timer;
+  const work = (async function() {
+    const url = /^tt\d+$/i.test(id)
+      ? `https://api.themoviedb.org/3/find/${id}?api_key=${key}&external_source=imdb_id`
+      : `https://api.themoviedb.org/3/${type}/${encodeURIComponent(id)}?api_key=${key}`;
+    const response = await fetch(url, { skipSizeCheck: true });
+    if (!response || !response.ok) return false;
+    let data = JSON.parse(String(await response.text() || "{}"));
+    if (/^tt\d+$/i.test(id)) data = (data[type + "_results"] || [])[0];
+    return !!data && data.original_language === "en";
+  })().catch(() => false);
+  if (typeof setTimeout !== "function") return work;
+  try { return await Promise.race([work, new Promise(resolve => { timer = setTimeout(() => resolve(false), 3000); })]); }
+  finally { clearTimeout(timer); }
+}
+
+async function applyAudioEvidence(rows, inputId, mediaType) {
+  const tracks = await Promise.all(rows.map(playlistAudio));
+  const foreign = new Set(rows.filter((row, i) => tracks[i].length && !tracks[i].some(name => /english/i.test(name))).map(assetKey).filter(Boolean));
+  const unproven = rows.some((row, i) => !tracks[i].length && row && row.language === "English");
+  const english = unproven && await englishOriginal(inputId, mediaType);
+  return rows.map((row, i) => {
+    if (tracks[i].length > 1) return { ...row, language: tracks[i].join(", "), audioTracks: tracks[i] };
+    if (tracks[i].length === 1) return { ...row, language: tracks[i][0] };
+    if (!row || row.language !== "English") return row;
+    return english && !foreign.has(assetKey(row)) ? row : { ...row, language: "Unknown" };
+  });
+}
+
 async function getStreams(inputId, mediaType, season, episode) {
   const base = await loadBase();
   if (!base) return [];
   try {
     const rows = await base.getStreams(inputId, mediaType, season, episode);
-    return Array.isArray(rows) ? rows.map(normalizeRow) : [];
+    return Array.isArray(rows) ? (await applyAudioEvidence(rows, inputId, mediaType)).map(normalizeRow) : [];
   } catch (_) { return []; }
 }
 

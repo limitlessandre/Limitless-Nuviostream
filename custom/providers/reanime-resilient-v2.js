@@ -42,9 +42,7 @@ function patchSource(source) {
       const servers = selectServers(await fetchServers(special.target.anilistId, special.resolvedEpisode));
       if (!servers.length) return special.unavailableInfo ? [special.unavailableInfo] : [];
       const assets = await Promise.all(servers.map(server => resolveDirectAsset(server).catch(() => null)));
-      const streams = buildStreams(assets, special.target.title, special.resolvedEpisode);
-      if (streams.length) return streams;
-      return special.unavailableInfo ? [special.unavailableInfo] : [];`;
+      return buildStreams(assets, special.target.title, special.resolvedEpisode);`;
 
   const oldNormal = `    const servers = selectServers(await fetchServers(target.anilistId, resolvedEpisode));
     if (!servers.length) return [];
@@ -55,8 +53,8 @@ function patchSource(source) {
     const servers = selectServers(await fetchServers(target.anilistId, resolvedEpisode));
     if (!servers.length) return [specialInfoRow(displayTitle, null, null)];
     const assets = await Promise.all(servers.map(server => resolveDirectAsset(server).catch(() => null)));
-    const streams = buildStreams(assets, displayTitle, resolvedEpisode);
-    return streams.length ? streams : [specialInfoRow(displayTitle, null, null)];`;
+    // Servers exist here, so an empty result is a playback failure, not a missing episode.
+    return buildStreams(assets, displayTitle, resolvedEpisode);`;
 
   if (!out.includes(oldTarget) || !out.includes(oldRun) || !out.includes(oldNormal)) return "";
   out = out.replace(oldTarget, newTarget).replace(oldRun, newRun).replace(oldNormal, newNormal);
