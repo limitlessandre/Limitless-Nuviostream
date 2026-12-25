@@ -53,7 +53,11 @@ function scan(files, role, { allow = [], isAncestor = () => false } = {}) {
       for (const [, branch, target] of matches) {
         if (/^[0-9a-f]{7,40}$/i.test(branch) || branch === "refs") continue; // judged by FOREIGN_PIN
         if (branch !== rules.branch) add(from, "OTHER_BRANCH_REFERENCE", branch);
-        else if (!files.has(target)) add(from, "MISSING_DEPENDENCY", target);
+        else if (!files.has(target)) {
+          // A folder prefix is completed at runtime; the branch was checked above.
+          const folder = target.replace(/\/?$/, "/");
+          if (![...files.keys()].some(file => file.startsWith(folder))) add(from, "MISSING_DEPENDENCY", target);
+        }
         else queue.push(target);
       }
       return matches.length;

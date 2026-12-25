@@ -17,6 +17,7 @@
 
 ## What it cannot detect
 
+- File names appended to a folder URL: the branch is checked, the file is not followed.
 - URLs built from fragments, encoded, or fetched from a service response or configuration at runtime.
 - Code served by a third party that itself loads from the other branch.
 - Services deployed from a branch (for example a Cloudflare Worker): the URL does not show which branch deployed it.
