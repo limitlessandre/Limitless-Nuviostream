@@ -1,0 +1,108 @@
+{
+  "note": "Provenance only. Files in this folder are owned by Master; nothing is fetched from these commits.",
+  "modules": {
+    "anime-identity-core": {
+      "sourcePath": "custom/providers/anime-identity.js",
+      "sourceCommit": "a6e9abb6318fdd68a86a0a561f396599de7a952e",
+      "sourceSha256": "1c8aaba18c196e3754288a9674bcba2c2ff6cc0d1903d7854beea915030883af",
+      "rewrittenUrls": 0
+    },
+    "anime-identity": {
+      "sourcePath": "custom/providers/anime-identity.js",
+      "sourceCommit": "46e3e8e884ce37f827b43b3fdb92bd050cf079b1",
+      "sourceSha256": "d2c6c7567191cd580d7ec8900443a486e97013f6263c19ae8bd0625ec0a29a1f",
+      "rewrittenUrls": 1
+    },
+    "reanime-production-v5": {
+      "sourcePath": "custom/providers/reanime-production-v5.js",
+      "sourceCommit": "e076be0a4c4f9df8753338f192672bd7196ec97b",
+      "sourceSha256": "d737995411d6277847b869d7465d84156f997e5998257b531f75a5f40a1ff213",
+      "rewrittenUrls": 1
+    },
+    "reanime-season-aware-v1": {
+      "sourcePath": "custom/providers/reanime-season-aware-v1.js",
+      "sourceCommit": "46e3e8e884ce37f827b43b3fdb92bd050cf079b1",
+      "sourceSha256": "93917c233f3cf36d0613e5e465a6d1f5f31665fce1aa45925903d1cbb7f82b23",
+      "rewrittenUrls": 2
+    },
+    "reanime-resilient-v2": {
+      "sourcePath": "custom/providers/reanime-resilient-v2.js",
+      "sourceCommit": "46e3e8e884ce37f827b43b3fdb92bd050cf079b1",
+      "sourceSha256": "7258abd525653ef2c70330da92ebe5dbd960062fcc1e8710371de1f1397f27c5",
+      "rewrittenUrls": 1
+    },
+    "reanime-resilient": {
+      "sourcePath": "custom/providers/reanime-resilient.js",
+      "sourceCommit": "46e3e8e884ce37f827b43b3fdb92bd050cf079b1",
+      "sourceSha256": "752c9319992f0e514673db6661dfabb872081e9d8c6befa47922a145d44966ba",
+      "rewrittenUrls": 1
+    },
+    "tubi-production-v4": {
+      "sourcePath": "custom/providers/tubi-production-v4.js",
+      "sourceCommit": "0dc4cae83461b97de361af229ca2e569af7e04f8",
+      "sourceSha256": "06880517932e5353f4b99bf67259560cba2e5b98f964d810d682ba78ec021b8f",
+      "rewrittenUrls": 1
+    },
+    "tubi-production-v3": {
+      "sourcePath": "custom/providers/tubi-production-v3.js",
+      "sourceCommit": "46e3e8e884ce37f827b43b3fdb92bd050cf079b1",
+      "sourceSha256": "7a02bae20ef4f406e5927742d9259d0b3c8ce069b64ffa40e4237f7f1588b9a1",
+      "rewrittenUrls": 1
+    },
+    "tubi-production": {
+      "sourcePath": "custom/providers/tubi-production.js",
+      "sourceCommit": "46e3e8e884ce37f827b43b3fdb92bd050cf079b1",
+      "sourceSha256": "2b66ad3152e3705a01ee21bcea063ee20f63bce0544992393676ab0dd4f3ff7f",
+      "rewrittenUrls": 2
+    },
+    "tubi-nexus-probe-v5": {
+      "sourcePath": "custom/providers/tubi-nexus-probe-v5.js",
+      "sourceCommit": "46e3e8e884ce37f827b43b3fdb92bd050cf079b1",
+      "sourceSha256": "7208c894ba017dc8df0e754d0bda55f9dcaaea06ad939c3ecce2cc10e34d1171",
+      "rewrittenUrls": 0
+    },
+    "kisskh-production-v2": {
+      "sourcePath": "custom/providers/kisskh-production-v2.js",
+      "sourceCommit": "0dc4cae83461b97de361af229ca2e569af7e04f8",
+      "sourceSha256": "6446f14028071cc0d8e2bf0a775d1b3db91728242b99cf5164fb1f61d9dd0644",
+      "rewrittenUrls": 1
+    },
+    "kisskh-standalone-nexus-v1": {
+      "sourcePath": "custom/providers/kisskh-standalone-nexus-v1.js",
+      "sourceCommit": "8e48328bf8b5367cead3a31ee0498cde013376d3",
+      "sourceSha256": "58d81a060ee7fab17ad561be56129a2452127c921928ab9fe2008dbace946907",
+      "rewrittenUrls": 0
+    }
+  },
+  "bundles": {
+    "reanime-master": {
+      "entry": "reanime-production-v5",
+      "modules": [
+        "reanime-production-v5",
+        "reanime-season-aware-v1",
+        "reanime-resilient-v2",
+        "reanime-resilient",
+        "anime-identity",
+        "anime-identity-core"
+      ]
+    },
+    "tubi-master": {
+      "entry": "tubi-production-v4",
+      "modules": [
+        "tubi-production-v4",
+        "tubi-production-v3",
+        "tubi-production",
+        "tubi-nexus-probe-v5",
+        "anime-identity",
+        "anime-identity-core"
+      ]
+    },
+    "kisskh-master": {
+      "entry": "kisskh-production-v2",
+      "modules": [
+        "kisskh-production-v2",
+        "kisskh-standalone-nexus-v1"
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 // Master pin for the user-confirmed Nexus WCO build.
 // Repinned to the current verified Nexus snapshot so the promoted entry is explicit.
-const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/e076be0a4c4f9df8753338f192672bd7196ec97b/custom/providers/wco-production-v5.js";
+const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/wco-production-v5.js";
 let cached = null;
 
 async function loadBase() {

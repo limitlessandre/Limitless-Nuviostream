@@ -7,7 +7,7 @@
 
 const PROVIDER_NAME = "WCO";
 const TMDB_API_KEY = "1c29a5198ee1854bd5eb45dbe8d17d92";
-const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/wco-production-v2.js";
+const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/wco-production-v2.js";
 let cached = null;
 
 async function loadBase() {

@@ -1,7 +1,7 @@
 "use strict";
 
 const PROVIDER_NAME = "WCO Mirror Test";
-const CORE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/wco.js";
+const CORE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/wco.js";
 let cachedCore = null;
 
 function patchCore(source) {

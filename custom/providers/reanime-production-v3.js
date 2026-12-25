@@ -3,7 +3,7 @@
 // Re:ANIME presentation wrapper for Nuvio's alphabetical stream-label sorting.
 // Keeps the validated provider untouched and only normalizes user-facing quality/audio labels.
 const PROVIDER_NAME = "Re:ANIME";
-const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/reanime-resilient-v2.js";
+const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/reanime-resilient-v2.js";
 let cached = null;
 
 async function loadBase() {

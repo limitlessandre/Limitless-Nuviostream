@@ -7,7 +7,7 @@
 // All non-Power-Rangers matching remains unchanged.
 
 const PROVIDER_NAME = "Tubi";
-const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/tubi-production.js";
+const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/tubi-production.js";
 let cached = null;
 
 function patchPowerRangers(source) {

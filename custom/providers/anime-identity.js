@@ -7,7 +7,7 @@
 // then retain TMDB/IMDb aliases as the final safety fallback.
 // Non-anime titles remain on the underlying TMDB/IMDb-only path.
 
-const CORE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/a6e9abb6318fdd68a86a0a561f396599de7a952e/custom/providers/anime-identity.js";
+const CORE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/bundles/anime-identity-core.js";
 const REANIME_DOMAINS = ["https://reanime.to", "https://reanime.cz", "https://reanime.net"];
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36";
 let coreCache = null;

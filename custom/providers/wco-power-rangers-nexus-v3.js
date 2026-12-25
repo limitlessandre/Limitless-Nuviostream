@@ -9,7 +9,7 @@
 // Production WCO remains untouched.
 
 const PROVIDER_NAME = "WCO Power Rangers Nexus";
-const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/wco-power-rangers-nexus-v2.js";
+const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/wco-power-rangers-nexus-v2.js";
 const DIAG_URL = "https://www.wcostream.tv/favicon.ico";
 let cached = null;
 

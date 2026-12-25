@@ -12,12 +12,12 @@
 // non-anime titles keep the existing TMDB/IMDb-only matching path.
 // DRM-only titles remain non-playable and return a compact diagnostic row instead.
 
-const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/tubi-nexus-probe-v5.js";
+const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/tubi-nexus-probe-v5.js";
 let cached = null;
 
 function animeHelperSource() {
   return `
-const __TUBI_IDENTITY_URL="https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/anime-identity.js";
+const __TUBI_IDENTITY_URL="https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/anime-identity.js";
 let __tubiIdentityCache=null;
 async function __tubiLoadIdentity(){
   if(__tubiIdentityCache&&typeof __tubiIdentityCache.resolveAnimeIdentity==="function")return __tubiIdentityCache;

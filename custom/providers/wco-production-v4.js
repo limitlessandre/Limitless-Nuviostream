@@ -3,7 +3,7 @@
 // WCO presentation wrapper for Nuvio's alphabetical stream-label sorting.
 // Keeps the validated WCO extraction/safety chain untouched and only normalizes labels.
 const PROVIDER_NAME = "WCO";
-const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/wco-production-v3.js";
+const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/wco-production-v3.js";
 let cached = null;
 
 async function loadBase() {

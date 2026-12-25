@@ -5,7 +5,7 @@
 // Normal matched catalog entries also return an INFO row when no episode servers
 // exist, instead of disappearing from Nuvio entirely.
 
-const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/reanime-resilient.js";
+const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/reanime-resilient.js";
 let cached = null;
 
 function patchSource(source) {

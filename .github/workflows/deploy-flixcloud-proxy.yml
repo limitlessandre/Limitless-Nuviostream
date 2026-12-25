@@ -2,12 +2,6 @@ name: Deploy FlixCloud Proxy
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - Limitless-nexus
-    paths:
-      - 'proxy/flixcloud/**'
-      - '.github/workflows/deploy-flixcloud-proxy.yml'
 
 permissions:
   contents: read

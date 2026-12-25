@@ -17,12 +17,12 @@
 // primary WCO origin. This covers titles such as Monster Farm -> Monster Rancher when
 // WCO's search endpoint does not surface the otherwise valid series page.
 
-const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/wco-production.js";
+const BASE_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/wco-production.js";
 let cached = null;
 
 function coreAnimeAddonSource() {
   return `
-const __WCO_IDENTITY_URL="https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/anime-identity.js";
+const __WCO_IDENTITY_URL="https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/anime-identity.js";
 let __wcoIdentityCache=null;
 async function __wcoLoadIdentity(){
   if(__wcoIdentityCache&&typeof __wcoIdentityCache.resolveAnimeIdentity==="function")return __wcoIdentityCache;

@@ -6,7 +6,7 @@
 // the Power Rangers fallback remains separately scoped by its own TMDB gate.
 
 const PROVIDER_NAME = "WCO";
-const BRANCH_RAW = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers";
+const BRANCH_RAW = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers";
 const PRODUCTION_URL = `${BRANCH_RAW}/wco-anime-production.js`;
 const RESOLVER_URL = `${BRANCH_RAW}/wco-power-rangers-nexus-v3.js`;
 

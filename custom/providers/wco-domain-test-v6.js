@@ -1,7 +1,7 @@
 "use strict";
 
 const PROVIDER_NAME = "WCO Domain Test";
-const V5_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/wco-domain-test-v5.js";
+const V5_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/wco-domain-test-v5.js";
 let modCache = null;
 
 async function fetchText(url) {

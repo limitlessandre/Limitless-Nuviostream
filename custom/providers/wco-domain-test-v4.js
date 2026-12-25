@@ -1,7 +1,7 @@
 "use strict";
 
 const PROVIDER_NAME = "WCO Domain Test";
-const BRANCH_RAW = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers";
+const BRANCH_RAW = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers";
 const LEGACY_URL = `${BRANCH_RAW}/wco-domain-test-v2.js`;
 const CORE_URL = `${BRANCH_RAW}/wco.js`;
 const PREMIUM_ORIGINS = [

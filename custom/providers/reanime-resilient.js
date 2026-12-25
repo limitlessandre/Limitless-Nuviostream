@@ -1,7 +1,7 @@
 "use strict";
 
 const PROVIDER_NAME = "Re:ANIME";
-const IDENTITY_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/anime-identity.js";
+const IDENTITY_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers/anime-identity.js";
 const REANIME_DOMAINS = ["https://reanime.to", "https://reanime.cz", "https://reanime.net"];
 const FLIXCLOUD = "https://flixcloud.cc";
 const TMDB_API_KEY = "1865f43a0549ca50d341dd9ab8b29f49";

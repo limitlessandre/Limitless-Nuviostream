@@ -1,7 +1,7 @@
 "use strict";
 
 const PROVIDER_NAME = "WCO";
-const BRANCH_RAW = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers";
+const BRANCH_RAW = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-Master-Nexus/custom/providers";
 const MODULE_URLS = {
   core: `${BRANCH_RAW}/wco.js`,
   special: `${BRANCH_RAW}/wco-special-test-v2.js`,
