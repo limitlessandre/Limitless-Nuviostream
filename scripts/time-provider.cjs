@@ -2,15 +2,13 @@
 "use strict";
 // Times one published provider from this machine and lists every request.
 // Needs Node 18+. Prints hosts and paths only, never query strings.
-//   node time-provider.cjs <wco|tubi|...> <tmdbId> <tv|movie> [season] [episode] [--nexus]
-const args = process.argv.slice(2).filter(a => a !== "--nexus");
-const branch = process.argv.includes("--nexus") ? "Limitless-nexus" : "Limitless-Master-Nexus";
-const [name, id, type, season, episode] = args;
-if (!name || !id || !type) {
-  console.error("Usage: node time-provider.cjs <provider> <tmdbId> <tv|movie> [season] [episode] [--nexus]");
+//   node time-provider.cjs <manifestUrl> <provider> <tmdbId> <tv|movie> [season] [episode]
+// <manifestUrl> is the repository address you added in Nuvio.
+const [manifestUrl, name, id, type, season, episode] = process.argv.slice(2);
+if (!manifestUrl || !name || !id || !type) {
+  console.error("Usage: node time-provider.cjs <manifestUrl> <provider> <tmdbId> <tv|movie> [season] [episode]");
   process.exit(2);
 }
-const base = `https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/${branch}/`;
 const real = globalThis.fetch;
 let started = 0;
 const log = [];
@@ -25,7 +23,7 @@ globalThis.fetch = async (url, options) => {
 };
 
 (async () => {
-  const manifest = await (await real(base + "manifest.json")).json();
+  const manifest = await (await real(manifestUrl)).json();
   const scraper = manifest.scrapers.find(s => s.id === "limitless-" + name);
   if (!scraper) throw new Error("No provider limitless-" + name);
   const source = await (await real(scraper.filename)).text();
@@ -34,7 +32,7 @@ globalThis.fetch = async (url, options) => {
   started = Date.now();
   const rows = await module.exports.getStreams(id, type, season ? +season : undefined, episode ? +episode : undefined);
   const total = Date.now() - started;
-  console.log(`${scraper.id} ${scraper.version} (${branch}) ${id} ${type} ${season || ""} ${episode || ""}`);
+  console.log(`${scraper.id} ${scraper.version} ${id} ${type} ${season || ""} ${episode || ""}`);
   console.log("start_ms  took_ms  status  request");
   for (const e of log) console.log(`${String(e.at).padStart(8)}  ${String(e.ms ?? "-").padStart(7)}  ${String(e.status).padStart(6)}  ${e.url}`);
   console.log(`TOTAL ${total} ms, ${rows.length} row(s): ${rows.map(r => r.name).join(" | ")}`);

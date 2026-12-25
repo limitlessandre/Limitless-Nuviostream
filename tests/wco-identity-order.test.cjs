@@ -8,9 +8,9 @@ test('the shipped WCO bundle gets anime aliases from AniList without waiting on 
     const u = String(url); calls.push(u);
     if (u.includes('api.jikan.moe')) return new Promise(() => {});
     if (u.includes('graphql.anilist.co')) return json({ data: { Page: { media: [{ id: 20, idMal: 20, seasonYear: 2002, format: 'TV', title: { english: 'Naruto', romaji: 'NARUTO' }, synonyms: [] }] }, Media: { id: 20, idMal: 20, title: { romaji: 'NARUTO' } } } });
-    if (u.includes('/season/')) return json({ episodes: [{ episode_number: 1, name: 'Enter: Naruto Uzumaki!' }] });
+    if (u.includes('/season/')) return json({ id: 1, season_number: 1, episodes: [{ id: 2, season_number: 1, episode_number: 1, name: 'Enter: Naruto Uzumaki!' }] });
     if (u.includes('api.themoviedb.org/3/search')) return json({ results: [] });
-    if (u.includes('api.themoviedb.org')) return json({ name: 'Naruto', original_name: 'ナルト', first_air_date: '2002-10-03', original_language: 'ja', genres: [{ id: 16 }], origin_country: ['JP'], external_ids: {}, alternative_titles: { results: [] } });
+    if (u.includes('api.themoviedb.org')) return json({ id: 46260, number_of_seasons: 1, seasons: [{ season_number: 1, episode_count: 57 }], name: 'Naruto', original_name: 'ナルト', first_air_date: '2002-10-03', original_language: 'ja', genres: [{ id: 16 }], origin_country: ['JP'], external_ids: {}, alternative_titles: { results: [] } });
     return new Response('', { status: 403 });
   };
   try {
