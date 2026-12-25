@@ -53,3 +53,8 @@ test('an error row is never returned as a stream', async () => {
   new Function('module', 'fetch', source)(module, async () => new Response(`module.exports={getStreams:async()=>([${JSON.stringify(row)}])}`));
   assert.deepEqual(await module.exports.getStreams('1', 'tv', 1, 1), []);
 });
+
+test('a placeholder track name is not a language', async () => {
+  const rows = await run('ja', { [url('a')]: audio('stream_1') });
+  assert.equal(rows[0].language, 'Unknown');
+});

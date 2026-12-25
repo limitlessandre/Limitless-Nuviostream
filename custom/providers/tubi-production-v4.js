@@ -117,7 +117,7 @@ async function playlistAudio(row) {
     const response = await fetch(row.url, { headers: row.headers || {}, skipSizeCheck: true });
     if (!response || !response.ok) return null;
     const lines = String(await response.text() || "").match(/#EXT-X-MEDIA:[^\r\n]*TYPE=AUDIO[^\r\n]*/g) || [];
-    return [...new Set(lines.map(line => (line.match(/[:,]NAME="([^"]+)"/) || [])[1]).filter(Boolean))];
+    return [...new Set(lines.map(line => (line.match(/[:,]NAME="([^"]+)"/) || [])[1]).filter(name => name && !/^(?:(?:stream|audio|track)[ _-]?\d*|und|unknown|default)$/i.test(name)))];
   })().catch(() => null);
   if (typeof setTimeout !== "function") return work;
   try { return await Promise.race([work, new Promise(resolve => { timer = setTimeout(() => resolve(null), 3000); })]); }
