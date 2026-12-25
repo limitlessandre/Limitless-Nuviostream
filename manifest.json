@@ -55,14 +55,14 @@
       "id": "limitless-wco",
       "name": "WCO",
       "description": "Standalone unified WCO provider with strict episode identity, combined-episode matching, independent frozen legacy fallback, verified playback headers, measured or first-party-evidenced quality, and stage-specific diagnostics.",
-      "version": "2.9.1",
+      "version": "2.9.2",
       "author": "Limitless Nexus WCO production merge",
       "supportedTypes": [
         "movie",
         "tv",
         "anime"
       ],
-      "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/wco-unified-production-v1.js?rev=291",
+      "filename": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/wco-unified-production-v1.js?rev=292",
       "enabled": true,
       "hasSettings": true,
       "limited": true,
