@@ -8,6 +8,8 @@
 const PROVIDER_NAME = "AniKoto Resurrection Test";
 const DOMAINS = ["anikototv.to","anikoto.bz","anikoto.cz","anikoto.me","anikoto.net","anikototv.se"];
 const IDENTITY_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/anime-identity.js";
+// Shared season-specific AniList matching, so both providers apply one rule.
+const SEASON_URL = "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/refs/heads/Limitless-nexus/custom/providers/reanime-season-aware-v1.js";
 const TMDB_API_KEY = "1c29a5198ee1854bd5eb45dbe8d17d92";
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36";
 const DIAG_URL = "https://anikototv.to/AnikotoTheme/assets/images/favicon.png";
@@ -186,6 +188,89 @@ async function firstWorkingSite(path, headers) {
 async function siteText(base, path, headers, timeoutMs) {
   const body = await requestText(base + path, {headers:headers || {}}, timeoutMs || 4500);
   return body;
+}
+
+async function seasonIdentity(inputId, season, identity) {
+  const source = await requestText(SEASON_URL, {headers:{Accept:"text/plain,*/*"}}, 4500);
+  if (!source) return null;
+  const mod = {exports:{}};
+  new Function("module","exports","require", source)(mod, mod.exports, function(name) { throw new Error("Unsupported nested require: " + name); });
+  if (typeof mod.exports.resolveSeasonTarget !== "function") return null;
+  const target = await mod.exports.resolveSeasonTarget(inputId, season, identity);
+  if (!target || !target.aliases || !target.aliases.length) return null;
+  // Only the season's own titles may be searched: parent-show aliases match season 1.
+  return Object.assign({}, identity, {malId:target.malId, year:target.seasonYear, title:target.title, originalTitle:"", animeAliases:target.aliases, aliases:[], fallbackAliases:[]});
+}
+
+function qualityLabel(height) {
+  if (height >= 4320) return "2x4K 8K " + height + "p";
+  if (height >= 2160) return "4K " + height + "p";
+  if (height >= 1440) return "Enhanced QHD " + height + "p";
+  if (height >= 1080) return "FHD " + height + "p";
+  if (height >= 720) return "HD " + height + "p";
+  if (height >= 540) return "HD-Low " + height + "p";
+  if (height >= 480) return "SD " + height + "p";
+  if (height >= 360) return "SD-Low " + height + "p";
+  if (height > 0) return "SD-Very Low " + height + "p";
+  return "Unknown Auto";
+}
+
+// Reads the playlist with the row's own playback headers. Returns null when the
+// host does not serve a playlist, otherwise the best advertised height (0 = none).
+async function probePlaylist(row) {
+  if (row.type !== "m3u8") return null;
+  const text = await requestText(row.url, {headers:row.headers || {}}, 3000);
+  if (!/^\s*#EXTM3U/.test(text)) return null;
+  let height = 0;
+  for (const m of text.matchAll(/RESOLUTION=\d+x(\d+)/g)) height = Math.max(height, Number(m[1]));
+  return {height:height};
+}
+
+async function verifyRow(row) {
+  const probe = await probePlaylist(row);
+  if (!probe) return row;
+  const height = probe.height;
+  return Object.assign({}, row, {
+    name:row.name.replace("Unknown Auto", qualityLabel(height)),
+    quality:height ? height + "p" : "Auto",
+    verified:true,
+    height:height
+  });
+}
+
+// Drop rows whose host refused the playlist only when another row is verified,
+// then order English dub first and higher resolution first.
+function finalRows(rows) {
+  const seen = new Set();
+  const unique = rows.filter(function(r){ if (seen.has(r.url)) return false; seen.add(r.url); return true; });
+  const verified = unique.filter(function(r){ return r.verified; });
+  return (verified.length ? verified : unique)
+    .sort(function(a,b){
+      return Number(b.language === "English") - Number(a.language === "English") || (b.height || 0) - (a.height || 0);
+    })
+    // A server name is shown only when it separates otherwise identical cards.
+    .map(function(r, _, all){
+      const out = Object.assign({}, r); delete out.verified; delete out.height;
+      const card = out.name.split(" • ").slice(0,3).join(" • ");
+      if (all.filter(function(o){ return o.name.indexOf(card + " • ") === 0; }).length === 1) out.name = card;
+      return out;
+    });
+}
+
+function titleYear(value) {
+  const match = String(value || "").match(/\(((?:19|20)\d\d)\)\s*$/);
+  return match ? Number(match[1]) : 0;
+}
+
+// "4th Season", "Season 4" and a trailing "4" name the same season. The number is kept.
+function titleKey(value) {
+  const key = normalize(String(value || "").replace(/\((?:19|20)\d\d\)\s*$/, ""));
+  // A non-Latin title that reduces to a bare number identifies nothing.
+  if (!/[a-z]/.test(key) && /[^\x00-\x7f]/.test(String(value || ""))) return "";
+  return key
+    .replace(/ tv$/, "")
+    .replace(/\b(\d+)(?:st|nd|rd|th) season\b/g, "$1")
+    .replace(/\bseason (\d+)\b/g, "$1");
 }
 
 function aliases(identity) {
@@ -412,22 +497,72 @@ function rowFor(identity, season, requestedEpisode, server, resolved) {
   };
 }
 
+// TMDB's alternative titles for a show include later seasons' arc names, so only
+// the anime database's own titles and TMDB's primary titles may claim a match.
+function seriesNames(identity) {
+  return aliases({
+    animeAliases:[identity.title].concat(identity.animeAliases || []),
+    title:identity.originalTitle
+  });
+}
+
+// Every exact-title entry is a candidate; the episode's MAL id decides between them.
 async function findSeries(identity) {
-  const names = aliases(identity);
+  const names = seriesNames(identity);
+  const found = [], seen = new Set();
+  let base = "";
   for (const term of names.slice(0,3)) {
     const path = "/filter?keyword=" + encodeURIComponent(term) + "&vrf=" + vrfEncrypt(term);
     const first = preferredBase
       ? {base:preferredBase,body:await siteText(preferredBase,path,{Referer:preferredBase + "/"},4000)}
       : await firstWorkingSite(path,{Referer:"https://anikototv.to/"});
     if (!first || !first.body) continue;
+    base = first.base;
     const rows = searchRows(first.body);
-    const match = rows.find(function(row) {
-      const candidates = [row.title,row.english,row.japanese,row.text].map(normalize).filter(Boolean);
-      return names.some(function(name){ return candidates.includes(normalize(name)); });
-    });
-    if (match) return {base:first.base,path:sourcePath(match.href)};
+    for (const name of names) {
+      const key = titleKey(name);
+      if (!key) continue;
+      for (const row of rows) {
+        const titles = [row.title,row.english,row.japanese,row.text];
+        const seriesPath = sourcePath(row.href);
+        if (!seriesPath || seen.has(seriesPath) || !titles.map(titleKey).includes(key)) continue;
+        seen.add(seriesPath);
+        const year = titles.map(titleYear).find(Boolean) || 0;
+        if (year && Number(identity.year) && Math.abs(year - Number(identity.year)) > 1) continue;
+        found.push(seriesPath);
+      }
+    }
   }
-  return null;
+  return found.length ? {base:base, paths:found.slice(0,4)} : null;
+}
+
+// Returns the episode of one candidate entry, or the stage at which it failed.
+async function openEpisode(base, path, number) {
+  const page = await siteText(base, path + "/ep-" + number, {Referer:base + "/"}, 2200);
+  if (!page) return {stage:"WATCH PAGE FAIL"};
+  const animeId = parseAnimeId(page);
+  if (!animeId) return {stage:"ANIME ID MISSING"};
+  const list = await requestJson(
+    base + "/ajax/episode/list/" + encodeURIComponent(animeId) + "?vrf=" + vrfEncrypt(animeId),
+    {headers:{Accept:"application/json, text/javascript, */*; q=0.01",Referer:base + path,"X-Requested-With":"XMLHttpRequest"}},
+    2200
+  );
+  if (!list) return {stage:"EPISODE API FAIL"};
+  const ep = parseEpisode(list.result, number);
+  return ep && ep.ids ? {path:path, ep:ep} : {stage:"EPISODE NOT FOUND"};
+}
+
+// A known, matching MAL id wins. Without one to compare, only a sole candidate is safe.
+async function chooseEpisode(found, number, expectedMal) {
+  const opened = await Promise.all(found.paths.map(function(path){ return openEpisode(found.base, path, number); }));
+  const usable = opened.filter(function(item){ return item.ep; });
+  const expected = Number(expectedMal) || 0;
+  const exact = usable.find(function(item){ return expected && Number(item.ep.mal) === expected; });
+  if (exact) return exact;
+  const unverifiable = usable.filter(function(item){ return !expected || !Number(item.ep.mal); });
+  if (found.paths.length === 1 && unverifiable.length === 1) return unverifiable[0];
+  if (usable.length) return {stage:"IDENTITY CONFLICT"};
+  return {stage:(opened[0] && opened[0].stage) || "EPISODE NOT FOUND"};
 }
 
 
@@ -467,14 +602,14 @@ async function getStreams(inputId, mediaType, season, episode) {
 
   const identityStep = await timed(
     helperStep.value.resolveAnimeIdentity(inputId, mediaType, season, episode, TMDB_API_KEY),
-    3500
+    8000
   );
   if (!identityStep.ok) {
     return [diag(identityStep.timeout ? "IDENTITY RESOLVE TIMEOUT" : "IDENTITY RESOLVE FAIL",
       identityStep.error || "Anime identity did not resolve within the diagnostic budget")];
   }
 
-  const identity = identityStep.value;
+  let identity = identityStep.value;
   if (!identity || !identity.isAnime) {
     return [diag("IDENTITY NOT ANIME", "Shared identity returned no anime match for this item")];
   }
@@ -482,47 +617,39 @@ async function getStreams(inputId, mediaType, season, episode) {
   const mappedEpisode = String(mediaType || "tv").toLowerCase() === "movie"
     ? 1 : Number(identity.mappedEpisode || requestedEpisode || 1);
 
-  const searchStep = await timed(findSeries(identity), 4000);
+  const isMovie = String(mediaType || "tv").toLowerCase() === "movie";
+  const seasonNumber = Number(season == null ? 1 : season);
+  if (!isMovie && seasonNumber === 0) {
+    return [diag("UNSUPPORTED CONTENT", "Season 0 specials are not mapped to AniKoto entries")];
+  }
+  if (!isMovie && seasonNumber > 1) {
+    const seasonStep = await timed(seasonIdentity(inputId, seasonNumber, identity), 8000);
+    if (!seasonStep.ok || !seasonStep.value) {
+      return [diag(seasonStep.timeout ? "SEASON RESOLVE TIMEOUT" : "NO SEASON MATCH", "S" + seasonNumber + " has no verified season entry")];
+    }
+    identity = seasonStep.value;
+  }
+
+  const searchStep = await timed(findSeries(identity), 8000);
   if (!searchStep.ok) {
     return [diag(searchStep.timeout ? "SEARCH TIMEOUT" : "SEARCH FAIL",
       searchStep.error || "Current AniKoto VRF search did not complete")];
   }
 
   const found = searchStep.value;
-  if (!found || !found.path) {
+  if (!found) {
     return [diag("SEARCH NO MATCH",
       "Identity OK • no exact AniKoto title match • " + String(identity.title || (identity.animeAliases && identity.animeAliases[0]) || inputId))];
   }
 
-  const watchStep = await timed(
-    siteText(found.base, found.path + "/ep-" + mappedEpisode, {Referer:found.base + "/"}, 2200),
-    2500
-  );
-  if (!watchStep.ok || !watchStep.value) {
-    return [diag(watchStep.timeout ? "WATCH PAGE TIMEOUT" : "WATCH PAGE FAIL",
-      "Search OK • " + found.base + found.path + "/ep-" + mappedEpisode)];
+  const chosenStep = await timed(chooseEpisode(found, mappedEpisode, identity.malId), 6000);
+  if (!chosenStep.ok) return [diag("EPISODE API TIMEOUT", "Search OK • episode lookup did not complete")];
+  const chosen = chosenStep.value;
+  if (!chosen.ep) {
+    return [diag(chosen.stage, "Search OK • requested mapped episode " + mappedEpisode + " was not verified")];
   }
-
-  const animeId = parseAnimeId(watchStep.value);
-  if (!animeId) {
-    return [diag("ANIME ID MISSING", "Search/watch OK • #watch-main did not expose data-id/data-tip")];
-  }
-
-  const episodeStep = await timed(requestJson(
-    found.base + "/ajax/episode/list/" + encodeURIComponent(animeId) + "?vrf=" + vrfEncrypt(animeId),
-    {headers:{Accept:"application/json, text/javascript, */*; q=0.01",Referer:found.base + found.path,"X-Requested-With":"XMLHttpRequest"}},
-    2200
-  ), 2500);
-  if (!episodeStep.ok || !episodeStep.value) {
-    return [diag(episodeStep.timeout ? "EPISODE API TIMEOUT" : "EPISODE API FAIL",
-      "Identity/search/watch OK • animeId=" + animeId)];
-  }
-
-  const ep = parseEpisode(episodeStep.value && episodeStep.value.result, mappedEpisode);
-  if (!ep || !ep.ids) {
-    return [diag("EPISODE NOT FOUND",
-      "Episode API OK • requested mapped episode " + mappedEpisode + " had no server ids")];
-  }
+  const ep = chosen.ep;
+  found.path = chosen.path;
 
   const serverStep = await timed(requestJson(
     found.base + "/ajax/server/list?servers=" + encodeURIComponent(ep.ids),
@@ -540,7 +667,8 @@ async function getStreams(inputId, mediaType, season, episode) {
   }
 
   const stats = {targets:0, embeds:0, resolved:0, tcdn:0};
-  const work = servers.slice(0,6).map(async function(server) {
+  const completed = [];
+  const work = servers.map(async function(server) {
     try {
       const targetStep = await timed(requestJson(
         found.base + "/ajax/server?get=" + encodeURIComponent(server.id),
@@ -557,19 +685,22 @@ async function getStreams(inputId, mediaType, season, episode) {
       const resolvedStep = await timed(resolveEmbed(embed, found.base, found.base + found.path + "/ep-" + mappedEpisode), 3000);
       if (!resolvedStep.ok || !resolvedStep.value) return null;
       stats.resolved++;
-      return rowFor(identity, season, requestedEpisode, server, resolvedStep.value);
+      const row = rowFor(identity, season, requestedEpisode, server, resolvedStep.value);
+      completed.push(row);
+      const checked = await verifyRow(row);
+      completed[completed.indexOf(row)] = checked;
+      return checked;
     } catch (_) { return null; }
   });
 
-  const allStep = await timed(Promise.all(work), 4200);
-  if (!allStep.ok) {
+  // A slow server must not discard the rows that already resolved.
+  const allStep = await timed(Promise.all(work), 9000);
+  if (!allStep.ok && !completed.length) {
     return [diag("EMBED RESOLVE TIMEOUT",
       "servers=" + servers.length + " targets=" + stats.targets + " embeds=" + stats.embeds + " tcdn=" + stats.tcdn + " resolved=" + stats.resolved)];
   }
 
-  const rows = (allStep.value || []).filter(Boolean);
-  const seen = new Set();
-  const playable = rows.filter(function(r){ if (seen.has(r.url)) return false; seen.add(r.url); return true; }).slice(0,6);
+  const playable = finalRows(allStep.ok ? (allStep.value || []).filter(Boolean) : completed);
   if (playable.length) return playable;
 
   return [diag("NO PLAYABLE EMBED",
