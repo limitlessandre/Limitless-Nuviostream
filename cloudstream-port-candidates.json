@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 209,
-  "no_obvious_native_overlap_count": 203,
+  "cloudstream_provider_count": 210,
+  "no_obvious_native_overlap_count": 204,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 6,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -51,7 +51,7 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "version": 777,
+      "version": 778,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -194,7 +194,7 @@
         "AsianDrama",
         "Anime"
       ],
-      "version": 43,
+      "version": 44,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -666,7 +666,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 15,
+      "version": 16,
       "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {
@@ -737,7 +737,7 @@
         "Anime",
         "TvSeries"
       ],
-      "version": 2,
+      "version": 4,
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
       "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
       "overlap": {
@@ -839,7 +839,7 @@
         "AnimeMovie",
         "OVA"
       ],
-      "version": 23,
+      "version": 25,
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija.cs3",
       "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
       "overlap": {
@@ -939,7 +939,7 @@
         "Anime",
         "Cartoon"
       ],
-      "version": 16,
+      "version": 17,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -1789,7 +1789,7 @@
         "AnimeMovie",
         "OVA"
       ],
-      "version": 105,
+      "version": 106,
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
       "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
       "overlap": {
@@ -1813,7 +1813,7 @@
         "AnimeMovie",
         "OVA"
       ],
-      "version": 56,
+      "version": 57,
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
       "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
       "overlap": {
@@ -2021,7 +2021,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 2,
+      "version": 4,
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
       "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
       "overlap": {
@@ -2067,7 +2067,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 2,
+      "version": 4,
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
       "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
       "overlap": {
@@ -2297,7 +2297,7 @@
       "tvTypes": [
         "Movie"
       ],
-      "version": 2,
+      "version": 4,
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Easterneuropeanmovies.cs3",
       "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
       "overlap": {
@@ -2335,20 +2335,20 @@
       ]
     },
     {
-      "internalName": "EclipsiaBDIX",
-      "name": "EclipsiaBDIX",
-      "description": "Bangladesh Only",
+      "internalName": "EclipsiaArchive",
+      "name": "EclipsiaArchive",
+      "description": "Internet Archive & WikiMedia",
       "language": "en",
       "tvTypes": [
         "Movie",
         "TvSeries"
       ],
-      "version": 13,
-      "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
+      "version": 11,
+      "url": "https://cs.eclipsia.dpdns.org/eclipsiaarchive.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {
         "status": "no-obvious-overlap",
-        "score": 0.5,
+        "score": 0.375,
         "native_matches": []
       },
       "priority": "low-priority",
@@ -2665,7 +2665,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 2,
+      "version": 4,
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
       "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
       "overlap": {
@@ -2985,7 +2985,7 @@
       "tvTypes": [
         "Movie"
       ],
-      "version": 2,
+      "version": 4,
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
       "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
       "overlap": {
@@ -3506,6 +3506,28 @@
       ]
     },
     {
+      "internalName": "ToonTales",
+      "name": "ToonTales",
+      "description": "ToonTales",
+      "language": "en",
+      "tvTypes": [
+        "Cartoon"
+      ],
+      "version": 7,
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3",
+      "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.381,
+        "native_matches": []
+      },
+      "priority": "low-priority",
+      "priority_score": 1,
+      "reasons": [
+        "Cartoon coverage"
+      ]
+    },
+    {
       "internalName": "Arte",
       "name": "Arte",
       "description": "Concerti, documentari, ecc.. in arte.tv",
@@ -3654,7 +3676,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 65,
+      "version": 66,
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
       "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
       "overlap": {
@@ -3726,7 +3748,7 @@
         "TvSeries",
         "Live"
       ],
-      "version": 8,
+      "version": 10,
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija-box.cs3",
       "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
       "overlap": {
@@ -4889,7 +4911,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 11,
+      "version": 12,
       "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {

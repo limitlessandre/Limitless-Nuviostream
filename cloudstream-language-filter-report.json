@@ -7,7 +7,7 @@
   ],
   "keep_unknown_language": false,
   "keep_multilingual": true,
-  "excluded_count": 613,
+  "excluded_count": 608,
   "excluded": [
     {
       "internalName": "3isk",
@@ -1138,20 +1138,6 @@
       "reason": "no-allowed-language"
     },
     {
-      "internalName": "AsyaFanatikleri",
-      "name": "AsyaFanatikleri",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFanatikleri.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
       "internalName": "AsyaFilmIzle",
       "name": "AsyaFilmIzle",
       "source": "BigBullApp",
@@ -1943,20 +1929,6 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CineVoodProvider.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "Cizgimax",
-      "name": "Cizgimax",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Cizgimax.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -2970,6 +2942,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "EclipsiaBDIX",
+      "name": "EclipsiaBDIX",
+      "source": "Eclipsia",
+      "sourceRepo": "https://cs.eclipsia.dpdns.org/repo.json",
+      "language": [
+        "bn"
+      ],
+      "normalizedLanguages": [
+        "bn"
+      ],
+      "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "Egibest",
       "name": "Egibest",
       "source": "Cartoony Repo",
@@ -3205,20 +3191,6 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmBurada.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "FilmciBaba",
-      "name": "FilmciBaba",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -4893,20 +4865,6 @@
         "id"
       ],
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/LayarKacaProvider.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "LiderFilm",
-      "name": "LiderFilm",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LiderFilm.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -6634,20 +6592,6 @@
       "reason": "no-allowed-language"
     },
     {
-      "internalName": "Sinecini",
-      "name": "Sinecini",
-      "source": "BigBullApp",
-      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-      "language": [
-        "tr"
-      ],
-      "normalizedLanguages": [
-        "tr"
-      ],
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinecini.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
       "internalName": "SinemaCX",
       "name": "SinemaCX",
       "source": "BigBullApp",
@@ -7293,20 +7237,6 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Toonstream.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "ToonTales",
-      "name": "ToonTales",
-      "source": "Phisher Repo",
-      "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-      "language": [
-        "hi"
-      ],
-      "normalizedLanguages": [
-        "hi"
-      ],
-      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3",
       "reason": "no-allowed-language"
     },
     {

@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **209**  
-No obvious native overlap: **203**  
+Filtered CloudStream providers: **210**  
+No obvious native overlap: **204**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **6**
 
@@ -111,7 +111,7 @@ Exact/alias overlap: **6**
 - **Dulo** (`Dulo`) — en; Movie, TvSeries — The Dulo source only, powered by the PlavioHD addon.
 - **Easterneuropeanmovies** (`Easterneuropeanmovies`) — en; Movie — Doğu Avrupa sineması film arşivi (İngilizce altyazılı).
 - **Eclipsia** (`Eclipsia`) — en; Movie, TvSeries — Curated collection of Providers
-- **EclipsiaBDIX** (`EclipsiaBDIX`) — en; Movie, TvSeries — Bangladesh Only
+- **EclipsiaArchive** (`EclipsiaArchive`) — en; Movie, TvSeries — Internet Archive & WikiMedia
 - **Einthusan** (`Einthusan`) — en; Movie, TvSeries — The Einthusan source only, powered by the PlavioHD addon.
 - **FourKHDHub** (`FourKHDHub`) — en; Movie, TvSeries — 4K Movies Extension by HDHUB4U
 - **FullMatchShows** (`Replaymatch`) — en; Movie, Others, live
@@ -162,6 +162,7 @@ Exact/alias overlap: **6**
 - **YoTurkish** (`YoTurkish`) — en; TvSeries — YoTurkish - is the most favorite website for watching turkish series with english subtitles for free online, only at yoturkish.to
 - **YTS** (`YTS`) — en; Movie, Torrent — YTS Movies 4K Support (Torrent)
 - **Supercartoons** (`Supercartoons`) — en; Cartoon — Watch Cartoons Online. Here you can Watch old Classical Cartoons like Bugs Bunny, Mickey Mouse, Pink Panther, Tom and Jerry and Many Many More!
+- **ToonTales** (`ToonTales`) — en; Cartoon — ToonTales
 
 ## Utility / manual-review unique candidates
 

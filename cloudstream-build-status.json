@@ -5,11 +5,11 @@
   "repositories_using_cache": 1,
   "repositories_failed_without_cache": 0,
   "repositories_excluded_as_meta": 1,
-  "raw_plugin_entries": 882,
-  "eligible_plugin_entries_before_dedupe": 230,
-  "unique_plugins": 209,
+  "raw_plugin_entries": 878,
+  "eligible_plugin_entries_before_dedupe": 231,
+  "unique_plugins": 210,
   "duplicate_groups": 19,
-  "language_filtered_entries": 613,
+  "language_filtered_entries": 608,
   "unknown_language_metadata_entries": 31,
   "inactive_filtered_entries": 39,
   "meta_plugin_entries_filtered": 0,
@@ -239,7 +239,7 @@
       "name": "Eclipsia",
       "url": "https://cs.eclipsia.dpdns.org/repo.json",
       "status": "ok",
-      "plugins": 5,
+      "plugins": 6,
       "verified": false
     },
     {
@@ -267,7 +267,7 @@
       "name": "BigBullApp",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
       "status": "ok",
-      "plugins": 185,
+      "plugins": 180,
       "verified": false
     },
     {
