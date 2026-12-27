@@ -7,7 +7,7 @@
   ],
   "keep_unknown_language": false,
   "keep_multilingual": true,
-  "excluded_count": 608,
+  "excluded_count": 613,
   "excluded": [
     {
       "internalName": "3isk",
@@ -1932,6 +1932,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "Cizgimax",
+      "name": "Cizgimax",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Cizgimax.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "CizgiSite",
       "name": "CizgiSite",
       "source": "BigBullApp",
@@ -3194,6 +3208,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "FilmciBaba",
+      "name": "FilmciBaba",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "FilmDozu",
       "name": "FilmDozu",
       "source": "BigBullApp",
@@ -3815,6 +3843,20 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDCehennemi.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "HDFilmCehennemi",
+      "name": "HDFilmCehennemi",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -5948,6 +5990,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "P720pizle",
+      "name": "P720pizle",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/P720pizle.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "PeliculasFlixProvider",
       "name": "PeliculasFlixProvider",
       "source": "Storm-ext Fork by redblacker8",
@@ -6723,6 +6779,20 @@
         "tr"
       ],
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SonAnime.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "SouthFreak",
+      "name": "SouthFreak",
+      "source": "Redowan's BDIX repository",
+      "sourceRepo": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/SouthFreak.cs3",
       "reason": "no-allowed-language"
     },
     {
