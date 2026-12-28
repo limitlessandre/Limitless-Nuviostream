@@ -27,6 +27,8 @@ Nexus commit log for this effort is appended below as each provider lands.
 
 - 2026-12-25 round 3: Stremio, SkyStream, Hikari and 8 Nuvio manifest repos mined (see `candidates.md` Round 3); no unblocked independent family found. Classics mapping documented in `CLASSICS-TMDB-MAPPING.md` (deferred).
 
+- 2026-12-28: URGENT existing-provider bug, see `TUBI-WRONG-SERIES-BUG.md` (awaiting owner approval to fix). Tubi rows for lineup cartoons must NOT be counted as coverage. Owner directive on Vidrock/VidSrc prototypes: declined (unlicensed sources); licensed sources only.
+
 **Resume action:** continue mining Kodi `plugin.video.*`, SkyStream/Hikari plugin lists and Stremio addons returning direct HTTP streams for an unblocked, non-Aoneroom, non-embed-aggregator family; only 1 of the target ≤10 providers exists so far.
 
 ---
