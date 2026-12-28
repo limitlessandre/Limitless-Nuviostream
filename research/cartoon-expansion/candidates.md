@@ -64,3 +64,10 @@ Mined manifests: A2R14N, Abinanthankv, D3adlyRocket All-in-One (66 providers), J
 | 1shows, cinefreak, vidking/videasy, vidlove, yflix, dooflix | UNREACHABLE | host not reachable via egress proxy / not resolvable |
 | Hikari / SkyStream | MINED | app source only lists third-party repos (same CloudStream/Nuvio repos above); no new first-party source |
 | Classics (Looney Tunes, Tom and Jerry) | DEFERRED | see `CLASSICS-TMDB-MAPPING.md` |
+
+## Round 4 (2026-12-28): free first-party services
+| Source | Result |
+|---|---|
+| PBS KIDS content API | IMPLEMENTED (0.1.0) |
+| The CW (`cwtv.com/feed/app-2`) | UNVERIFIED. Catalogue lists Speed Racer (52), Danger Mouse (49), Monsuno (65), Strange Hill High (26), The Goode Family (13), but the video feed returned 0 items in every query form tried from this sandbox. Cause not determined (region or wrong parameters). DRM status unknown |
+| Kidoodle, RetroCrush, Toon Goggles, Plex, Xumo, Roku Channel | Home pages answer; playback not examined in this round |
