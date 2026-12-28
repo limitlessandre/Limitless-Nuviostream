@@ -1,0 +1,49 @@
+{
+  "policy": {
+    "provider": "Tubi"
+  },
+  "items": [
+    {
+      "row": {
+        "name": "Tubi • HD 720p • [DUB]",
+        "url": "https://cdn.invalid/asset/720.m3u8",
+        "quality": "720p",
+        "language": "English"
+      },
+      "evidence": {
+        "media": {
+          "validated": true,
+          "height": 720,
+          "audioLanguage": "en"
+        }
+      }
+    },
+    {
+      "row": {
+        "name": "Tubi • SD 480p • [DUB]",
+        "url": "https://cdn.invalid/asset/480.m3u8",
+        "quality": "480p",
+        "language": "English"
+      },
+      "evidence": {
+        "media": {
+          "validated": true,
+          "height": 480,
+          "audioLanguage": "en"
+        }
+      }
+    }
+  ],
+  "candidateInventory": [
+    {
+      "url": "https://cdn.invalid/asset/720.m3u8",
+      "validated": true,
+      "height": 720
+    },
+    {
+      "url": "https://cdn.invalid/asset/480.m3u8",
+      "validated": true,
+      "height": 480
+    }
+  ]
+}

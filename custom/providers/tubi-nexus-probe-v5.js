@@ -83,8 +83,9 @@ async function request(url,opts){
 async function tmdbInfo(inputId,mediaType){
   const type=String(mediaType||"tv").toLowerCase()==="movie"?"movie":"tv",raw=String(inputId||"").trim();let id=/^\d+$/.test(raw)?Number(raw):null;
   if(!id&&/^tt\d+$/i.test(raw)){const f=await request(`https://api.themoviedb.org/3/find/${encodeURIComponent(raw)}?api_key=${TMDB_API_KEY}&external_source=imdb_id`);const list=type==="movie"?f.data&&f.data.movie_results:f.data&&f.data.tv_results;id=Array.isArray(list)&&list[0]&&list[0].id?Number(list[0].id):null;}
-  if(!id)return null;const r=await request(`https://api.themoviedb.org/3/${type}/${id}?api_key=${TMDB_API_KEY}&append_to_response=external_ids`),d=r.data;if(!d)return null;
-  return{id,type,title:clean(type==="movie"?(d.title||d.original_title):(d.name||d.original_name)),year:clean(type==="movie"?d.release_date:d.first_air_date).slice(0,4),imdb:clean(d.imdb_id||(d.external_ids&&d.external_ids.imdb_id))};
+  if(!id)return null;const r=await request(`https://api.themoviedb.org/3/${type}/${id}?api_key=${TMDB_API_KEY}&append_to_response=external_ids,alternative_titles`),d=r.data;if(!d)return null;
+  const alt=d.alternative_titles||{},altTitles=(alt.results||alt.titles||[]).filter(t=>/^(US|GB|CA|AU)$/.test(t&&t.iso_3166_1)).map(t=>clean(t.title));
+  return{id,type,originalTitle:clean(d.original_name||d.original_title),altTitles,title:clean(type==="movie"?(d.title||d.original_title):(d.name||d.original_name)),year:clean(type==="movie"?d.release_date:d.first_air_date).slice(0,4),imdb:clean(d.imdb_id||(d.external_ids&&d.external_ids.imdb_id))};
 }
 
 async function anonymousToken(deviceId){
@@ -113,6 +114,85 @@ function itemYear(x){return clean(x&&(x.year||x.release_year||x.releaseYear)).sl
 function typeOkay(x,wanted){const t=itemType(x);if(!t)return true;if(wanted==="tv")return /series|show|^s$|tv/.test(t)&&!/^v$|movie|film/.test(t);return /movie|film|^v$/.test(t)&&!/series|show|^s$/.test(t);}
 function resourceSummary(d){const list=Array.isArray(d&&d.video_resources)?d.video_resources:[];let clear=0,drm=0,first="";const types=[];for(const r of list){const t=clean(r&&r.type).toLowerCase(),u=clean(r&&r.manifest&&r.manifest.url);if(t&&!types.includes(t))types.push(t);if(u&&(/widevine|playready|fairplay/.test(t)||clean(r&&r.license_server&&r.license_server.url)))drm++;else if(u&&/hlsv3|hlsv6|dash/.test(t)){clear++;if(!first)first=u;}}let host="";try{if(first)host=new URL(first).host;}catch(_){}return{total:list.length,clear,drm,types,host};}
 
+// ---- Identity rules. A title fragment is never proof of identity. ----
+// Series: normalized title equality with a TMDB title or alias. A longer/shorter
+// catalogue title is only accepted when the episode title independently matches.
+// Episode: the requested season, then the TMDB episode title, then the number.
+function foldText(v){const s=clean(v);return (s.normalize?s.normalize("NFKD").replace(/[\u0300-\u036f]/g,""):s).toLowerCase().replace(/['’‘]/g,"").replace(/&/g," and ");}
+function seriesKey(v){return norm(foldText(v).replace(/\((19|20)\d\d\)\s*$/,"")).replace(/^the /,"").replace(/ /g,"");}
+function seriesWords(v){return " "+norm(foldText(v)).replace(/^the /,"")+" ";}
+function yearGap(a,b){a=Number(a)||0;b=Number(b)||0;return a&&b?Math.abs(a-b):null;}
+function identityNames(info){
+  if(info.seasonTitles&&info.seasonTitles.length)return info.seasonTitles;
+  return [info.title,info.originalTitle].concat(info.altTitles||[]).filter(n=>seriesKey(n));
+}
+function identityCandidates(scored,info,type){
+  const names=identityNames(info),keys=names.map(seriesKey),exact=[],extended=[];
+  for(const c of scored){
+    const gap=yearGap(c.year,info.year);
+    if(keys.includes(seriesKey(c.title))){if(type!=="movie"||gap===null||gap<=1)exact.push({...c,exact:true,gap});continue;}
+    if(type!=="tv")continue;
+    const words=seriesWords(c.title);
+    if(names.some(n=>{const w=seriesWords(n);return words.includes(w)||w.includes(words);}))extended.push({...c,exact:false,gap});
+  }
+  exact.sort((a,b)=>(a.gap===null?99:a.gap)-(b.gap===null?99:b.gap));
+  return exact.concat(extended).slice(0,3);
+}
+const ROMAN={i:"1",ii:"2",iii:"3",iv:"4",v:"5"},NUMWORD={one:"1",two:"2",three:"3",four:"4",five:"5"};
+function episodeName(v){return clean(v).replace(/^S\d+\s*:?\s*E\d+\s*[-–:]?\s*/i,"");}
+function episodeKey(v){
+  let t=foldText(episodeName(v)).replace(/\b(?:part|pt)\.?\s*(\d+|iv|v|i{1,3}|one|two|three|four|five)\b/g,(m,n)=>" part "+(ROMAN[n]||NUMWORD[n]||n)+" ").replace(/\((\d+|iv|v|i{1,3})\)\s*$/,(m,n)=>" part "+(ROMAN[n]||n));
+  return norm(t).replace(/^(?:the|a|an) /,"").replace(/ /g,"");
+}
+function genericName(v){const k=norm(foldText(episodeName(v)));return !k||/^(?:episode|ep|chapter|part)? ?\d+$/.test(k);}
+function oneEditApart(a,b){
+  if(Math.min(a.length,b.length)<10||Math.abs(a.length-b.length)>1||a.replace(/\D/g,"")!==b.replace(/\D/g,""))return false;
+  let i=0;while(i<a.length&&a[i]===b[i])i++;
+  const x=a.slice(i),y=b.slice(i),swapped=x.length===y.length&&x[0]===y[1]&&x[1]===y[0]&&x.slice(2)===y.slice(2);return swapped||x.slice(1)===y.slice(1)||x.slice(1)===y||x===y.slice(1);
+}
+function segments(v){return episodeName(v).split(/\s*(?:\/|;|\|)\s*/).map(episodeKey).filter(Boolean);}
+// Equal titles, equal combined-segment sets, or a catalogue file that bundles the
+// requested episode with others. Half of a requested two-segment episode is not a match.
+function episodeTitleMatches(catalogue,wanted){
+  if(genericName(catalogue)||genericName(wanted))return false;
+  const a=episodeKey(catalogue),b=episodeKey(wanted);
+  if(a===b||oneEditApart(a,b))return true;
+  const have=segments(catalogue),need=segments(wanted);
+  return need.length>0&&have.length>=need.length&&need.every(n=>have.some(h=>h===n||oneEditApart(h,n)));
+}
+function catalogueEpisodes(data){
+  const out=[],groups=data&&Array.isArray(data.children)?data.children:[];
+  for(const g of groups){
+    const inner=g&&Array.isArray(g.children)?g.children:null,label=inner&&String(g.title||"").match(/season\s*(\d+)/i);
+    for(const x of inner||[g]){
+      if(!x||!itemId(x))continue;
+      const coded=itemTitle(x).match(/^S(\d+)\s*:?\s*E(\d+)/i);
+      out.push({raw:x,season:coded?Number(coded[1]):(label?Number(label[1]):null),number:Number(x.episode_number||x.episode||x.num||(coded&&coded[2])||0),title:itemTitle(x)});
+    }
+  }
+  return out;
+}
+// coordinatesProve: exact series identity with a compatible year may stand on
+// season/episode alone when either side has no real episode title.
+function pickEpisode(list,wantedS,wantedE,wantedName,coordinatesProve){
+  const inSeason=list.filter(e=>e.season===null||e.season===wantedS);
+  const numbered=inSeason.filter(e=>e.season===wantedS&&e.number===wantedE);
+  const titled=inSeason.filter(e=>episodeTitleMatches(e.title,wantedName));
+  const both=titled.filter(e=>numbered.includes(e));
+  if(both.length)return{ep:both[0].raw};
+  if(titled.length===1)return{ep:titled[0].raw};
+  if(titled.length>1)return{code:"IDENTITY CONFLICT"};
+  if(!numbered.length)return{code:"NO EPISODE MATCH"};
+  if(coordinatesProve&&(genericName(wantedName)||genericName(numbered[0].title)))return{ep:numbered[0].raw};
+  return{code:"IDENTITY CONFLICT"};
+}
+// Anime keeps its earlier episode mapping; its identity comes from the anime layer.
+function pickAnimeEpisode(data,wantedE){
+  const groups=data&&Array.isArray(data.children)?data.children:[],kids=[];
+  for(const group of groups){const inner=group&&Array.isArray(group.children)?group.children:[];if(inner.length)kids.push(...inner);else if(group&&typeof group==="object"&&itemId(group))kids.push(group);}
+  return kids.find(x=>Number(x&&x.episode_number||x&&x.episode||x&&x.num||0)===wantedE)||(wantedE>0&&kids.length>=wantedE?kids[wantedE-1]:null);
+}
+
 async function getStreams(inputId,mediaType,season,episode){
   const rows=[],type=String(mediaType||"tv").toLowerCase()==="movie"?"movie":"tv",info=await tmdbInfo(inputId,type);if(!info)return[diag("TMDB",`unable to resolve ${inputId}`)];
   const display=type==="movie"?`${info.title}${info.year?` (${info.year})`:""}`:`${info.title} S${String(Number(season||1)).padStart(2,"0")}E${String(Number(episode||1)).padStart(2,"0")}`;
@@ -128,19 +208,34 @@ async function getStreams(inputId,mediaType,season,episode){
   const scored=items.map(x=>({raw:x,id:itemId(x),title:itemTitle(x),kind:itemType(x),year:itemYear(x),score:score(itemTitle(x),info.title)+(itemYear(x)&&info.year&&itemYear(x)===info.year?15:0)})).sort((a,b)=>b.score-a.score);
   rows.push(diag("API SEARCH",`${sr.status||"ERR"} • json=${sr.data?"yes":"no"} • items=${items.length} • matched=${scored.length}`,display));
   for(const c of scored.slice(0,4))rows.push(diag("API CANDIDATE",`score=${c.score} • id=${c.id} • type=${c.kind||"?"} • year=${c.year||"?"} • ${c.title}`,display));
-  if(!scored.length||scored[0].score<70){rows.push(diag("VERDICT","bearer auth works, but no safe Tubi title match was found",display));return rows.slice(0,18);}
+  const isAnime=!!info.isAnime,noSeries=()=>[diag(typeof hadJson!=="undefined"&&!hadJson?"NETWORK FAILED":"NO SERIES MATCH",typeof hadJson!=="undefined"&&!hadJson?"Tubi search did not answer":"Tubi has no title that matches this one",display)];
+  const candidates=isAnime?(scored.length&&scored[0].score>=70?[scored[0]]:[]):identityCandidates(scored,info,type);
+  if(!candidates.length)return noSeries();
 
-  const best=scored[0];let targetId=best.id;
+  let targetId=candidates[0].id,episodePayload=null;
   if(type==="tv"){
-    const seasonsRes=await request(`${CONTENT}/api/v3/series/${encodeURIComponent(best.id)}/episodes?platform=web`,{headers:sh}),seasons=seasonsRes.data&&Array.isArray(seasonsRes.data.episodes_by_season)?seasonsRes.data.episodes_by_season:[];
-    rows.push(diag("SEASONS",`${seasonsRes.status||"ERR"} • json=${seasonsRes.data?"yes":"no"} • seasons=${seasons.length}`,display));
     const wantedS=Number(season||1),wantedE=Number(episode||1);
-    const params={app_id:"tubitv",platform:"web",content_id:best.id,device_id:auth.deviceId,include_channels:"true","video_resources[]":"hlsv6","pagination[season]":wantedS,"pagination[page_in_season]":1,"pagination[page_size_in_season]":20};
-    let cu=`${CONTENT}/api/v3/content?${qs(params)}&video_resources%5B%5D=hlsv3&video_resources%5B%5D=hlsv6_widevine_nonclearlead&limit_resolutions%5B%5D=h264_1080p&limit_resolutions%5B%5D=h265_1080p`;
-    const page=await request(cu,{headers:sh}),kids=page.data&&Array.isArray(page.data.children)?page.data.children:[];
-    const ep=kids.find((x,i)=>Number(x&&x.episode_number||x&&x.episode||x&&x.num||(i+1))===wantedE);
-    rows.push(diag("EPISODE MAP",`${page.status||"ERR"} • children=${kids.length} • S${wantedS}E${wantedE}=${ep&&itemId(ep)?"id="+itemId(ep):"not found"}`,display));
-    if(!ep||!itemId(ep)){rows.push(diag("VERDICT","bearer auth and title search work, but episode mapping needs adjustment",display));return rows.slice(0,18);}targetId=itemId(ep);
+    let wantedName="",code="NO EPISODE MATCH";
+    if(!isAnime){
+      const t=await request(`https://api.themoviedb.org/3/tv/${info.id}/season/${wantedS}?api_key=${TMDB_API_KEY}`),list=t.data&&t.data.episodes;
+      if(!Array.isArray(list))return[diag("METADATA FAILED","TMDB episode titles unavailable, identity cannot be checked",display)];
+      const wanted=list.find(x=>Number(x.episode_number)===wantedE);
+      if(!wanted)return[diag("NO EPISODE MATCH",`TMDB has no S${wantedS}E${wantedE}`,display)];
+      wantedName=clean(wanted.name);
+    }
+    for(const c of candidates){
+      const params={app_id:"tubitv",platform:"web",content_id:c.id,device_id:auth.deviceId,include_channels:"true","video_resources[]":"hlsv6","pagination[season]":wantedS,"pagination[page_in_season]":1,"pagination[page_size_in_season]":50};
+      const cu=`${CONTENT}/api/v3/content?${qs(params)}&video_resources%5B%5D=hlsv3&video_resources%5B%5D=hlsv6_widevine_nonclearlead&limit_resolutions%5B%5D=h264_1080p&limit_resolutions%5B%5D=h265_1080p`;
+      const page=await request(cu,{headers:sh});
+      const picked=isAnime?{ep:pickAnimeEpisode(page.data,wantedE)}:pickEpisode(catalogueEpisodes(page.data),wantedS,wantedE,wantedName,c.exact&&(!!info.seasonTitles||c.gap===null||c.gap<=1));
+      if(picked.ep&&itemId(picked.ep)){episodePayload=picked.ep;targetId=itemId(picked.ep);break;}
+      // A merely similar title that fails the episode check is a different show.
+      if(c.exact&&picked.code==="IDENTITY CONFLICT")code=picked.code;
+    }
+    if(!episodePayload){
+      if(!isAnime&&!candidates.some(c=>c.exact))return noSeries();
+      return[diag(code,code==="IDENTITY CONFLICT"?`Tubi S${wantedS}E${wantedE} is a different episode title`:`Tubi has no verified S${wantedS}E${wantedE}`,display)];
+    }
   }
 
   const cp={app_id:"tubitv",platform:"web",content_id:targetId,device_id:auth.deviceId,include_channels:"true","video_resources[]":"hlsv6"};
