@@ -67,7 +67,7 @@ Copy into Drive: `repo-catalog.csv` → doc 05 (or a Sheet); `coverage-matrix.md
 1. Operator: native Nuvio Mobile/Desktop acceptance of both providers using `diagnostic-safety/NATIVE_VALIDATION.md` (manual, First Stream, Regex, binge, next-episode, fallback, Reuse Last Link; plus Pluto Authorization-header playback and IA 1080p MP4 + .srt).
 2. Operator decision on 111477 (Cloudflare-gated open directory covering ~20 lineup shows) and PrimeSrc: only an authorised access path can unblock; do not bypass.
 3. Decide on Matroska/HEVC support for IA (would lift Regular Show/Gravity Falls S2/Steven Universe-type items to 1080p).
-4. Mine remaining ecosystems for further first-party free sources (Kodi `plugin.video.*`, SkyStream/Hikari plugin lists).
+4. Mine remaining ecosystems for additional compatible source implementations (Kodi `plugin.video.*`, SkyStream/Hikari plugin lists).
 5. Commission the typed-diagnostics client change (see `DIAGNOSTICS.md`).
 6. Pre-existing failing suites on Nexus (4 NetMirror/AsiaFlix probes) need separate triage.
 
