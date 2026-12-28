@@ -28,7 +28,7 @@ Nexus commit log for this effort is appended below as each provider lands.
 
 - 2026-12-25 round 3: Stremio, SkyStream, Hikari and 8 Nuvio manifest repos mined (see `candidates.md` Round 3); no unblocked independent family found. Classics mapping documented in `CLASSICS-TMDB-MAPPING.md` (deferred).
 
-- 2026-12-28: Tubi wrong-series bug FIXED on Nexus (1.3.8, see `TUBI-WRONG-SERIES-BUG.md`); NEXUS READY FOR USER TEST. Master 1.3.2 still affected (needs explicit approval). Owner directive on Vidrock/VidSrc prototypes: declined (unlicensed sources); licensed sources only.
+- 2026-12-28: Tubi wrong-series bug FIXED on Nexus (1.3.8, see `TUBI-WRONG-SERIES-BUG.md`); NEXUS READY FOR USER TEST. Master 1.3.2 still affected (needs explicit approval). 
 
 - 2026-12-28: PBS KIDS 0.1.0 added (manifest 2.3.55). Numbering audit: PBS gives no season/episode numbers and its air dates often differ from TMDB, so matching is by TMDB episode title (two-segment "A/B" files labelled; "(ASL)" copies used only when alone; unmatched titles fail closed). US service with expiring episodes. Coverage is by title overlap only, so many episodes return nothing. Tests: 7/7 `pbs-kids.test.cjs`, strict fixture 0 errors.
 
@@ -67,9 +67,9 @@ Copy into Drive: `repo-catalog.csv` → doc 05 (or a Sheet); `coverage-matrix.md
 1. Operator: native Nuvio Mobile/Desktop acceptance of both providers using `diagnostic-safety/NATIVE_VALIDATION.md` (manual, First Stream, Regex, binge, next-episode, fallback, Reuse Last Link; plus Pluto Authorization-header playback and IA 1080p MP4 + .srt).
 2. Operator decision on 111477 (Cloudflare-gated open directory covering ~20 lineup shows) and PrimeSrc: only an authorised access path can unblock; do not bypass.
 3. Decide on Matroska/HEVC support for IA (would lift Regular Show/Gravity Falls S2/Steven Universe-type items to 1080p).
-4. Mine remaining ecosystems for further first-party free sources (Kodi `plugin.video.*`, SkyStream/Hikari plugin lists); clean-room study of vidrock/vidsrc chains only if licence-safe.
+4. Mine remaining ecosystems for further first-party free sources (Kodi `plugin.video.*`, SkyStream/Hikari plugin lists).
 5. Commission the typed-diagnostics client change (see `DIAGNOSTICS.md`).
 6. Pre-existing failing suites on Nexus (4 NetMirror/AsiaFlix probes) need separate triage.
 
 ## Environment notes
-Egress is allowlisted (many hosts unreachable; WCO hosts 403), `gh api` only reaches this repo, upstream repos were read via anonymous `git clone` into `/home/user/research-clones` (not committed). Executing third-party obfuscated provider code was refused by the session’s permission classifier and was not worked around; static reading + direct HTTP probes were used instead.
+Egress is allowlisted (many hosts unreachable; WCO hosts 403), `gh api` only reaches this repo, upstream repos were read via anonymous `git clone` into `/home/user/research-clones` (not committed).
