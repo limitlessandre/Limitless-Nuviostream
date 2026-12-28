@@ -27,7 +27,7 @@ Nexus commit log for this effort is appended below as each provider lands.
 
 - 2026-12-25 round 3: Stremio, SkyStream, Hikari and 8 Nuvio manifest repos mined (see `candidates.md` Round 3); no unblocked independent family found. Classics mapping documented in `CLASSICS-TMDB-MAPPING.md` (deferred).
 
-- 2026-12-28: Tubi wrong-series bug FIXED on Nexus (1.3.7, see `TUBI-WRONG-SERIES-BUG.md`); NEXUS READY FOR USER TEST. Master 1.3.2 still affected (needs explicit approval). Owner directive on Vidrock/VidSrc prototypes: declined (unlicensed sources); licensed sources only.
+- 2026-12-28: Tubi wrong-series bug FIXED on Nexus (1.3.8, see `TUBI-WRONG-SERIES-BUG.md`); NEXUS READY FOR USER TEST. Master 1.3.2 still affected (needs explicit approval). Owner directive on Vidrock/VidSrc prototypes: declined (unlicensed sources); licensed sources only.
 
 **Resume action:** continue mining Kodi `plugin.video.*`, SkyStream/Hikari plugin lists and Stremio addons returning direct HTTP streams for an unblocked, non-Aoneroom, non-embed-aggregator family; only 1 of the target ≤10 providers exists so far.
 

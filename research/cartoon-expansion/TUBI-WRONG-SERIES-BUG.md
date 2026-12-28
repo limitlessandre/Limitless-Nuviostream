@@ -1,4 +1,4 @@
-# Existing Tubi provider returns the wrong show (found 2026-12-28) — FIXED on Nexus (1.3.7); Master 1.3.2 still affected
+# Existing Tubi provider returns the wrong show (found 2026-12-28) — FIXED on Nexus (1.3.8); Master 1.3.2 still affected
 
 Affects Nexus `limitless-tubi` 1.3.6 (`tubi-production-v4.js`) and Master `limitless-tubi` 1.3.2 (`tubi-master.js`). Owner approved the Nexus repair on 2026-12-28.
 
@@ -28,7 +28,7 @@ Where: `tubi-nexus-probe-v5.js` (matching and episode selection), `tubi-producti
 - Series: normalized equality with the TMDB title, original title, US/GB/CA/AU alternative titles, or Power Rangers season title. A longer/shorter title is used only if the requested episode title also matches. Year orders candidates; Tubi years are unreliable (Ed, Edd n Eddy 2008), so it does not reject exact series on its own.
 - Episode: requested season only; TMDB episode title first (follows different ordering), then number. Positional fallback removed. Coordinates alone only when a side has a generic title, the series is exact and the year is compatible.
 - Movies: exact title, year within 1 when both known.
-- Anime: unchanged (same scorer and episode mapping). Episode titles are NOT verified for anime.
+- Anime: same scorer and episode mapping. Episode titles are NOT verified for anime.
 
 ## Live comparison, old vs fixed (2026-12-28)
 - Refused now: AMP, Outdoor Adventure Time, Arn, Icons Unearthed; also the sequel "Peninsula" that was served for "Train to Busan".
@@ -40,3 +40,11 @@ Where: `tubi-nexus-probe-v5.js` (matching and episode selection), `tubi-producti
 
 ## Tests
 `tests/tubi-identity.test.cjs` (four reported failures plus positive cases), existing Tubi suites, strict fixture `tests/fixtures/tubi-strict.json` (hand-built from the live row shape). Native playback PENDING USER TEST.
+
+## Second wrong-show path (1.3.8)
+Spider-Man (1994) served "Super Adam": the shared identity layer marks animation with a JP production country as anime, which skipped the strict rules, and the alias "Hörümçək-Adam" normalized to the fragment "adam". Now the Tubi anime route needs Japanese original language or an explicit anime request, and non-Latin aliases are ignored (Tubi only; `anime-identity.js` untouched). Old-vs-new on InuYasha, Beyblade, Sailor Moon: identical. "Ten" now equals "10" (Ben 10 S1E1; Tubi copy is Widevine only).
+
+Open observation, pre-existing: Beyblade S1E1 (anime route) returns an episode titled in Spanish ("El asaltante de cuchillas"), tagged [UNK].
+
+## Lineup coverage with 1.3.8 (S1E1 and S2E1 checked)
+Playable lineup rows: none. Widevine only: Ed, Edd n Eddy, Teen Titans, Ben 10 (S2E1). Not in Tubi search: the other lineup shows. Outside the lineup, playable: Power Rangers, My Little Pony.

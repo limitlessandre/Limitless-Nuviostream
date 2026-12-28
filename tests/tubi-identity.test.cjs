@@ -18,7 +18,7 @@ async function run(world, season, episode, type = 'tv', inputId = '123') {
     if (url.includes('themoviedb')) {
       if (url.includes('/season/')) return world.seasonDown ? new Response('', { status: 503 }) : json({ episodes: world.tmdbEpisodes.map((name, i) => ({ episode_number: i + 1, name })) });
       return json(type === 'tv'
-        ? { id: Number(inputId), name: world.title, first_air_date: `${world.year}-01-01`, original_language: 'en', alternative_titles: { results: (world.aliases || []).map(title => ({ iso_3166_1: 'US', title })) } }
+        ? { id: Number(inputId), name: world.title, first_air_date: `${world.year}-01-01`, original_language: 'en', ...world.tmdb, alternative_titles: { results: (world.aliases || []).map(title => ({ iso_3166_1: 'US', title })) } }
         : { title: world.title, release_date: `${world.year}-01-01`, original_language: 'en', alternative_titles: { titles: [] } });
     }
     if (url.includes('signing_key')) return json({ id: 'k', key: 'a2V5' });
@@ -95,7 +95,7 @@ test('no positional fallback and no other season', async () => {
 
 test('combined, part-numbered and punctuated titles still match', async () => {
   for (const [tmdb, catalogue] of [['Pizza Day / Sleepover', 'Pizza Day; Sleepover'], ['Eugene\'s Bike', 'Downtown as Fruits / Eugenes Bike'],
-    ['A Zeo Beginning (1)', 'A Zeo Beginning (Pt. 1)'], ['The Mutiny, Part II', 'Mutiny (Part 2)'], ['Putty on the Brain', 'Putty on the Brian']]) {
+    ['A Zeo Beginning (1)', 'A Zeo Beginning (Pt. 1)'], ['The Mutiny, Part II', 'Mutiny (Part 2)'], ['Putty on the Brain', 'Putty on the Brian'], ['And Then There Were 10', 'And Then There Were Ten']]) {
     const r = await run(show('Ed, Edd n Eddy', 1999, ['x', tmdb], [edsCard([ep('12', 1, 2, catalogue)])]), 1, 2);
     assert.deepEqual(r.served, ['12'], `${tmdb} vs ${catalogue}`);
   }
@@ -149,4 +149,14 @@ test('Power Rangers seasons resolve to their own franchise card', async () => {
   // TMDB id 2328 is what switches the franchise mapping on.
   const r = await run(world, 4, 2, 'tv', '2328');
   assert.deepEqual(r.served, ['z2']);
+});
+
+// Spider-Man (1994) has a Japanese production country, so the shared layer calls it anime.
+test('a Western cartoon animated in Japan never takes the loose anime route', async () => {
+  const world = { ...show('Spider-Man', 1994, ['Night of the Lizard'], [card('7', 'Super Adam', 2024, 1, [ep('71', 1, 1, 'The Bully')])]),
+    tmdb: { original_language: 'en', genres: [{ id: 16 }], origin_country: ['US'], production_countries: [{ iso_3166_1: 'JP' }] },
+    aliases: ['H\u00f6r\u00fcm\u00e7\u0259k-Adam'] };
+  const r = await run(world, 1, 1);
+  assert.deepEqual(r.served, []);
+  assert.match(r.log, /NO SERIES MATCH/);
 });

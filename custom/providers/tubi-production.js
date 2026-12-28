@@ -38,7 +38,8 @@ async function __tubiEnrichAnimeIdentity(info,inputId,type,season,episode){
     const helper=await __tubiLoadIdentity();
     if(!helper)return {...info,aliases:[info.title],isAnime:false};
     const identity=await helper.resolveAnimeIdentity(inputId,type,season,episode,TMDB_API_KEY);
-    if(!identity||!identity.isAnime)return {...info,aliases:[info.title],isAnime:false};
+    const japanese=info.originalLanguage==="ja"||String(type).toLowerCase()==="anime";
+    if(!identity||!identity.isAnime||!japanese)return {...info,aliases:[info.title],isAnime:false};
     const seen=new Set(),aliases=[];
     for(const value of [].concat(identity.aliases||[]).concat([info.title])){
       const text=clean(value),key=norm(text);if(!text||!key||seen.has(key))continue;seen.add(key);aliases.push(text);
@@ -50,7 +51,7 @@ function __tubiAnimeScore(candidate,aliases){
   const a=norm(candidate);if(!a)return 0;let best=0;
   const aw=a.split(" ").filter(Boolean);
   for(const alias of aliases||[]){
-    const b=norm(alias);if(!b)continue;
+    const b=norm(alias);if(!b||!latinName(alias))continue;
     if(a===b){best=Math.max(best,100);continue;}
     const bw=b.split(" ").filter(Boolean);
     if(bw.length<2)continue;

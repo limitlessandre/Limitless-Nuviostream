@@ -85,7 +85,7 @@ async function tmdbInfo(inputId,mediaType){
   if(!id&&/^tt\d+$/i.test(raw)){const f=await request(`https://api.themoviedb.org/3/find/${encodeURIComponent(raw)}?api_key=${TMDB_API_KEY}&external_source=imdb_id`);const list=type==="movie"?f.data&&f.data.movie_results:f.data&&f.data.tv_results;id=Array.isArray(list)&&list[0]&&list[0].id?Number(list[0].id):null;}
   if(!id)return null;const r=await request(`https://api.themoviedb.org/3/${type}/${id}?api_key=${TMDB_API_KEY}&append_to_response=external_ids,alternative_titles`),d=r.data;if(!d)return null;
   const alt=d.alternative_titles||{},altTitles=(alt.results||alt.titles||[]).filter(t=>/^(US|GB|CA|AU)$/.test(t&&t.iso_3166_1)).map(t=>clean(t.title));
-  return{id,type,originalTitle:clean(d.original_name||d.original_title),altTitles,title:clean(type==="movie"?(d.title||d.original_title):(d.name||d.original_name)),year:clean(type==="movie"?d.release_date:d.first_air_date).slice(0,4),imdb:clean(d.imdb_id||(d.external_ids&&d.external_ids.imdb_id))};
+  return{id,type,originalLanguage:clean(d.original_language),originalTitle:clean(d.original_name||d.original_title),altTitles,title:clean(type==="movie"?(d.title||d.original_title):(d.name||d.original_name)),year:clean(type==="movie"?d.release_date:d.first_air_date).slice(0,4),imdb:clean(d.imdb_id||(d.external_ids&&d.external_ids.imdb_id))};
 }
 
 async function anonymousToken(deviceId){
@@ -122,9 +122,11 @@ function foldText(v){const s=clean(v);return (s.normalize?s.normalize("NFKD").re
 function seriesKey(v){return norm(foldText(v).replace(/\((19|20)\d\d\)\s*$/,"")).replace(/^the /,"").replace(/ /g,"");}
 function seriesWords(v){return " "+norm(foldText(v)).replace(/^the /,"")+" ";}
 function yearGap(a,b){a=Number(a)||0;b=Number(b)||0;return a&&b?Math.abs(a-b):null;}
+// A name with letters outside Latin script would normalize to a fragment ("Hörümçək-Adam" -> "adam").
+function latinName(v){return !/[^\x00-\x7f]/.test(foldText(v).replace(/[^\p{L}]/gu,""));}
 function identityNames(info){
   if(info.seasonTitles&&info.seasonTitles.length)return info.seasonTitles;
-  return [info.title,info.originalTitle].concat(info.altTitles||[]).filter(n=>seriesKey(n));
+  return [info.title,info.originalTitle].concat(info.altTitles||[]).filter(n=>latinName(n)&&seriesKey(n));
 }
 function identityCandidates(scored,info,type){
   const names=identityNames(info),keys=names.map(seriesKey),exact=[],extended=[];
@@ -142,7 +144,8 @@ const ROMAN={i:"1",ii:"2",iii:"3",iv:"4",v:"5"},NUMWORD={one:"1",two:"2",three:"
 function episodeName(v){return clean(v).replace(/^S\d+\s*:?\s*E\d+\s*[-–:]?\s*/i,"");}
 function episodeKey(v){
   let t=foldText(episodeName(v)).replace(/\b(?:part|pt)\.?\s*(\d+|iv|v|i{1,3}|one|two|three|four|five)\b/g,(m,n)=>" part "+(ROMAN[n]||NUMWORD[n]||n)+" ").replace(/\((\d+|iv|v|i{1,3})\)\s*$/,(m,n)=>" part "+(ROMAN[n]||n));
-  return norm(t).replace(/^(?:the|a|an) /,"").replace(/ /g,"");
+  t=norm(t).replace(/\b(two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\b/g,m=>["two","three","four","five","six","seven","eight","nine","ten","eleven","twelve"].indexOf(m)+2);
+  return t.replace(/^(?:the|a|an) /,"").replace(/ /g,"");
 }
 function genericName(v){const k=norm(foldText(episodeName(v)));return !k||/^(?:episode|ep|chapter|part)? ?\d+$/.test(k);}
 function oneEditApart(a,b){
