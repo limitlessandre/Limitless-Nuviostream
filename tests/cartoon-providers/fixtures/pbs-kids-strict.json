@@ -1,0 +1,36 @@
+{
+  "policy": {
+    "provider": "PBS KIDS"
+  },
+  "items": [
+    {
+      "row": {
+        "name": "PBS KIDS \u2022 HD 720p \u2022 [DUB+SUB]",
+        "url": "https://cdn.invalid/arthur/master.m3u8",
+        "quality": "720p",
+        "language": "English",
+        "subtitles": [
+          {
+            "url": "https://cdn.invalid/c.vtt",
+            "language": "en"
+          }
+        ]
+      },
+      "evidence": {
+        "media": {
+          "validated": true,
+          "height": 720,
+          "audioLanguage": "en",
+          "subtitleLanguage": "en"
+        }
+      }
+    }
+  ],
+  "candidateInventory": [
+    {
+      "url": "https://cdn.invalid/arthur/master.m3u8",
+      "validated": true,
+      "height": 720
+    }
+  ]
+}

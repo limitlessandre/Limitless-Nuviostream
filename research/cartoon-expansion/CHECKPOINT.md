@@ -11,6 +11,7 @@ For every provider, before enabling, compare the source's episode numbering and 
 | Source | State | Notes |
 |---|---|---|
 | Pluto TV (`limitless-pluto-cartoons` 0.1.1) | NEXUS_READY_FOR_NATIVE | Daria S1E1–3 live OK; identity tightened in 0.1.1 (title AND coordinate: Pluto number = S*100+E, or season+episode). Native playback PENDING USER TEST |
+| PBS KIDS (`limitless-pbs-kids` 0.1.0) | NEXUS_READY_FOR_NATIVE | Animated PBS series (Arthur, Cyberchase, Wild Kratts, Molly of Denali, Nature Cat, Clifford, WordGirl, Peg + Cat live OK; Curious George is DRM). Native playback PENDING USER TEST |
 | Internet Archive | REJECTED | historical only |
 | 111477, PrimeSrc, vidfast | BLOCKED (Cloudflare/token) | not bypassed |
 | vidrock, vidsrc family, vidnest, nontongo, 2embed | BLOCKED/REJECTED | obfuscation, rotating tokens or no media |
@@ -29,7 +30,9 @@ Nexus commit log for this effort is appended below as each provider lands.
 
 - 2026-12-28: Tubi wrong-series bug FIXED on Nexus (1.3.8, see `TUBI-WRONG-SERIES-BUG.md`); NEXUS READY FOR USER TEST. Master 1.3.2 still affected (needs explicit approval). Owner directive on Vidrock/VidSrc prototypes: declined (unlicensed sources); licensed sources only.
 
-**Resume action:** continue mining Kodi `plugin.video.*`, SkyStream/Hikari plugin lists and Stremio addons returning direct HTTP streams for an unblocked, non-Aoneroom, non-embed-aggregator family; only 1 of the target ≤10 providers exists so far.
+- 2026-12-28: PBS KIDS 0.1.0 added (manifest 2.3.55). Numbering audit: PBS gives no season/episode numbers and its air dates often differ from TMDB, so matching is by TMDB episode title (two-segment "A/B" files labelled; "(ASL)" copies used only when alone; unmatched titles fail closed). US service with expiring episodes. Coverage is by title overlap only, so many episodes return nothing. Tests: 7/7 `pbs-kids.test.cjs`, strict fixture 0 errors.
+
+**Resume action:** continue mining Kodi `plugin.video.*`, SkyStream/Hikari plugin lists and Stremio addons returning direct HTTP streams for an unblocked, non-Aoneroom, non-embed-aggregator family; 2 of the target ≤10 providers exist (Pluto TV, PBS KIDS), plus the repaired Tubi.
 
 ---
 # Historical Phase-1 checkpoint (feature branch; IA content superseded)
