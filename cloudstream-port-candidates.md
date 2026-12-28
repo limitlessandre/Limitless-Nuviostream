@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **210**  
-No obvious native overlap: **204**  
+Filtered CloudStream providers: **206**  
+No obvious native overlap: **200**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **6**
 
@@ -19,6 +19,7 @@ Exact/alias overlap: **6**
 - **Moviesmod** (`Moviesmod`) — en; TvSeries, Movie, AsianDrama, Anime — Includes TopMovies
 - **ReelFren** (`ReelFren`) — en; Movie, TvSeries, Anime, AsianDrama — ReelFren Provide Shorts Videos From Various Providers
 - **ShowBox** (`ShowBox`) — en; AsianDrama, Anime, TvSeries, Movie — ShowBox (Retrieve the cookie using Login with Google to properly utilize ShowBox.
+- **SubMaster** (`SubMaster`) — en; Anime, AnimeMovie, OVA, TvSeries, Movie, AsianDrama, Documentary — All-in-one subtitle loader for CloudStream extensions. Auto-loads styled ASS/SSA anime subtitles (TsukiHime, AnimeTosho, Full Dialogue & Signs/Songs modes) a...
 - **TorraStream** (`TorraStream`) — en; Movie, Torrent, AsianDrama, TvSeries, Anime — #1 Best Extension – MultiAPI-Based with 4K Torrent Support (Debian) Use Extension Settings
 - **DramaCool** (`DramaCool`) — en; AsianDrama, TvSeries, Movie — Dramacool - Asian Dramas, Movies & K-Shows
 - **HindiDrama** (`HindiDrama`) — en; AsianDrama, TvSeries, Movie — HindiDrama - Hindi-dubbed Korean, Chinese, Japanese & Indian dramas: Top 10, latest episodes, latest added, categories, search & HLS playback (v10 fixed post...
@@ -34,10 +35,8 @@ Exact/alias overlap: **6**
 - **AnirexTo** (`AnirexTo`) — en; Movie, TvSeries, Anime, AnimeMovie, OVA, ONA, Special, Others — Anime from anirex.to with sub/dub support. Works on any network.
 - **Chikianimation** (`Chikianimation`) — zh; Movie, Anime — Chikianimation - Donghua (Chinese anime) in multiple subtitles
 - **Cno** (`Cno`) — en; Movie, TvSeries, Anime, AnimeMovie — Cno - Movies and TV shows with stream and download support
-- **EclipsiaAnime** (`EclipsiaAnime`) — en; Anime, AnimeMovie, OVA, Movie, TvSeries — AniList & Kitsu Catalog with Anime Providers
 - **JPFilms** (`JPFilms`) — en; AsianDrama — Watch online The Yagyu Code: Secret Scrolls on Japanese Classic Movies and TVSeries (https://jp-films.com) with English Subtitle.
 - **Kdesa** (`Kdesa`) — en; Movie, TvSeries, Anime — KDesa - Movies, TV Shows & Anime Multi-source,Multi-audio in hindi,english etc
-- **Kototv** (`Kototv`) — en; Anime, TvSeries — Anime dizileri ve bölümleri — Koto (İngilizce altyazı/dublaj).
 - **MovieBox** (`MovieBox`) — en; Movie, TvSeries — MovieBox - Movies, Series & Anime in Tamil, English, Hindi, Telugu, Malayalam & more
 - **Movy** (`Movy`) — en; Movie, TvSeries, Anime, AnimeMovie — Movy - Movies and TV shows with multi-language audio (English, German, French, Hindi, Spanish, Tamil and more)
 - **Multimovies** (`Multimovies`) — en; Movie, TvSeries, Anime — Multimovies - Movies, TV Shows & Anime
@@ -76,6 +75,7 @@ Exact/alias overlap: **6**
 - **BingeCloud** (`BingeCloud`) — en; Movies, TV Series, Anime — TV Series, Movies, Anime
 - **Comix** (`Comix`) — en; Anime, Others — Comix - Read manhwa, manhua & manga online (premium in-app reader)
 - **Donghuastream** (`Donghuastream`) — zh; Anime — Contains SeaTV (Chinese)
+- **EclipsiaAnime** (`EclipsiaAnime`) — en; Anime, AnimeMovie, OVA — AniList & Kitsu Catalog with Anime Providers
 - **GoTaku** (`GoTaku`) — en; Anime, AnimeMovie, OVA — Hardsub and dub from Gotaku
 - **HiAnime** (`HiAnime`) — en; Anime, OVA
 - **JustAnime** (`JustAnime`) — en; Anime, AnimeMovie, OVA — Watch Sub & Dub Anime in HD from JustAnime
@@ -97,9 +97,7 @@ Exact/alias overlap: **6**
 - **All4U Rate** (`Rate`) — en; Movie — All4U Rate - Like, dislike & 1-5 star rate every AllForU plugin (live community scores, premium ratings page)
 - **AllOtt** (`AllOtt`) — en; Movie, TvSeries — AllOtt - Netflix, Hotstar, Disney+ & Prime Video in ONE install (multi-audio playback)
 - **AllTV4U** (`AllTV4U`) — en; Live, Movie, TvSeries — AllTV4U - Multi-server Xtream Live TV, Movies & Series with country/language setup, flags, counts, likes & ratings, and separate Home rails
-- **Arc018** (`Arc018`) — en; Movie, TvSeries — Yabancı film ve dizi arşivi (arc018).
 - **AreaDocumentalProvider** (`AreaDocumentalProvider`) — en; Movie, TvSeries
-- **Atlantic** (`Atlantic`) — en; Movie, TvSeries — Atlantic — TMDB kataloğu ve vixsrc oynatıcısıyla İngilizce film ve diziler.
 - **Bilibili** (`Bilibili`) — zh; Others, Movie, TvSeries — Bilibili - 哔哩哔哩 videos: recommendations, popular, ranking, categories & search (720P MP4)
 - **Castle** (`Castle`) — en; Movie, TvSeries — The Castle source only, powered by the PlavioHD addon.
 - **CineCalidad** (`CineCalidad`) — en; Movie, TvSeries — The CineCalidad source only, powered by the PlavioHD addon.
@@ -125,7 +123,6 @@ Exact/alias overlap: **6**
 - **MalluMV** (`MalluMV`) — en; Movie, TvSeries — The MalluMV source only, powered by the PlavioHD addon.
 - **Mapple** (`Mapple`) — en; Movie, TvSeries — The Mapple source only, powered by the PlavioHD addon.
 - **MaxVOD** (`MaxVOD`) — en; Movie, TvSeries — The MaxVOD source only, powered by the PlavioHD addon.
-- **Movie4** (`Movie4`) — en; Movie, TvSeries — 4Movie İngilizce film ve dizi arşivi.
 - **MovieLinkBD** (`MovieLinkBD`) — en; Movie, TvSeries — The MovieLinkBD source only, powered by the PlavioHD addon.
 - **Movies4u** (`Movies4u`) — en; Movie, TvSeries — The Movies4u source only, powered by the PlavioHD addon.
 - **MoviesBazar** (`MoviesBazar`) — en; Movie, TvSeries — The MoviesBazar source only, powered by the PlavioHD addon.
@@ -139,7 +136,6 @@ Exact/alias overlap: **6**
 - **Play4u** (`Play4u`) — en; Movie, TvSeries — Play4u - Movies and series with multi-language audio and quality options
 - **PremiumSmart** (`PremiumSmart`) — en; Movie, TvSeries — The PremiumSmart source only, powered by the PlavioHD addon.
 - **QuickPlay** (`QuickPlay`) — en; TvSeries — QuickPlay - 52 short-drama OTTs in one plugin (pick platforms in settings; per-OTT Home rows, search, subtitles & HLS/MP4 playback)
-- **Retroflix** (`Retroflix`) — en; Movie — Kamu malı eski filmler, çizgi filmler ve belgeseller arşivi.
 - **SkymoviesHD** (`SkymoviesHD`) — en; Movie, TvSeries, NSFW — just testing
 - **SonyLIVProvider** (`SonyLIVProvider`) — en; Movie, TvSeries — SonyLIV movies & shows via jio
 - **SoraStream** (`SoraStream`) — en; Movie, TvSeries — The SoraStream source only, powered by the PlavioHD addon.

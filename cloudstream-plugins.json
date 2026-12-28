@@ -392,14 +392,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
     "status": 1,
-    "version": 4,
+    "version": 6,
     "name": "AnimeSubs",
     "internalName": "AnimeSubs",
     "authors": [
       "Phisher98"
     ],
     "description": "Auto-loads styled soft ASS anime subtitles across CloudStream extensions.",
-    "fileSize": 373960,
+    "fileSize": 378959,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -411,7 +411,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/animesubs.png",
     "apiVersion": 1,
-    "fileHash": "sha256-2c0469130c2f4ee64f2122d7a2a3e4b4bedba79cb522feee3009b5676dd1387b"
+    "fileHash": "sha256-f6202b1413fddeb44fa389b7d1e7c0a4493c30fca1839369899e1eb57c2da4fe"
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animesuge.cz&size=64",
@@ -679,27 +679,6 @@
     "fileHash": "sha256-282c43012d0677ae8f88427a71508d311d05bb0b51cb9ec5912a3c3ab9917fda"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-cd953e3ed8c633adcdb757fd0e1c8325d7427a89ec1e85a88983fb35080bbc02",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 250016,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 5,
-    "internalName": "Arc018",
-    "description": "Yabancı film ve dizi arşivi (arc018).",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
-    "name": "Arc018"
-  },
-  {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AreaDocumentalProvider.cs3",
     "status": 1,
     "version": 1,
@@ -798,27 +777,6 @@
     "iconUrl": "https://asiaflix.net/assets/apple-touch-icon.png",
     "apiVersion": 1,
     "fileHash": "sha256-b3d558be0385ab3210aed21a232cf60eaa4a40ceacb94ef2fa69a0004b9f5d3f"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-0afef314e48f110bf8e774befe6484143a11e70cfa648e7a9298b918b6f6488b",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 256084,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 5,
-    "internalName": "Atlantic",
-    "description": "Atlantic — TMDB kataloğu ve vixsrc oynatıcısıyla İngilizce film ve diziler.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
-    "name": "Atlantic"
   },
   {
     "name": "AvatarAirbender",
@@ -1379,10 +1337,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-5f1a2c9539eb36559cf42c35c893798b70ffa8e92691876e087f9c4e05698979",
+    "fileHash": "sha256-164be725b4221f590ab147c33be3ce77e91344a77fe2137e03b73c3f0080db4a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 248071,
+    "fileSize": 248060,
     "status": 1,
     "language": "en",
     "authors": [
@@ -1391,7 +1349,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 5,
+    "version": 7,
     "internalName": "Easterneuropeanmovies",
     "description": "Doğu Avrupa sineması film arşivi (İngilizce altyazılı).",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Easterneuropeanmovies.cs3",
@@ -1420,14 +1378,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
     "status": 1,
-    "version": 25,
+    "version": 27,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1157499,
+    "fileSize": 1163034,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1436,31 +1394,29 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-cf281a4cbaddf0c19e42e6c37916b0a086fbcff43e8b51fe5b0ac977661b9d89"
+    "fileHash": "sha256-07d3df077bb0695d6cf925caf0fc70257ae659217980c09123a615490d0f5bc7"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
     "status": 1,
-    "version": 18,
+    "version": 21,
     "name": "EclipsiaAnime",
     "internalName": "EclipsiaAnime",
     "authors": [
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 1117764,
+    "fileSize": 1127312,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Anime",
       "AnimeMovie",
-      "OVA",
-      "Movie",
-      "TvSeries"
+      "OVA"
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ddb9205158ce10051b69b0dcf3ef94632c307bef84a09ab140a6fa138cbaab1b"
+    "fileHash": "sha256-d4c87c40d958bd4b1832695aca3fad8dbae22c0d7dc49c275733cc187de04715"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaarchive.cs3",
@@ -2070,13 +2026,13 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
     "status": 1,
-    "version": 31,
+    "version": 32,
     "name": "KisskhProvider",
     "internalName": "KisskhProvider",
     "authors": [
       "Phisher98,Hexated,Peerless"
     ],
-    "fileSize": 217894,
+    "fileSize": 217946,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -2087,7 +2043,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/KisskhProvider.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0d67d9332e851268caa8eee70c3539bad2949e91d43e460f39fcd5ddf5422a0e"
+    "fileHash": "sha256-d525d5a61ad892e0fa56b96ff8b805edeace9178d38cb7b8d5f8db3834b800d5"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/KmMovies.png",
@@ -2109,27 +2065,6 @@
     "description": "The KmMovies source only, powered by the PlavioHD addon.",
     "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/KmMovies.cs3",
     "name": "KmMovies"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-59aae48d384f7ded0429a8efd30d979e63317ae3649c2a95f5f913030f57f356",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 249447,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Anime",
-      "TvSeries"
-    ],
-    "version": 5,
-    "internalName": "Kototv",
-    "description": "Anime dizileri ve bölümleri — Koto (İngilizce altyazı/dublaj).",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
-    "name": "Kototv"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
@@ -2437,27 +2372,6 @@
     "fileHash": "sha256-6b77ed8cf7954de7498d2bfe6a644d113b77f6d80ddd7a4372706bb516b97d16"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-f94abe2f43f57c23428684621844829ae147f7d8ddda94cb303e89536adcf615",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 257453,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 5,
-    "internalName": "Movie4",
-    "description": "4Movie İngilizce film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
-    "name": "Movie4"
-  },
-  {
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/moviebox.png",
     "fileHash": "sha256-45167dae9cf881112e075ab75fd3a4f35d2ae5378a75ecd6a163c6a889dd2dd4",
     "apiVersion": 1,
@@ -2748,14 +2662,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
     "status": 1,
-    "version": 12,
+    "version": 14,
     "name": "NetMirror",
     "internalName": "NetMirror",
     "authors": [
       "Eclipsia"
     ],
     "description": "Netflix, Prime Video, Disney+ & more",
-    "fileSize": 795712,
+    "fileSize": 795709,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2764,7 +2678,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/soryn.png",
     "apiVersion": 1,
-    "fileHash": "sha256-4027a515a7b1208961d82fbd2102fcfeabc14e366ca6e21cb131d469e091355f"
+    "fileHash": "sha256-d3f0daeb52ee13ed23507120bc3e50d87576f9e31c5d3be5e4b7699e2e83370f"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija.cs3",
@@ -3332,26 +3246,6 @@
     "fileHash": "sha256-f3ffdecca2ad625109996fe3ac4a145b32a91487ea2022d15568862b3330da5b"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-d6567cfa72768869561134dd5c0201881c87da0a06c8cd65996bb49f6b34b905",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 247071,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 5,
-    "internalName": "Retroflix",
-    "description": "Kamu malı eski filmler, çizgi filmler ve belgeseller arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
-    "name": "Retroflix"
-  },
-  {
     "name": "SeriousSam",
     "internalName": "SeriousSam",
     "description": "Play Serious Sam.",
@@ -3673,6 +3567,32 @@
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/StremioX.png",
     "apiVersion": 1,
     "fileHash": "sha256-70ab380b3608342b1b287f0854b2579036ee63ed5e0305a25ff97e050ee745fa"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SubMaster.cs3",
+    "status": 1,
+    "version": 17,
+    "name": "SubMaster",
+    "internalName": "SubMaster",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "All-in-one subtitle loader for CloudStream extensions. Auto-loads styled ASS/SSA anime subtitles (TsukiHime, AnimeTosho, Full Dialogue & Signs/Songs modes) and movie/TV subtitles (OpenSubtitles v3, Gestdown, YTS-Subs, Subf2m, built-in slots, optional Wyzie/SubDL keys). Stream instantly with per-type (Anime/Movies/TV), per-source, multi-language, format (SRT/VTT/ASS/SSA), and SDH controls — no API key required.",
+    "fileSize": 435818,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA",
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/SubMaster.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-777d536bc543035e59d88b6c14533d6781b8dc0fd1310d4db14b24248361aa22"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Subsplease.cs3",

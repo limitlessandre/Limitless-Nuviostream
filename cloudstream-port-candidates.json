@@ -1,7 +1,7 @@
 {
   "native_provider_count": 7,
-  "cloudstream_provider_count": 210,
-  "no_obvious_native_overlap_count": 204,
+  "cloudstream_provider_count": 206,
+  "no_obvious_native_overlap_count": 200,
   "likely_overlap_count": 0,
   "exact_or_alias_overlap_count": 6,
   "method_note": "Name/ID comparison only. A unique result is a port candidate, not proof that the extension can be automatically converted or will work in Nuvio JS.",
@@ -250,6 +250,36 @@
       ],
       "version": 32,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
+      "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.308,
+        "native_matches": []
+      },
+      "priority": "high-priority",
+      "priority_score": 12,
+      "reasons": [
+        "Asian drama / K-drama coverage",
+        "Anime coverage",
+        "Movies / Western TV coverage"
+      ]
+    },
+    {
+      "internalName": "SubMaster",
+      "name": "SubMaster",
+      "description": "All-in-one subtitle loader for CloudStream extensions. Auto-loads styled ASS/SSA anime subtitles (TsukiHime, AnimeTosho, Full Dialogue & Signs/Songs modes) and movie/TV subtitles (OpenSubtitles v3, Gestdown, YTS-Subs, Subf2m, built-in slots, optional Wyzie/SubDL keys). Stream instantly with per-type (Anime/Movies/TV), per-source, multi-language, format (SRT/VTT/ASS/SSA), and SDH controls — no API key required.",
+      "language": "en",
+      "tvTypes": [
+        "Anime",
+        "AnimeMovie",
+        "OVA",
+        "TvSeries",
+        "Movie",
+        "AsianDrama",
+        "Documentary"
+      ],
+      "version": 17,
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SubMaster.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
         "status": "no-obvious-overlap",
@@ -559,7 +589,7 @@
         "TvSeries",
         "Movie"
       ],
-      "version": 4,
+      "version": 6,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -655,33 +685,6 @@
       ]
     },
     {
-      "internalName": "EclipsiaAnime",
-      "name": "EclipsiaAnime",
-      "description": "AniList & Kitsu Catalog with Anime Providers",
-      "language": "en",
-      "tvTypes": [
-        "Anime",
-        "AnimeMovie",
-        "OVA",
-        "Movie",
-        "TvSeries"
-      ],
-      "version": 18,
-      "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
-      "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.6,
-        "native_matches": []
-      },
-      "priority": "high-priority",
-      "priority_score": 6,
-      "reasons": [
-        "Anime coverage",
-        "Movies / Western TV coverage"
-      ]
-    },
-    {
       "internalName": "JPFilms",
       "name": "JPFilms",
       "description": "Watch online The Yagyu Code: Secret Scrolls on Japanese Classic Movies and TVSeries (https://jp-films.com) with English Subtitle.",
@@ -719,30 +722,6 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.364,
-        "native_matches": []
-      },
-      "priority": "high-priority",
-      "priority_score": 6,
-      "reasons": [
-        "Anime coverage",
-        "Movies / Western TV coverage"
-      ]
-    },
-    {
-      "internalName": "Kototv",
-      "name": "Kototv",
-      "description": "Anime dizileri ve bölümleri — Koto (İngilizce altyazı/dublaj).",
-      "language": "en",
-      "tvTypes": [
-        "Anime",
-        "TvSeries"
-      ],
-      "version": 5,
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
-      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.211,
         "native_matches": []
       },
       "priority": "high-priority",
@@ -1593,6 +1572,30 @@
       ]
     },
     {
+      "internalName": "EclipsiaAnime",
+      "name": "EclipsiaAnime",
+      "description": "AniList & Kitsu Catalog with Anime Providers",
+      "language": "en",
+      "tvTypes": [
+        "Anime",
+        "AnimeMovie",
+        "OVA"
+      ],
+      "version": 21,
+      "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
+      "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
+      "overlap": {
+        "status": "no-obvious-overlap",
+        "score": 0.6,
+        "native_matches": []
+      },
+      "priority": "medium-priority",
+      "priority_score": 4,
+      "reasons": [
+        "Anime coverage"
+      ]
+    },
+    {
       "internalName": "GoTaku",
       "name": "GoTaku",
       "description": "Hardsub and dub from Gotaku",
@@ -2013,29 +2016,6 @@
       ]
     },
     {
-      "internalName": "Arc018",
-      "name": "Arc018",
-      "description": "Yabancı film ve dizi arşivi (arc018).",
-      "language": "en",
-      "tvTypes": [
-        "Movie",
-        "TvSeries"
-      ],
-      "version": 5,
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
-      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.154,
-        "native_matches": []
-      },
-      "priority": "low-priority",
-      "priority_score": 2,
-      "reasons": [
-        "Movies / Western TV coverage"
-      ]
-    },
-    {
       "internalName": "AreaDocumentalProvider",
       "name": "AreaDocumentalProvider",
       "description": null,
@@ -2050,29 +2030,6 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.476,
-        "native_matches": []
-      },
-      "priority": "low-priority",
-      "priority_score": 2,
-      "reasons": [
-        "Movies / Western TV coverage"
-      ]
-    },
-    {
-      "internalName": "Atlantic",
-      "name": "Atlantic",
-      "description": "Atlantic — TMDB kataloğu ve vixsrc oynatıcısıyla İngilizce film ve diziler.",
-      "language": "en",
-      "tvTypes": [
-        "Movie",
-        "TvSeries"
-      ],
-      "version": 5,
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
-      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.417,
         "native_matches": []
       },
       "priority": "low-priority",
@@ -2297,7 +2254,7 @@
       "tvTypes": [
         "Movie"
       ],
-      "version": 5,
+      "version": 7,
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Easterneuropeanmovies.cs3",
       "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
       "overlap": {
@@ -2320,7 +2277,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 25,
+      "version": 27,
       "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {
@@ -2657,29 +2614,6 @@
       ]
     },
     {
-      "internalName": "Movie4",
-      "name": "Movie4",
-      "description": "4Movie İngilizce film ve dizi arşivi.",
-      "language": "en",
-      "tvTypes": [
-        "Movie",
-        "TvSeries"
-      ],
-      "version": 5,
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
-      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.316,
-        "native_matches": []
-      },
-      "priority": "low-priority",
-      "priority_score": 2,
-      "reasons": [
-        "Movies / Western TV coverage"
-      ]
-    },
-    {
       "internalName": "MovieLinkBD",
       "name": "MovieLinkBD",
       "description": "The MovieLinkBD source only, powered by the PlavioHD addon.",
@@ -2969,28 +2903,6 @@
       "overlap": {
         "status": "no-obvious-overlap",
         "score": 0.308,
-        "native_matches": []
-      },
-      "priority": "low-priority",
-      "priority_score": 2,
-      "reasons": [
-        "Movies / Western TV coverage"
-      ]
-    },
-    {
-      "internalName": "Retroflix",
-      "name": "Retroflix",
-      "description": "Kamu malı eski filmler, çizgi filmler ve belgeseller arşivi.",
-      "language": "en",
-      "tvTypes": [
-        "Movie"
-      ],
-      "version": 5,
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
-      "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-      "overlap": {
-        "status": "no-obvious-overlap",
-        "score": 0.471,
         "native_matches": []
       },
       "priority": "low-priority",
@@ -4791,7 +4703,7 @@
         "Anime",
         "Movie"
       ],
-      "version": 31,
+      "version": 32,
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "overlap": {
@@ -4911,7 +4823,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 12,
+      "version": 14,
       "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "overlap": {
