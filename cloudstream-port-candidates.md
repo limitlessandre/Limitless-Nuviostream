@@ -184,7 +184,7 @@ Exact/alias overlap: **6**
 - **LiveSports** (`LiveSports`) — en; Live — Live Sports Events
 - **LIVETVProvider** (`LIVETVProvider`) — en; Live — Watch LIVE TV channels & sports via LIVE TV
 - **NTVProvider** (`NTVProvider`) — en; Live — Live sports from NTV (ntv.st): four servers of live matches and channels
-- **PPVProvider** (`PPVProvider`) — en; Live — Live sports events and 24/7 sports channels from PPV (ppv.st)
+- **PpvProvider** (`PpvProvider`) — en; Live — Live PPV sports events and 24/7 channels
 - **PublicSportsIPTV** (`PublicSportsIPTV`) — en; Live — Sports Live Streams (FanCode)
 - **QuickIPTV** (`QuickIPTV`) — en; Live — Includes PirateIPTV,Sports IPTV,Japanese IPTV,Sony IPTV
 - **SimpMusic** (`SimpMusic`) — en; Music — SimpMusic - YouTube Music playlists, albums, artists & songs (in-app playback)

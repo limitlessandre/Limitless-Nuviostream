@@ -7,7 +7,7 @@
   ],
   "keep_unknown_language": false,
   "keep_multilingual": true,
-  "excluded_count": 597,
+  "excluded_count": 603,
   "excluded": [
     {
       "internalName": "3isk",
@@ -1110,6 +1110,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "AsyaFanatikleri",
+      "name": "AsyaFanatikleri",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFanatikleri.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "AsyaFilmIzle",
       "name": "AsyaFilmIzle",
       "source": "BigBullApp",
@@ -1523,20 +1537,6 @@
         "de"
       ],
       "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/C3TV.cs3",
-      "reason": "no-allowed-language"
-    },
-    {
-      "internalName": "CablevisionHdProvider",
-      "name": "CablevisionHdProvider",
-      "source": "Storm-ext Fork by redblacker8",
-      "sourceRepo": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
-      "language": [
-        "mx"
-      ],
-      "normalizedLanguages": [
-        "mx"
-      ],
-      "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CablevisionHdProvider.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -3720,6 +3720,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "GnulaHDProvider",
+      "name": "GnulaHDProvider",
+      "source": "Storm-ext Fork by redblacker8",
+      "sourceRepo": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+      "language": [
+        "es"
+      ],
+      "normalizedLanguages": [
+        "es"
+      ],
+      "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/GnulaHDProvider.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "Gomunime",
       "name": "Gomunime",
       "source": "Indostream Repo",
@@ -4823,6 +4837,20 @@
         "id"
       ],
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/LayarKacaProvider.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "LiderFilm",
+      "name": "LiderFilm",
+      "source": "BigBullApp",
+      "sourceRepo": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+      "language": [
+        "tr"
+      ],
+      "normalizedLanguages": [
+        "tr"
+      ],
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LiderFilm.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -6102,6 +6130,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "PoseidonHD2Provider",
+      "name": "PoseidonHD2Provider",
+      "source": "Storm-ext Fork by redblacker8",
+      "sourceRepo": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+      "language": [
+        "es"
+      ],
+      "normalizedLanguages": [
+        "es"
+      ],
+      "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/PoseidonHD2Provider.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "PuhuTV",
       "name": "PuhuTV",
       "source": "BigBullApp",
@@ -6172,6 +6214,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "RetroTVEProvider",
+      "name": "RetroTVEProvider",
+      "source": "Storm-ext Fork by redblacker8",
+      "sourceRepo": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+      "language": [
+        "es"
+      ],
+      "normalizedLanguages": [
+        "es"
+      ],
+      "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/RetroTVEProvider.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "RingZ",
       "name": "RingZ",
       "source": "Phisher Repo",
@@ -6239,6 +6295,20 @@
         "ta"
       ],
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/Rtally.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "RTVCPlayProvider",
+      "name": "RTVCPlayProvider",
+      "source": "Storm-ext Fork by redblacker8",
+      "sourceRepo": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+      "language": [
+        "co"
+      ],
+      "normalizedLanguages": [
+        "co"
+      ],
+      "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/RTVCPlayProvider.cs3",
       "reason": "no-allowed-language"
     },
     {
@@ -6351,6 +6421,20 @@
         "es"
       ],
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SeriesflixProvider.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "SeriesKaoProvider",
+      "name": "SeriesKaoProvider",
+      "source": "Storm-ext Fork by redblacker8",
+      "sourceRepo": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+      "language": [
+        "es"
+      ],
+      "normalizedLanguages": [
+        "es"
+      ],
+      "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SeriesKaoProvider.cs3",
       "reason": "no-allowed-language"
     },
     {
