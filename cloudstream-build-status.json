@@ -5,9 +5,9 @@
   "repositories_using_cache": 0,
   "repositories_failed_without_cache": 0,
   "repositories_excluded_as_meta": 1,
-  "raw_plugin_entries": 870,
-  "eligible_plugin_entries_before_dedupe": 227,
-  "unique_plugins": 206,
+  "raw_plugin_entries": 871,
+  "eligible_plugin_entries_before_dedupe": 228,
+  "unique_plugins": 207,
   "duplicate_groups": 19,
   "language_filtered_entries": 603,
   "unknown_language_metadata_entries": 31,
@@ -77,7 +77,7 @@
       "name": "Phisher Repo",
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
       "status": "ok",
-      "plugins": 104,
+      "plugins": 105,
       "verified": false
     },
     {

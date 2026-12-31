@@ -69,16 +69,26 @@
   },
   "internal:anilight": {
     "chosen": {
-      "internalName": "Anilight",
-      "name": "Anilight",
-      "version": 6,
+      "internalName": "AniLight",
+      "name": "AniLight",
+      "version": 8,
       "language": "en",
-      "source": "Phisher Repo",
-      "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+      "source": "raghav repo",
+      "sourceRepo": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
       "verifiedRepo": false,
-      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anilight.cs3"
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniLight.cs3"
     },
     "candidates": [
+      {
+        "internalName": "AniLight",
+        "name": "AniLight",
+        "version": 8,
+        "language": "en",
+        "source": "raghav repo",
+        "sourceRepo": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
+        "verifiedRepo": false,
+        "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniLight.cs3"
+      },
       {
         "internalName": "Anilight",
         "name": "Anilight",
@@ -88,16 +98,6 @@
         "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
         "verifiedRepo": false,
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anilight.cs3"
-      },
-      {
-        "internalName": "AniLight",
-        "name": "AniLight",
-        "version": 6,
-        "language": "en",
-        "source": "raghav repo",
-        "sourceRepo": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
-        "verifiedRepo": false,
-        "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniLight.cs3"
       }
     ]
   },
@@ -105,7 +105,7 @@
     "chosen": {
       "internalName": "AniPM",
       "name": "AniPM",
-      "version": 13,
+      "version": 14,
       "language": "en",
       "source": "raghav repo",
       "sourceRepo": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
@@ -116,7 +116,7 @@
       {
         "internalName": "AniPM",
         "name": "AniPM",
-        "version": 13,
+        "version": 14,
         "language": "en",
         "source": "raghav repo",
         "sourceRepo": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
@@ -251,7 +251,7 @@
     "chosen": {
       "internalName": "GoTaku",
       "name": "GoTaku",
-      "version": 17,
+      "version": 19,
       "language": "en",
       "source": "raghav repo",
       "sourceRepo": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
@@ -262,7 +262,7 @@
       {
         "internalName": "GoTaku",
         "name": "GoTaku",
-        "version": 17,
+        "version": 19,
         "language": "en",
         "source": "raghav repo",
         "sourceRepo": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
@@ -353,7 +353,7 @@
     "chosen": {
       "internalName": "Moviesmod",
       "name": "Moviesmod",
-      "version": 45,
+      "version": 47,
       "language": "en",
       "source": "Phisher Repo",
       "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
@@ -364,7 +364,7 @@
       {
         "internalName": "Moviesmod",
         "name": "Moviesmod",
-        "version": 45,
+        "version": 47,
         "language": "en",
         "source": "Phisher Repo",
         "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
@@ -421,7 +421,7 @@
     "chosen": {
       "internalName": "Multimovies",
       "name": "Multimovies",
-      "version": 18,
+      "version": 19,
       "language": "en",
       "source": "raghav repo",
       "sourceRepo": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
@@ -432,7 +432,7 @@
       {
         "internalName": "Multimovies",
         "name": "Multimovies",
-        "version": 18,
+        "version": 19,
         "language": "en",
         "source": "raghav repo",
         "sourceRepo": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
@@ -612,7 +612,7 @@
       {
         "internalName": "ReAnime",
         "name": "ReAnime",
-        "version": 17,
+        "version": 19,
         "language": "en",
         "source": "raghav repo",
         "sourceRepo": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",

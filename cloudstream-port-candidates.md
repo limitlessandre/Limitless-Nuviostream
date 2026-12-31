@@ -1,8 +1,8 @@
 # CloudStream → Nuvio port candidate audit
 
 Native Limitless providers: **7**  
-Filtered CloudStream providers: **206**  
-No obvious native overlap: **200**  
+Filtered CloudStream providers: **207**  
+No obvious native overlap: **201**  
 Likely overlap requiring review: **0**  
 Exact/alias overlap: **6**
 
@@ -53,11 +53,12 @@ Exact/alias overlap: **6**
 - **AniChan** (`AniChan`) — en; Anime, AnimeMovie — Watch Anime in HD with Sub, Dub and Hardsub
 - **Anichi** (`Anichi`) — en; AnimeMovie, Anime, OVA — AllManga/Mkissa Source
 - **Anidap** (`Anidap`) — en; Anime, AnimeMovie, OVA — Anime with Sub, Dub from Anidap
+- **AniDream** (`AniDream`) — en; Anime, AnimeMovie, OVA — AniDream - Watch Anime Online (Sub/Dub/Dual Audio)
 - **AniHosts** (`AniHosts`) — en; Anime, AnimeMovie, OVA — Anime with multi audio (hindi,english,sub,kannada,telugu,tamil)
 - **Anikage** (`Anikage`) — en; AnimeMovie, Anime, OVA
 - **AniKoto** (`AniKoto`) — en; Anime, AnimeMovie, OVA
 - **AniKotoAnime** (`AniKotoAnime`) — en; Anime, AnimeMovie, OVA — AniKoto Anime - Watch Anime Sub & Dub in HD
-- **Anilight** (`Anilight`) — en; AnimeMovie, Anime, OVA — Anilight Anime Provider
+- **AniLight** (`AniLight`) — en; Anime, AnimeMovie, OVA — Anime with Sub & Dub
 - **AnimeGG** (`AnimeGG`) — en; Anime, AnimeMovie, OVA — Extracts Anime from Animegg (Subbed & Dubbed)
 - **Animekhor** (`Animekhor`) — zh; AnimeMovie, Anime — Anime and Movies includes (Donghuaword)
 - **AnimePahe** (`AnimePahe`) — en; AnimeMovie, Anime, OVA — Animes (SUB/DUB)
