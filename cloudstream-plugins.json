@@ -64,7 +64,7 @@
     "fileSize": 70210
   },
   {
-    "version": 12,
+    "version": 15,
     "internalName": "AllOtt",
     "name": "AllOtt",
     "pluginClassName": "com.allforu.allott.AllOttPlugin",
@@ -79,11 +79,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v12.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v15.cs3",
     "description": "AllOtt - Netflix, Hotstar, Disney+ & Prime Video in ONE install (multi-audio playback)",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/allforu-logo.jpg",
-    "fileHash": "sha256-ff90e2c4aa4ffacbe234a5c6e64a4fafcb285469c094f334d289b3b0ba8433bb",
-    "fileSize": 113869
+    "fileHash": "sha256-a80ccd52c10f67634637ac811e584453f7aa911d57f67502d3d3dce05ab13a79",
+    "fileSize": 152570
   },
   {
     "version": 9,
@@ -1919,14 +1919,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
     "status": 1,
-    "version": 72,
+    "version": 75,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 770976,
+    "fileSize": 807282,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -1935,7 +1935,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-8a3ed748e8a5ed94328a851cd1bbf75a4ac7ec8f7bcf2e499e22a348edad80e1"
+    "fileHash": "sha256-3b9656d00f07788289a49f401417f5b87aea172bf37e38b07b3694c989f3017d"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
@@ -2395,10 +2395,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/moviebox.png",
-    "fileHash": "sha256-45167dae9cf881112e075ab75fd3a4f35d2ae5378a75ecd6a163c6a889dd2dd4",
+    "fileHash": "sha256-de84238f8e37c8e8c236219eb11b848386eb2524ad003499264db46304957346",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "fileSize": 101728,
+    "fileSize": 103361,
     "status": 1,
     "language": "en",
     "authors": [
@@ -2408,10 +2408,10 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 97,
+    "version": 99,
     "internalName": "MovieBox",
     "description": "MovieBox - Movies, Series & Anime in Tamil, English, Hindi, Telugu, Malayalam & more",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MovieBox-v97.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MovieBox-v99.cs3",
     "name": "MovieBox",
     "pluginClassName": "com.allforu.StreamBoxPlugin"
   },
@@ -3524,7 +3524,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 785,
+    "version": 786,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -3532,7 +3532,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2719038,
+    "fileSize": 2719075,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -3545,7 +3545,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0891666a8f5b813a4a082c3996204aab84908dc4786d125338673d4cdab1ee0b"
+    "fileHash": "sha256-b68d90a4ee10cdf4383d0f12785e8c9550e807d3ece8ff957cd458199c9723ec"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
