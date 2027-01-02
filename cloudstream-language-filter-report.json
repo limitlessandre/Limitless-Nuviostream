@@ -7,7 +7,7 @@
   ],
   "keep_unknown_language": false,
   "keep_multilingual": true,
-  "excluded_count": 603,
+  "excluded_count": 605,
   "excluded": [
     {
       "internalName": "3isk",
@@ -5892,6 +5892,20 @@
       "reason": "no-allowed-language"
     },
     {
+      "internalName": "PelisForte",
+      "name": "PelisForte",
+      "source": "Phisher Repo",
+      "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+      "language": [
+        "es"
+      ],
+      "normalizedLanguages": [
+        "es"
+      ],
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/PelisForte.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
       "internalName": "PelishaxPro",
       "name": "PelishaxPro",
       "source": "AllForU",
@@ -7209,6 +7223,20 @@
         "hi"
       ],
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ToonWorldForAll.cs3",
+      "reason": "no-allowed-language"
+    },
+    {
+      "internalName": "ToonWorldForAll",
+      "name": "ToonWorldForAll",
+      "source": "Phisher Repo",
+      "sourceRepo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+      "language": [
+        "hi"
+      ],
+      "normalizedLanguages": [
+        "hi"
+      ],
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonWorldForAll.cs3",
       "reason": "no-allowed-language"
     },
     {
